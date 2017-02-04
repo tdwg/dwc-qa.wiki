@@ -31,7 +31,7 @@ Definition: http://rs.tdwg.org/dwc/terms/index.htm#pointRadiusSpatialFit
 
 Translations: http://terms.tdwg.org/wiki/dwc:pointRadiusSpatialFit
 
-Further explanation: [Guide to Best Practices for Georeferencing](http://www.gbif.org/resource/80536)
+Further explanation: [Guide to Best Practices for Georeferencing](http://www.gbif.org/resource/80536) Chapter "Georeferencing Legacy Data" Section 6, "Determining Spatial Fit".
 
 <a name="georeferenceVerificationStatus"></a>
 ## georeferenceVerificationStatus
