@@ -1,3 +1,3 @@
-# Welcome to the Darwin Core Question & Answer wiki!
+# Welcome to the Darwin Core Questions & Answers wiki!
 
 These pages are intended to capture the outcome of discussions about the use of Darwin Core. A list of pages on broad topics is given at the right. The text in these pages is indexed automatically. You can search for content using the Search box labeled "This repository" at the top of any of the repository pages. The results will show matches in wiki pages and in the Issue Tracker. You can also search specifically within the set of wiki pages for this repository by entering your search string in the text box labeled "Search this wiki" above and to the right. 
