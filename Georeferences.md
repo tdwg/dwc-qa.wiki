@@ -10,8 +10,9 @@
 <a name="coordinatePrecision"></a>
 ## coordinatePrecision
 ### References
-[Definition](http://rs.tdwg.org/dwc/terms/index.htm#coordinatePrecision)
-[Translations](http://terms.tdwg.org/wiki/dwc:coordinatePrecision)
+Definition: http://rs.tdwg.org/dwc/terms/index.htm#coordinatePrecision
+
+Translations: http://terms.tdwg.org/wiki/dwc:coordinatePrecision
 
 **Question**: Does anyone record or serve coordinatePrecision? If so, can you explain how researchers might find this information useful?
 
@@ -21,8 +22,8 @@ Researchers would find coordinatePrecision particularly useful to understand how
 
 <a name="pointRadiusSpatialFit"></a>
 ### References
-[Definition](http://rs.tdwg.org/dwc/terms/index.htm#pointRadiusSpatialFit)
-[Translations](http://terms.tdwg.org/wiki/dwc:pointRadiusSpatialFit)
+Definition: http://rs.tdwg.org/dwc/terms/index.htm#pointRadiusSpatialFit
+Translations: http://terms.tdwg.org/wiki/dwc:pointRadiusSpatialFit
 
 ## pointRadiusSpatialFit
 **Question**: Does anyone record or serve pointRadiusSpatialFit? If so, can you explain how researchers might find this information useful?
@@ -32,8 +33,8 @@ Researchers would find coordinatePrecision particularly useful to understand how
 <a name="georeferenceVerificationStatus"></a>
 ## georeferenceVerificationStatus
 ### References
-[Definition](http://rs.tdwg.org/dwc/terms/index.htm#georeferenceVerificationStatus)
-[Translations](http://terms.tdwg.org/wiki/dwc:georeferenceVerificationStatus)
+Definition: http://rs.tdwg.org/dwc/terms/index.htm#georeferenceVerificationStatus
+Translations: http://terms.tdwg.org/wiki/dwc:georeferenceVerificationStatus
 
 **Question**: Do you use the georeferenceVerificationStatus field? Do you know if or how researchers have used this field?
 
