@@ -9,6 +9,10 @@
 
 <a name="coordinatePrecision"></a>
 ## coordinatePrecision
+### References
+[Definition](http://rs.tdwg.org/dwc/terms/index.htm#coordinatePrecision)
+[Translations](http://terms.tdwg.org/wiki/dwc:coordinatePrecision)
+
 **Question**: Does anyone record or serve coordinatePrecision? If so, can you explain how researchers might find this information useful?
 
 **Answer**: The term coordinatePrecision is populated fairly often, especially in contexts that use grid cells based on geographic coordinates (e.g., 1 degree grid cell).  In this context, in the absence of coordinateUncertaintyInMeters or footprintWKT, a point-radius or bounding box could be determined from the decimalLatitude, decimalLongitude and coordinatePrecision. The term coordinatePrecision could be used in records that have coordinateUncertaintyInMeters as well to highlight that the coordinates, as given, are of a particular precision that cannot be captured by the coordinates themselves (e.g., the coordinates 34.5, -117.25 could refer to a location with indeterminate very high precision, or roughly, to a location with a precision of a 15 minutes). If the coordinateUncertaintyInMeters is given and calculated faithfully, the coordinatePrecision adds an indicator of how much of the uncertainty is due to imprecision.
@@ -16,6 +20,10 @@
 Researchers would find coordinatePrecision particularly useful to understand how specific the coordinates are in the absence of a point-radius or other geometry.
 
 <a name="pointRadiusSpatialFit"></a>
+### References
+[Definition](http://rs.tdwg.org/dwc/terms/index.htm#pointRadiusSpatialFit)
+[Translations](http://terms.tdwg.org/wiki/dwc:pointRadiusSpatialFit)
+
 ## pointRadiusSpatialFit
 **Question**: Does anyone record or serve pointRadiusSpatialFit? If so, can you explain how researchers might find this information useful?
 
@@ -23,6 +31,10 @@ Researchers would find coordinatePrecision particularly useful to understand how
 
 <a name="georeferenceVerificationStatus"></a>
 ## georeferenceVerificationStatus
+### References
+[Definition](http://rs.tdwg.org/dwc/terms/index.htm#georeferenceVerificationStatus)
+[Translations](http://terms.tdwg.org/wiki/dwc:georeferenceVerificationStatus)
+
 **Question**: Do you use the georeferenceVerificationStatus field? Do you know if or how researchers have used this field?
 
 **Answer**: The intention of the georeferenceVerificationStatus field is to avoid repeating work unnecessarily. It's utility is best realized in the source data to distinguish between georeferences that are as good as they could ever be ('verified by collector'), from those that have had lesser degrees of validation. To be 'verified by collector' means that the collector has seen the occurrence mapped and verified that no more specific georeference can be made. In the absence of the collector's verification, 'verified by curator' or something similar indicates that all available resources (which ought to be captured in georeferenceSources) have been use to make the georeference as specific as it can be. Both of these verification statuses indicate to a researcher (and indeed to the data custodian) that there is little that can be done to improve on the georeference, thus avoiding unnecessary work in those cases where questions about the veracity of the georeference arise. Any other state of a record should have a georeferenceVerificationStatus of "requires verification". In all cases, the field georeferencedBy should indicate the person responsible for asserting the veracity of the georeference as given. The georeferenceVerificationStatus field is in common use in collections that value georeferences and the effort expended to determine them, because georeferencing well is not trivial.
