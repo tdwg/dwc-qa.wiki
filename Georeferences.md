@@ -31,6 +31,8 @@ Definition: http://rs.tdwg.org/dwc/terms/index.htm#pointRadiusSpatialFit
 
 Translations: http://terms.tdwg.org/wiki/dwc:pointRadiusSpatialFit
 
+Further explanation: [Guide to Best Practices for Georeferencing](http://www.gbif.org/resource/80536)
+
 <a name="georeferenceVerificationStatus"></a>
 ## georeferenceVerificationStatus
 **Question**: Do you use the georeferenceVerificationStatus field? Do you know if or how researchers have used this field?
