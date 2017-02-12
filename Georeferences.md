@@ -48,3 +48,5 @@ Definition: http://rs.tdwg.org/dwc/terms/index.htm#georeferenceVerificationStatu
 
 Translations: http://terms.tdwg.org/wiki/dwc:georeferenceVerificationStatus
 
+Lookup table: https://github.com/tucotuco/DwCVocabs/blob/master/vocabs/georeferenceVerificationstatus.txt
+
