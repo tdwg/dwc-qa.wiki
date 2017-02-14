@@ -43,6 +43,8 @@ In all cases, the field georeferencedBy should indicate the person responsible f
 
 For a list of distinct values of georeferenceVerificationStatus and how often they appear in VertNet as of 2017-02-11, see https://gist.github.com/tucotuco/b090a4728010d05601edfccfb982e5ea.
 
+For a list of distinct values of georefrenceVerificationStatus and the recommended standard values for them, see https://github.com/tucotuco/DwCVocabs/blob/master/kurator/georeferenceverificationstatus.txt.
+
 Prior to publishing data sets to IPT, participating partners in VertNet use a [lookup file](https://github.com/tucotuco/DwCVocabs/blob/master/vocabs/georeferenceVerificationstatus.txt) to translate original values of this field (or provide the value 'requires verification' if no such field exists in the original data) to standard values. 
 
 ### References
