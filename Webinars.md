@@ -10,7 +10,7 @@ Even Simple is Hard | Vimeo | 2017-03-07 | [Chapter 2](<a href='#Chapter 2'></a>
 
 ##Chapter descriptions
 <a id='Chapter 0'></a>
-###Chapter 0. Introduction to Darwin Core Hour
+###Chapter 0.<a id='Chapter 0'></a> Introduction to Darwin Core Hour
 Darwin Core has become a broadly-used standard for biodiversity data sharing since its inception as a standard by the organization Biodiversity Information Standards (TDWG) in 2009. Despite, or because of, its popularity, people trying to use the standard continue to have questions about how to use Darwin Core and associated extensions such as Audubon Core, Resource Relationship, and Measurement Or Fact. This webinar series looks at open questions related to Darwin Core. Though the topic is broad, individual chapters in the series will focus on specific topics to any adequate level of depth. We encourage people to bring questions and to have open discussions in each webinar.
 
 <a id='Chapter 1'></a>
