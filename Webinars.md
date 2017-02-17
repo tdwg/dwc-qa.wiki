@@ -2,14 +2,14 @@
 
 | Presentation | Video | Adobe Connect Recording | Chapter Description |
 | :----------- | :---: | :-----------: | :-------: |
-| [Introduction to Darwin Core Hour](https://docs.google.com/presentation/d/1yc7ZtJrwmkbCaiU7fze6igMA9sQIsgRf1w19agaHfQc/edit?usp=sharing) | [Vimeo](https://vimeo.com/idigbio/review/203288520/0d6ebbd70c) | [2017-02-07](http://idigbio.adobeconnect.com/p200obyl8yp/) | [Chapter 0](<a href='#Chapter 0'</a>) | 
+| [Introduction to Darwin Core Hour](https://docs.google.com/presentation/d/1yc7ZtJrwmkbCaiU7fze6igMA9sQIsgRf1w19agaHfQc/edit?usp=sharing) | [Vimeo](https://vimeo.com/idigbio/review/203288520/0d6ebbd70c) | [2017-02-07](http://idigbio.adobeconnect.com/p200obyl8yp/) | [Chapter 0](#Chapter 0) | 
 [Introduction to Darwin Core](https://docs.google.com/presentation/d/1CZ5Jf9qm4WCLOJpyfqLuKKP9InkT2JUqxwD2-gFumfA/edit?usp=sharing) | [Vimeo](https://vimeo.com/idigbio/review/203288520/0d6ebbd70c) | [2017-02-07](http://idigbio.adobeconnect.com/p200obyl8yp/) | [Chapter 1](<a href='#Chapter 1'</a>) | 
 Even Simple is Hard | Vimeo | 2017-03-07 | [Chapter 2](<a href='#Chapter 2'></a>)
 
 
 
 ##Chapter descriptions
-<a id='Chapter 0'></a>
+<a name="Chapter 0"></a>
 ###Chapter 0.<a id='Chapter 0'></a> Introduction to Darwin Core Hour
 Darwin Core has become a broadly-used standard for biodiversity data sharing since its inception as a standard by the organization Biodiversity Information Standards (TDWG) in 2009. Despite, or because of, its popularity, people trying to use the standard continue to have questions about how to use Darwin Core and associated extensions such as Audubon Core, Resource Relationship, and Measurement Or Fact. This webinar series looks at open questions related to Darwin Core. Though the topic is broad, individual chapters in the series will focus on specific topics to any adequate level of depth. We encourage people to bring questions and to have open discussions in each webinar.
 
