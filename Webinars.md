@@ -3,8 +3,8 @@
 | Presentation | Video | Adobe Connect Recording | Chapter Description |
 | :----------- | :---: | :-----------: | :-------: |
 | [Introduction to Darwin Core Hour](https://docs.google.com/presentation/d/1yc7ZtJrwmkbCaiU7fze6igMA9sQIsgRf1w19agaHfQc/edit?usp=sharing) | [Vimeo](https://vimeo.com/idigbio/review/203288520/0d6ebbd70c) | [2017-02-07](http://idigbio.adobeconnect.com/p200obyl8yp/) | [Chapter 0](#Chapter 0) | 
-[Introduction to Darwin Core](https://docs.google.com/presentation/d/1CZ5Jf9qm4WCLOJpyfqLuKKP9InkT2JUqxwD2-gFumfA/edit?usp=sharing) | [Vimeo](https://vimeo.com/idigbio/review/203288520/0d6ebbd70c) | [2017-02-07](http://idigbio.adobeconnect.com/p200obyl8yp/) | [Chapter 1](<a href='#Chapter 1'</a>) | 
-Even Simple is Hard | Vimeo | 2017-03-07 | [Chapter 2](<a href='#Chapter 2'></a>)
+[Introduction to Darwin Core](https://docs.google.com/presentation/d/1CZ5Jf9qm4WCLOJpyfqLuKKP9InkT2JUqxwD2-gFumfA/edit?usp=sharing) | [Vimeo](https://vimeo.com/idigbio/review/203288520/0d6ebbd70c) | [2017-02-07](http://idigbio.adobeconnect.com/p200obyl8yp/) | [Chapter 1](#Chapter 1) | 
+Even Simple is Hard | Vimeo | 2017-03-07 | [Chapter 2](#Chapter 2)
 
 
 
@@ -13,10 +13,10 @@ Even Simple is Hard | Vimeo | 2017-03-07 | [Chapter 2](<a href='#Chapter 2'></a>
 ###Chapter 0.<a id='Chapter 0'></a> Introduction to Darwin Core Hour
 Darwin Core has become a broadly-used standard for biodiversity data sharing since its inception as a standard by the organization Biodiversity Information Standards (TDWG) in 2009. Despite, or because of, its popularity, people trying to use the standard continue to have questions about how to use Darwin Core and associated extensions such as Audubon Core, Resource Relationship, and Measurement Or Fact. This webinar series looks at open questions related to Darwin Core. Though the topic is broad, individual chapters in the series will focus on specific topics to any adequate level of depth. We encourage people to bring questions and to have open discussions in each webinar.
 
-<a id='Chapter 1'></a>
+<a name="Chapter 1"></a>
 ###Chapter 1. Darwin Core Hour: Introduction to Darwin Core
 In this first webinar in the Darwin Core Hour series, the basics of how Darwin Core functions in the biodiversity community as a dynamic standard will be covered. Topics will include what the standard consists of, how to use it, how it can be changed, sources of information, and where to go for help.
 
-<a id='Chapter 2'></a>
+<a name="Chapter 2"></a>
 ###Chapter 2. Darwin Core Hour: Even Simple is Hard
 In this 2nd chapter of the Darwin Core Hour series, we will glance at the list of Darwin Core terms that are recommended to be populated with values from controlled vocabularies. From that list we’ll look at some basic terms (e.g., dcterms:type, dwc:basisOfRecord, etc.) for which there are clearly recommended controlled vocabularies. We will explore how they are used in practice and how usage differs from the recommendations. We’ll discuss what the consequences might be of not following controlled vocabularies, and the converse - what the consequences might be of doing so. We’ll look at some of the secrets of how aggregators deal with the problem and the lessons we can learn from them. Finally, we will review questions that have been submitted related to this particular subject and open the webinar for further discussion.
