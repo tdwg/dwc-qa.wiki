@@ -1,4 +1,4 @@
-# <img src="https://github.com/tdwg/dwc-qa/blob/master/DwCHourLogo7.jpg" height="80" width="80">  [Darwin Core Hour series](https://www.idigbio.org/content/darwin-core-hour-webinar-series) 
+# <img src="https://github.com/tdwg/dwc-qa/blob/master/internal/DwCHourLogo7.jpg" height="80" width="80">  [Darwin Core Hour series](https://www.idigbio.org/content/darwin-core-hour-webinar-series) 
 
 | Presentation | Video | Adobe Connect Recording | Chapter Abstracts |
 | :------------- | :---: | :-----------: | :---: |
