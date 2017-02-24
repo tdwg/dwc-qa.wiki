@@ -1,4 +1,3 @@
-#Simple Darwin Core
 This text has been adapted from the documentation by TDWG Darwin Core Task Group, 2015, [http://rs.tdwg.org/dwc/terms/simple/index.htm] (http://rs.tdwg.org/dwc/terms/simple/index.htm).
 
 ###**Table of Contents**
