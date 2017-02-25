@@ -37,7 +37,7 @@ Which is the maximum elevation I have? Answer: 300m.
 Which is the minimum elevation I have? Answer: 300m.
 
 Naturally, we would wonder “but, is it OK to fill in both fields with the same value?”
-And the answer is “Yes”, nothing prevents you from filling up both fields with the same value. Not only that, by doing so, you would be being as specific as you can, not leaving any place to confussion.
+And the answer is “Yes”, nothing prevents you from filling up both fields with the same value. Not only that, by doing so, you would be being as specific as you can, not leaving any place to confusion.
 
 This analysis stands for all other pairs of fields which represent upper and lower limits of an attribute, listed above. 
 
