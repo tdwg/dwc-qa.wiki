@@ -59,7 +59,7 @@ As we were saying before, Simple Darwin Core does not allow two fields to be cal
 
 **b.** Now, suppose we have a record that contains both information about the total length of a creature and the length of its tail. In Simple Darwin Core, since we cannot use two fields called “measurementType”, we would not be able to capture both lengths (total and tail), and same situation we would face with the corresponding values and units. So… what do we do? Do we capture only one length and forget the rest? No, of course not! We need what we call an Extension.
 
-<img src="https://github.com/tdwg/dwc-qa/blob/master/internal/dwc%20extensions.jpg">
+<img src="https://github.com/tdwg/dwc-qa/blob/master/internal/dwc_extensions.jpg">
 
 ##Darwin Core Extensions - just a brief intro <a name="extensionsintro"/></a>
 
