@@ -39,7 +39,11 @@ Which is the minimum elevation I have? Answer: 300m.
 Naturally, we would wonder “but, is it OK to fill in both fields with the same value?”
 And the answer is “Yes”, nothing prevents you from filling up both fields with the same value. Not only that, by doing so, you would be being as specific as you can, not leaving any place to confussion.
 
-This analysis stands for all other pairs of fields which represent upper and lower limits of an attribute, listed above. Having analyzed this as we did, the recommendation would then be:
+This analysis stands for all other pairs of fields which represent upper and lower limits of an attribute, listed above. 
+
+For instance, another example would be earliestEpochOrLowestSeries and latestEpochOrHighestSeries in a paleontological record. If our value is “Pliocene”, we would repeat "Pliocene" in both fields.
+
+Having analyzed this as we did, the recommendation would then be:
 
 ###Recommendation on usage:
 **For attributes that allow the use of ranges of values, having two fields to capture lower and upper limits of the attribute, if you only have one value, populate both fields with the same value.**
