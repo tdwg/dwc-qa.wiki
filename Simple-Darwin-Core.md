@@ -57,7 +57,7 @@ As we were saying before, Simple Darwin Core does not allow two fields to be cal
 
 **a.** Suppose we have a record which contains a total length measurement of some creature (total length = 194 cm). Where would we capture that information? Well, there are a couple of Simple Darwin Core terms that serve that purpose: measurementType, measurementValue, measurementUnit. Perfect, then we would use those three fields and populate them with the kind of measurement (“total length”), the actual value (194) and the units (cm), respectively.
 
-**b.** Now, suppose we have a record which contains both information about the total length of a creature and the length of its tail. In Simple Darwin Core, since we cannot use two fields called “measurementType”, we would not be able to capture both lengths (total and tail), and same situation we would face with the corresponding values and units. So… what do we do? Do we capture only one length and forget the rest? No, of course not! We need what we call an Extension.
+**b.** Now, suppose we have a record that contains both information about the total length of a creature and the length of its tail. In Simple Darwin Core, since we cannot use two fields called “measurementType”, we would not be able to capture both lengths (total and tail), and same situation we would face with the corresponding values and units. So… what do we do? Do we capture only one length and forget the rest? No, of course not! We need what we call an Extension.
 
 <img src="https://github.com/tdwg/dwc-qa/blob/master/internal/dwc%20extensions.jpg">
 
@@ -66,10 +66,10 @@ As we were saying before, Simple Darwin Core does not allow two fields to be cal
 Darwin Core Extensions are simply that: extensions, sets of fields added to Simple Darwin Core that allow us to capture information that we would not be able to capture if we only used the terms included in Simple Darwin Core. Examples of extensions are “Extended Measurement Or Facts”, “Vernacular Names”, “Identification History”, “GGBN DNA Cloning”, among many others.
 
 “Hmmm…”, you may be thinking, “Then, is there an extension for every field that I cannot capture using Simple Darwin Core?” 
-The answer is actually No, for two reasons:
+The answer is actually "No", for two reasons:
 
-**a.** An extension is a set of fields, that serves a particular purpose. This implies that a new field alone does not constitute an extension. In other words, we don’t build extensions for a single field, but rather to take care of several related fields.
+**a.** An extension is a set of fields that serves a particular purpose. This implies that a new field alone does not constitute an extension. In other words, we don’t build extensions for a single field, but rather to take care of several related fields.
 
 **b.** Although there are many extensions available, extensions are built upon necessity and it could happen that none of the existing ones covers your needs. In this case, you are of course welcome to propose and test a new extension to address a particular problem (this is indeed done all the time).
 
-If you want to take a glance at available extensions, you may visit GBIF site http://tools.gbif.org/dwca-validator/extensions.do, where you can find a list with brief descriptions of what each extension addresses.
+If you want to take a glance at available extensions, you may visit the GBIF site http://tools.gbif.org/dwca-validator/extensions.do, where you can find a list with brief descriptions of what each extension addresses along with links to the details of each extension.
