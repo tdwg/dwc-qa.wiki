@@ -46,7 +46,7 @@ _**C. Some best practices when providing content:**_
 
 8. Use controlled vocabularies for the values of fields that recommend them.
 
-9. If data are withheld, use [informationWithheld] (http://rs.tdwg.org/dwc/terms/index.htm#informationWithheld) field to say so.
+9. If data are withheld, use the [informationWithheld] (http://rs.tdwg.org/dwc/terms/index.htm#informationWithheld) field to say so.
 
 10. If data are shared in lower quality than the original, use [dataGeneralizations] (http://rs.tdwg.org/dwc/terms/index.htm#dataGeneralizations) to say so.
 
