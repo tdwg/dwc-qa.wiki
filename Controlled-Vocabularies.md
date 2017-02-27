@@ -9,7 +9,11 @@
   <tr>
     <td rowspan="3"><i><b>Record-level</b></i></td>
     <td>dcterms:type</td>
-    <td>DCMI Type Vocabulary</td>
+    <td>
+      <a href="http://dublincore.org/documents/dcmi-type-vocabulary/#H7">
+       DCMI Type Vocabulary
+      </a>
+     </td>
   </tr>
   <tr>
     <td>dcterms:language</td>
