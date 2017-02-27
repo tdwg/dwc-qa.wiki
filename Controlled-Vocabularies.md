@@ -32,3 +32,27 @@ The definitive list of Darwin Core fields that have recommendations to follow a 
 | measurementType | |
 | measurementUnit | International System of Units (SI) |
 | relationshipOfResource | |
+
+Other Darwin Core fields that have inherent restrictions on values are:
+| dcterms:modified | ISO 8601:2004(E) <= now |
+| individualCount | positive integer or 0 |
+| eventDate | ISO 8601:2004(E) <= now |
+| eventTime | ISO 8601:2004(E) |
+| startDayOfYear | positive integer <= 366 (or 365) |
+| endDayOfYear | positive integer <= 366 (or 365) |
+| year | integer <= current year |
+| month | positive integer <= 12 |
+| day | positive integer <= 31 (or 30, or 28) |
+| decimalLatitude | real number between -90 and 90 inclusive |
+| decimalLongitude | real number between -180 and 180 inclusive |
+| coordinateUncertaintyInMeters | real number > 0 |
+| coordinatePrecision | subset of positive real numbers |
+| pointRadiusSpatialFit | 0 or positive real number >= 1 |
+| footprintWKT | valid geometry in Well-known Text |
+| footprintSRS | valid SRS in Well-known Text |
+| footprintSpatialFit | 0 or positive real number >= 1 |
+| georeferencedDate | ISO 8601:2004(E) <= now |
+| dateIdentified | ISO 8601:2004(E) <= now |
+| namePublishedInYear | four-digit year |
+| measurementDeterminedDate | ISO 8601:2004(E) <= now |
+| relationshipEstablishedDate | ISO 8601:2004(E) <= now |
