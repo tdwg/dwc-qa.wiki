@@ -139,27 +139,106 @@
 
 ###**Other Darwin Core fields that have inherent restrictions on values are:**
 
-| **TERM** | **RESTRICTION** |
-| :-- | :---------- |
-| dcterms:modified | ISO 8601:2004(E) <= now |
-| individualCount | positive integer or 0 |
-| eventDate | ISO 8601:2004(E) <= now |
-| eventTime | ISO 8601:2004(E) |
-| startDayOfYear | positive integer <= 366 (or 365) |
-| endDayOfYear | positive integer <= 366 (or 365) |
-| year | integer <= current year |
-| month | positive integer <= 12 |
-| day | positive integer <= 31 (or 30, or 28) |
-| decimalLatitude | real number between -90 and 90 inclusive |
-| decimalLongitude | real number between -180 and 180 inclusive |
-| coordinateUncertaintyInMeters | real number > 0 |
-| coordinatePrecision | subset of positive real numbers |
-| pointRadiusSpatialFit | 0 or positive real number >= 1 |
-| footprintWKT | valid geometry in Well-known Text |
-| footprintSRS | valid SRS in Well-known Text |
-| footprintSpatialFit | 0 or positive real number >= 1 |
-| georeferencedDate | ISO 8601:2004(E) <= now |
-| dateIdentified | ISO 8601:2004(E) <= now |
-| namePublishedInYear | four-digit year |
-| measurementDeterminedDate | ISO 8601:2004(E) <= now |
-| relationshipEstablishedDate | ISO 8601:2004(E) <= now |
+<table>
+  <tr>
+    <th align="left"><b>Class</b></th>
+    <th align="left"><b>Term</b></th>
+    <th align="left"><b>Restriction</b></th>
+  </tr>
+<tr>
+    <td><i><b>Record-level</b></i></td>
+    <td>dcterms:modified</td>
+    <td>SO 8601:2004(E) <= now</td>
+  </tr>
+  <tr>
+    <td><i><b>Occurrence</b></i></td>
+    <td>individualCount</td>
+    <td>positive integer or 0</td>
+  </tr>
+<tr>
+    <td rowspan="7"><i><b>Event</b></i></td>
+    <td>eventDate</td>
+    <td>ISO 8601:2004(E) <= now</td>
+  </tr>
+<tr>
+    <td>eventTime</td>
+    <td>ISO 8601:2004(E)</td>
+  </tr>
+<tr>
+    <td>startDayOfYear</td>
+    <td>positive integer <= 366 (or 365)</td>
+  </tr>
+<tr>
+    <td>endDayOfYear</td>
+    <td>positive integer <= 366 (or 365)</td>
+  </tr>
+<tr>
+    <td>year</td>
+    <td>integer <= current year</td>
+  </tr>
+<tr>
+    <td>month</td>
+    <td>positive integer <= 12</td>
+  </tr>
+<tr>
+    <td>day</td>
+    <td>positive integer <= 31 (or 30, or 28)</td>
+  </tr>
+<tr>
+    <td rowspan="9"><i><b>Location</b></i></td>
+    <td>decimalLatitude</td>
+    <td>real number between -90 and 90 inclusive</td>
+  </tr>
+<tr>
+    <td>decimalLongitude</td>
+    <td>real number between -180 and 180 inclusive</td>
+  </tr>
+<tr>
+    <td>coordinateUncertaintyInMeters</td>
+    <td>real number > 0</td>
+  </tr>
+<tr>
+    <td>coordinatePrecision</td>
+    <td>subset of positive real numbers> 0</td>
+  </tr>
+<tr>
+    <td>pointRadiusSpatialFit</td>
+    <td>0 or positive real number >= 1</td>
+  </tr>
+<tr>
+    <td>footprintWKT</td>
+    <td>valid geometry in Well-known Text</td>
+  </tr>
+<tr>
+    <td>footprintSRS</td>
+    <td>valid SRS in Well-known Text</td>
+  </tr>
+<tr>
+    <td>footprintSpatialFit</td>
+    <td>0 or positive real number >= 1</td>
+  </tr>
+<tr>
+    <td>georeferencedDate</td>
+    <td>ISO 8601:2004(E) <= now</td>
+  </tr>
+<tr>
+    <td><i><b>Identification</b></i></td>
+    <td>dateIdentified</td>
+    <td>ISO 8601:2004(E) <= now</td>
+  </tr>
+<tr>
+    <td><i><b>Taxon</b></i></td>
+    <td>namePublishedInYear</td>
+    <td>four-digit year</td>
+  </tr>
+<tr>
+    <td><i><b>MeasurementOrFact</b></i></td>
+    <td>measurementDeterminedDate</td>
+    <td>ISO 8601:2004(E) <= now</td>
+  </tr>
+<tr>
+    <td><i><b>ResourceRelationship</b></i></td>
+    <td>relationshipEstablishedDate</td>
+    <td>ISO 8601:2004(E) <= now</td>
+  </tr>
+</table>
