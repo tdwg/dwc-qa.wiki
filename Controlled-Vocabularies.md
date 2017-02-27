@@ -11,10 +11,10 @@ The definitive list of Darwin Core fields that have recommendations to follow a 
 | behavior | |
 | establishmentMeans | |
 | occurrenceStatus | |
-| preparations | |
 | disposition | |
 | organismScope | |
 | sampleSizeUnit | Ontology of Units of Measure |
+| higherGeographyID | Getty Thesaurus of Geographic Names |
 | continent | Getty Thesaurus of Geographic Names |
 | waterbody | Getty Thesaurus of Geographic Names |
 | islandGroup | Getty Thesaurus of Geographic Names |
@@ -30,5 +30,5 @@ The definitive list of Darwin Core fields that have recommendations to follow a 
 | nomenclaturalCode | |
 | taxonomicStatus | |
 | measurementType | |
-| measurementUnit | |
+| measurementUnit | International System of Units (SI) |
 | relationshipOfResource | |
