@@ -17,7 +17,11 @@
   </tr>
   <tr>
     <td>basisOfRecord</td>
-    <td>Darwin Core classes</td>
+    <td>
+      <a href="http://rs.tdwg.org/dwc/terms/index.htm">
+       Dawin Core classes
+      </a>
+     </td>
   </tr>
   <tr>
     <td rowspan="7"><i><b>Occurrence</b></i></td>
@@ -56,40 +60,76 @@
   <tr>
     <td><i><b>Event</b></i></td>
     <td>sampleSizeUnit</td>
-    <td>Ontology of Units of Measure</td>
+    <td>
+       <a href="http://www.wurvoc.org/vocabularies/om-1.8/">
+       Ontology of Units of Measure
+       </a>
+      </td>
   </tr>
   <tr>
     <td rowspan="11"><i><b>Location</b></i></td>
     <td>higherGeographyID</td>
-    <td>Getty Thesaurus of Geographic Names</td>
+    <td>
+      <a href="http://www.getty.edu/research/tools/vocabularies/tgn/">
+       Getty Thesaurus of Geographic Names
+       </a>
+    </td>
   </tr>
   <tr>
     <td>continent</td>
-    <td>Getty Thesaurus of Geographic Names</td>
+    <td>
+      <a href="http://www.getty.edu/research/tools/vocabularies/tgn/">
+       Getty Thesaurus of Geographic Names
+       </a>
+    </td>
   </tr>
   <tr>
     <td>waterbody</td>
-    <td>Getty Thesaurus of Geographic Names</td>
+    <td>
+      <a href="http://www.getty.edu/research/tools/vocabularies/tgn/">
+       Getty Thesaurus of Geographic Names
+       </a>
+    </td>
   </tr>
   <tr>
     <td>islandGroup</td>
-    <td>Getty Thesaurus of Geographic Names</td>
+    <td>
+      <a href="http://www.getty.edu/research/tools/vocabularies/tgn/">
+       Getty Thesaurus of Geographic Names
+       </a>
+    </td>
   </tr>
   <tr>
     <td>island</td>
-    <td>Getty Thesaurus of Geographic Names</td>
+    <td>
+      <a href="http://www.getty.edu/research/tools/vocabularies/tgn/">
+       Getty Thesaurus of Geographic Names
+       </a>
+    </td>
   </tr>
   <tr>
     <td>country</td>
-    <td>Getty Thesaurus of Geographic Names</td>
+    <td>
+      <a href="http://www.getty.edu/research/tools/vocabularies/tgn/">
+       Getty Thesaurus of Geographic Names
+       </a>
+    </td>
   </tr>
   <tr>
     <td>countryCode</td>
-    <td>ISO 3166-1-alpha-2</td>
+    <td>
+      <a href="https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2">
+       ISO 3166-1-alpha-2
+       </a>
+     </td>
   </tr>
   <tr>
     <td>geodeticDatum</td>
-    <td>EPSG</td>
+    <td>
+      <a href="https://www.epsg-registry.org/">
+       EPSG
+       </a>
+    </td>
   </tr>
   <tr>
     <td>verbatimCoordinateSystem</td>
@@ -97,7 +137,11 @@
   </tr>
   <tr>
     <td>verbatimSRS</td>
-    <td>EPSG</td>
+    <td>
+      <a href="https://www.epsg-registry.org/">
+       EPSG
+       </a>
+    </td>
   </tr>
   <tr>
     <td>georeferenceVerificationStatus</td>
@@ -128,7 +172,11 @@
   </tr>
   <tr>
     <td>measurementUnit</td>
-    <td>International System of Units (SI)</td>
+    <td>
+      <a href="https://en.wikipedia.org/wiki/International_System_of_Units#Base_units">
+       International System of Units (SI)
+       </a>
+     </td>
   </tr>
   <tr>
     <td><i><b>ResourceRelationship</b></i></td>
@@ -148,7 +196,10 @@
 <tr>
     <td><i><b>Record-level</b></i></td>
     <td>dcterms:modified</td>
-    <td>SO 8601:2004(E) <= now</td>
+    <td>
+      <a href="https://en.wikipedia.org/wiki/ISO_8601#Dates">
+       ISO 8601:2004(E)</a> <= now
+     </td>
   </tr>
   <tr>
     <td><i><b>Occurrence</b></i></td>
@@ -158,11 +209,17 @@
 <tr>
     <td rowspan="7"><i><b>Event</b></i></td>
     <td>eventDate</td>
-    <td>ISO 8601:2004(E) <= now</td>
+    <td>
+      <a href="https://en.wikipedia.org/wiki/ISO_8601#Dates">
+       ISO 8601:2004(E)</a> <= now
+     </td>
   </tr>
 <tr>
     <td>eventTime</td>
-    <td>ISO 8601:2004(E)</td>
+    <td>
+      <a href="https://en.wikipedia.org/wiki/ISO_8601#Times">
+       ISO 8601:2004(E)</a> <= now
+     </td>
   </tr>
 <tr>
     <td>startDayOfYear</td>
@@ -219,12 +276,18 @@
   </tr>
 <tr>
     <td>georeferencedDate</td>
-    <td>ISO 8601:2004(E) <= now</td>
+    <td>
+      <a href="https://en.wikipedia.org/wiki/ISO_8601#Dates">
+       ISO 8601:2004(E)</a> <= now
+     </td>
   </tr>
 <tr>
     <td><i><b>Identification</b></i></td>
     <td>dateIdentified</td>
-    <td>ISO 8601:2004(E) <= now</td>
+    <td>
+      <a href="https://en.wikipedia.org/wiki/ISO_8601#Dates">
+       ISO 8601:2004(E)</a> <= now
+     </td>
   </tr>
 <tr>
     <td><i><b>Taxon</b></i></td>
@@ -234,11 +297,17 @@
 <tr>
     <td><i><b>MeasurementOrFact</b></i></td>
     <td>measurementDeterminedDate</td>
-    <td>ISO 8601:2004(E) <= now</td>
+    <td>
+      <a href="https://en.wikipedia.org/wiki/ISO_8601#Dates">
+       ISO 8601:2004(E)</a> <= now
+     </td>
   </tr>
 <tr>
     <td><i><b>ResourceRelationship</b></i></td>
     <td>relationshipEstablishedDate</td>
-    <td>ISO 8601:2004(E) <= now</td>
+    <td>
+      <a href="https://en.wikipedia.org/wiki/ISO_8601#Dates">
+       ISO 8601:2004(E) </a> <= now
+     </td>
   </tr>
 </table>
