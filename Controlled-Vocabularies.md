@@ -1,5 +1,6 @@
 The definitive list of Darwin Core fields that have recommendations to follow a controlled vocabulary are:
 
+```
 dcterms:type
 dcterms:language
 basisOfRecord
@@ -30,3 +31,4 @@ taxonomicStatus
 measurementType
 measurementUnit
 relationshipOfResource
+```
