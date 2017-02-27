@@ -1,13 +1,14 @@
 ###**The definitive list of Darwin Core fields that have recommendations to follow a controlled vocabulary is:**
 Note that in bold are the Darwin Core classes to which the terms belong.
 
-| **TERM** | **RECOMMENDED** |
+| _Record-level terms_ | _Recommended_ |
 | :-- | :---------- |
-| **_Record-level_** | |
 | dcterms:type | DCMI Type Vocabulary |
 | dcterms:language | RFC 4646 |
 | basisOfRecord | Darwin Core classes |
-| **_Occurrence_** | |
+
+| _Occurrence terms_ | _Recommended_ |
+| :-- | :---------- |
 | sex | |
 | lifeStage | |
 | reproductiveCondition | |
@@ -15,11 +16,18 @@ Note that in bold are the Darwin Core classes to which the terms belong.
 | establishmentMeans | |
 | occurrenceStatus | |
 | disposition | |
-| **_Organism_** | |
+
+| _Organism terms_ | _Recommended_ |
+| :-- | :---------- |
 | organismScope | |
-| **_Event_** | |
+
+| _Event terms_ | _Recommended_ |
+| :-- | :---------- |
 | sampleSizeUnit | Ontology of Units of Measure |
-| **_Location_** | |
+
+
+| _Location terms_ | _Recommended_ |
+| :-- | :---------- |
 | higherGeographyID | Getty Thesaurus of Geographic Names |
 | continent | Getty Thesaurus of Geographic Names |
 | waterbody | Getty Thesaurus of Geographic Names |
@@ -31,16 +39,25 @@ Note that in bold are the Darwin Core classes to which the terms belong.
 | verbatimCoordinateSystem | |
 | verbatimSRS | EPSG |
 | georeferenceVerificationStatus | {'requires verification', 'verified by collector', or 'verified by curator' } |
-| **_Identification_** | |
+
+
+| _Identification terms_ | _Recommended_ |
+| :-- | :---------- |
 | identificationVerificationStatus | HISPID/ABCD |
-| **_Taxon_** | |
+
+| _Taxon terms_ | _Recommended_ |
+| :-- | :---------- |
 | taxonRank | |
 | nomenclaturalCode | |
 | taxonomicStatus | |
-| **_MeasurementOrFact_** | |
+
+| _MeasurementOrFact terms_ | _Recommended_ |
+| :-- | :---------- |
 | measurementType | |
 | measurementUnit | International System of Units (SI) |
-| **_ResourceRelationship_** | |
+
+| _ResourceRelationship terms_ | _Recommended_ |
+| :-- | :---------- |
 | relationshipOfResource | |
 
 ###**Other Darwin Core fields that have inherent restrictions on values are:**
