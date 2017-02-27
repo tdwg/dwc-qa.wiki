@@ -34,6 +34,9 @@ The definitive list of Darwin Core fields that have recommendations to follow a 
 | relationshipOfResource | |
 
 Other Darwin Core fields that have inherent restrictions on values are:
+
+| term | restriction |
+| :--: | :---------- |
 | dcterms:modified | ISO 8601:2004(E) <= now |
 | individualCount | positive integer or 0 |
 | eventDate | ISO 8601:2004(E) <= now |
