@@ -1,10 +1,13 @@
-The definitive list of Darwin Core fields that have recommendations to follow a controlled vocabulary are:
+###**The definitive list of Darwin Core fields that have recommendations to follow a controlled vocabulary is:**
+Note that in bold are the Darwin Core classes to which the terms belong.
 
-| term | recommended |
-| :--: | :---------- |
+| **TERM** | **RECOMMENDED** |
+| :-- | :---------- |
+| **_Record-level_** | |
 | dcterms:type | DCMI Type Vocabulary |
 | dcterms:language | RFC 4646 |
 | basisOfRecord | Darwin Core classes |
+| **_Occurrence_** | |
 | sex | |
 | lifeStage | |
 | reproductiveCondition | |
@@ -12,8 +15,11 @@ The definitive list of Darwin Core fields that have recommendations to follow a 
 | establishmentMeans | |
 | occurrenceStatus | |
 | disposition | |
+| **_Organism_** | |
 | organismScope | |
+| **_Event_** | |
 | sampleSizeUnit | Ontology of Units of Measure |
+| **_Location_** | |
 | higherGeographyID | Getty Thesaurus of Geographic Names |
 | continent | Getty Thesaurus of Geographic Names |
 | waterbody | Getty Thesaurus of Geographic Names |
@@ -25,18 +31,22 @@ The definitive list of Darwin Core fields that have recommendations to follow a 
 | verbatimCoordinateSystem | |
 | verbatimSRS | EPSG |
 | georeferenceVerificationStatus | {'requires verification', 'verified by collector', or 'verified by curator' } |
+| **_Identification_** | |
 | identificationVerificationStatus | HISPID/ABCD |
+| **_Taxon_** | |
 | taxonRank | |
 | nomenclaturalCode | |
 | taxonomicStatus | |
+| **_MeasurementOrFact_** | |
 | measurementType | |
 | measurementUnit | International System of Units (SI) |
+| **_ResourceRelationship_** | |
 | relationshipOfResource | |
 
-Other Darwin Core fields that have inherent restrictions on values are:
+###**Other Darwin Core fields that have inherent restrictions on values are:**
 
-| term | restriction |
-| :--: | :---------- |
+| **TERM** | **RESTRICTION** |
+| :-- | :---------- |
 | dcterms:modified | ISO 8601:2004(E) <= now |
 | individualCount | positive integer or 0 |
 | eventDate | ISO 8601:2004(E) <= now |
