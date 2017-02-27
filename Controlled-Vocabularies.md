@@ -1,64 +1,141 @@
 ###**The definitive list of Darwin Core fields that have recommendations to follow a controlled vocabulary is:**
-Note that in bold are the Darwin Core classes to which the terms belong.
 
-| _Record-level terms_ | _Recommended_ |
-| :-- | :---------- |
-| dcterms:type | DCMI Type Vocabulary |
-| dcterms:language | RFC 4646 |
-| basisOfRecord | Darwin Core classes |
-
-| _Occurrence terms_ | _Recommended_ |
-| :-- | :---------- |
-| sex | |
-| lifeStage | |
-| reproductiveCondition | |
-| behavior | |
-| establishmentMeans | |
-| occurrenceStatus | |
-| disposition | |
-
-| _Organism terms_ | _Recommended_ |
-| :-- | :---------- |
-| organismScope | |
-
-| _Event terms_ | _Recommended_ |
-| :-- | :---------- |
-| sampleSizeUnit | Ontology of Units of Measure |
-
-
-| _Location terms_ | _Recommended_ |
-| :-- | :---------- |
-| higherGeographyID | Getty Thesaurus of Geographic Names |
-| continent | Getty Thesaurus of Geographic Names |
-| waterbody | Getty Thesaurus of Geographic Names |
-| islandGroup | Getty Thesaurus of Geographic Names |
-| island | Getty Thesaurus of Geographic Names |
-| country | Getty Thesaurus of Geographic Names |
-| countryCode | ISO 3166-1-alpha-2 |
-| geodeticDatum | EPSG |
-| verbatimCoordinateSystem | |
-| verbatimSRS | EPSG |
-| georeferenceVerificationStatus | {'requires verification', 'verified by collector', or 'verified by curator' } |
-
-
-| _Identification terms_ | _Recommended_ |
-| :-- | :---------- |
-| identificationVerificationStatus | HISPID/ABCD |
-
-| _Taxon terms_ | _Recommended_ |
-| :-- | :---------- |
-| taxonRank | |
-| nomenclaturalCode | |
-| taxonomicStatus | |
-
-| _MeasurementOrFact terms_ | _Recommended_ |
-| :-- | :---------- |
-| measurementType | |
-| measurementUnit | International System of Units (SI) |
-
-| _ResourceRelationship terms_ | _Recommended_ |
-| :-- | :---------- |
-| relationshipOfResource | |
+<table>
+  <tr>
+    <th align="left"><b>Class</b></th>
+    <th align="left"><b>Term</b></th>
+    <th align="left"><b>Recommended</b></th>
+  </tr>
+  <tr>
+    <td rowspan="3"><i><b>Record-level</b></i></td>
+    <td>dcterms:type</td>
+    <td>DCMI Type Vocabulary</td>
+  </tr>
+  <tr>
+    <td>dcterms:language</td>
+    <td>RFC 4646</td>
+  </tr>
+  <tr>
+    <td>basisOfRecord</td>
+    <td>Darwin Core classes</td>
+  </tr>
+  <tr>
+    <td rowspan="7"><i><b>Occurrence</b></i></td>
+    <td>sex</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>lifeStage</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>reproductiveCondition</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>behavior</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>establishmentMeans</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>occurrenceStatus</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>disposition</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><i><b>Organism</b></i></td>
+    <td>organismScope</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><i><b>Event</b></i></td>
+    <td>sampleSizeUnit</td>
+    <td>Ontology of Units of Measure</td>
+  </tr>
+  <tr>
+    <td rowspan="11"><i><b>Location</b></i></td>
+    <td>higherGeographyID</td>
+    <td>Getty Thesaurus of Geographic Names</td>
+  </tr>
+  <tr>
+    <td>continent</td>
+    <td>Getty Thesaurus of Geographic Names</td>
+  </tr>
+  <tr>
+    <td>waterbody</td>
+    <td>Getty Thesaurus of Geographic Names</td>
+  </tr>
+  <tr>
+    <td>islandGroup</td>
+    <td>Getty Thesaurus of Geographic Names</td>
+  </tr>
+  <tr>
+    <td>island</td>
+    <td>Getty Thesaurus of Geographic Names</td>
+  </tr>
+  <tr>
+    <td>country</td>
+    <td>Getty Thesaurus of Geographic Names</td>
+  </tr>
+  <tr>
+    <td>countryCode</td>
+    <td>ISO 3166-1-alpha-2</td>
+  </tr>
+  <tr>
+    <td>geodeticDatum</td>
+    <td>EPSG</td>
+  </tr>
+  <tr>
+    <td>verbatimCoordinateSystem</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>verbatimSRS</td>
+    <td>EPSG</td>
+  </tr>
+  <tr>
+    <td>georeferenceVerificationStatus</td>
+    <td>{'requires verification', 'verified by collector', or 'verified by curator' }</td>
+  </tr>
+  <tr>
+    <td><i><b>Identification</b></i></td>
+    <td>identificationVerificationStatus</td>
+    <td>HISPID/ABCD</td>
+  </tr>
+  <tr>
+    <td rowspan="3"><i><b>Taxon</b></i></td>
+    <td>taxonRank</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>nomenclaturalCode</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>taxonomicStatus</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td rowspan="2"><i><b>MeasurementOrFact</b></i></td>
+    <td>measurementType</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>measurementUnit</td>
+    <td>International System of Units (SI)</td>
+  </tr>
+  <tr>
+    <td><i><b>ResourceRelationship</b></i></td>
+    <td>relationshipOfResource</td>
+    <td></td>
+  </tr>
+</table>
 
 ###**Other Darwin Core fields that have inherent restrictions on values are:**
 
