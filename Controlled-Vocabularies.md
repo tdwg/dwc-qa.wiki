@@ -1,4 +1,4 @@
-###**The definitive list of Darwin Core fields that have recommendations to follow a controlled vocabulary is:**
+###**Following is the list of Darwin Core fields that have recommendations to follow a controlled vocabulary:**
 
 <table>
   <tr>
