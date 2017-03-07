@@ -4,7 +4,7 @@
 | :------------- | :---: | :-----------: | :---: |
 | [Introduction to Darwin Core Hour](https://docs.google.com/presentation/d/1yc7ZtJrwmkbCaiU7fze6igMA9sQIsgRf1w19agaHfQc/edit?usp=sharing) | [Vimeo](https://vimeo.com/idigbio/review/203288520/0d6ebbd70c) | [2017-02-07](http://idigbio.adobeconnect.com/p200obyl8yp/) | [Chapter 0](#chapter0) | 
 [Introduction to Darwin Core](https://docs.google.com/presentation/d/1CZ5Jf9qm4WCLOJpyfqLuKKP9InkT2JUqxwD2-gFumfA/edit?usp=sharing) | [Vimeo](https://vimeo.com/idigbio/review/203288520/0d6ebbd70c) | [2017-02-07](http://idigbio.adobeconnect.com/p200obyl8yp/) | [Chapter 1](#chapter1) | 
-Even Simple is Hard | Vimeo | 2017-03-07 | [Chapter 2](#chapter2)
+[Even Simple is Hard](https://docs.google.com/presentation/d/1Ia1eXmUM0a3u8IpLwqj-JUDmVC_NG78NP2uYTVDm3vE/edit?usp=sharing) | Vimeo | 2017-03-07 | [Chapter 2](#chapter2)
 Thousands of shades for “Controlled” Vocabularies | Vimeo | 2017-04-04 | [Chapter 3](#chapter3)
 
 
