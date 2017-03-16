@@ -1,16 +1,16 @@
 This text has been adapted from the documentation by TDWG Darwin Core Task Group, 2015, [http://rs.tdwg.org/dwc/terms/simple/index.htm] (http://rs.tdwg.org/dwc/terms/simple/index.htm).
 
-###**Table of Contents**
-[What is it? And why is it “simple”?](#whatisit)
 
-[But, there must be some rules to use Simple Darwin Core, right?](#rules)
+## Table of Contents
+<!-- MarkdownTOC -->
+1. [What is it? And why is it “simple”?](#whatisit)
+2. [But, there must be some rules to use Simple Darwin Core, right?](#rules)
+3. [Simple Darwin Core vs. Extensions](#simplevsextensions)
+4. [Darwin Core Extensions - just a brief intro](#extensionsintro)
+<!-- /MarkdownTOC -->
 
-[Simple Darwin Core vs. Extensions] (#simplevsextensions)
 
-[Darwin Core Extensions - just a brief intro] (#extensionsintro)
-
-
-##What is it? And why is it “simple”? <a name="whatisit"/></a>
+## What is it? And why is it “simple”? <a name="whatisit"/></a>
 
 Simple Darwin Core is a **subset of the terms** contained in the Darwin Core standard, those which are **of common use** across a wide variety of biodiversity applications. 
 We can think of using Simple Darwin Core as when using a plain spreadsheet, or a single database table, where we have rows and columns. Each row corresponds to a record, and each column corresponds to a particular term (or “field”). So, we can think of term names as field names. Therefore, Simple Darwin Core is simple in that it assumes (and allows) no structure beyond the concept of rows and columns. We can see an example in the figure below.
@@ -20,7 +20,7 @@ We can think of using Simple Darwin Core as when using a plain spreadsheet, or a
 Also, Simple Darwin Core has minimal restrictions on which fields are required: it requires none. You might argue that there should be certain required fields, that there isn't anything useful you can do without them. And that might be partially true, as a record with no fields in it wouldn't be very interesting. But then, requiring a particular field would mean that every record must have it, and that can be cumbersome, or even impossible in some cases. By having no required field restriction, Simple Darwin Core can be used to share any meaningful combination of fields - for example, to share "just names", or "just places", or observations of individuals detected in the wild at a given place and time following a method (a Darwin Core Occurrence). This flexibility promotes the reuse of the terms and sharing mechanisms for a wide variety of services.
 
 
-##But, there must be some rules to use Simple Darwin Core, right? <a name="rules"/></a>
+## But, there must be some rules to use Simple Darwin Core, right? <a name="rules"/></a>
 
 Well, to keep it simple, there are just a few general guiding principles on how to make the best use of Simple Darwin Core:
 
@@ -52,7 +52,7 @@ _**C. Some best practices when providing content:**_
 
 
 
-##Simple Darwin Core vs. Extensions <a name="simplevsextensions"/></a>
+## Simple Darwin Core vs. Extensions <a name="simplevsextensions"/></a>
 As we were saying before, Simple Darwin Core does not allow two fields to be called the same. This can represent a problem when we have different values of one same attribute for the same record. Let’s put this in two examples (and you can take a look at the graph below as well):
 
 **a.** Suppose we have a record which contains a total length measurement of some creature (total length = 194 cm). Where would we capture that information? Well, there are a couple of Simple Darwin Core terms that serve that purpose: measurementType, measurementValue, measurementUnit. Perfect, then we would use those three fields and populate them with the kind of measurement (“total length”), the actual value (194) and the units (cm), respectively.
@@ -61,7 +61,7 @@ As we were saying before, Simple Darwin Core does not allow two fields to be cal
 
 <img src="https://github.com/tdwg/dwc-qa/blob/master/internal/dwc_extensions.jpg">
 
-##Darwin Core Extensions - just a brief intro <a name="extensionsintro"/></a>
+## Darwin Core Extensions - just a brief intro <a name="extensionsintro"/></a>
 
 Darwin Core Extensions are simply that: extensions, sets of fields added to Simple Darwin Core that allow us to capture information that we would not be able to capture if we only used the terms included in Simple Darwin Core. Examples of extensions are “Extended Measurement Or Facts”, “Vernacular Names”, “Identification History”, “GGBN DNA Cloning”, among many others.
 
