@@ -51,8 +51,8 @@ _**C. Some best practices when providing content:**_
 10. If data are shared in lower quality than the original, use [dataGeneralizations] (http://rs.tdwg.org/dwc/terms/index.htm#dataGeneralizations) to say so.
 
 
-
-## Simple Darwin Core vs. Extensions <a name="simplevsextensions"/></a>
+<a name="simplevsextensions"/></a>
+## Simple Darwin Core vs. Extensions
 As we were saying before, Simple Darwin Core does not allow two fields to be called the same. This can represent a problem when we have different values of one same attribute for the same record. Let’s put this in two examples (and you can take a look at the graph below as well):
 
 **a.** Suppose we have a record which contains a total length measurement of some creature (total length = 194 cm). Where would we capture that information? Well, there are a couple of Simple Darwin Core terms that serve that purpose: measurementType, measurementValue, measurementUnit. Perfect, then we would use those three fields and populate them with the kind of measurement (“total length”), the actual value (194) and the units (cm), respectively.
@@ -61,7 +61,8 @@ As we were saying before, Simple Darwin Core does not allow two fields to be cal
 
 <img src="https://github.com/tdwg/dwc-qa/blob/master/internal/dwc_extensions.jpg">
 
-## Darwin Core Extensions - just a brief intro <a name="extensionsintro"/></a>
+<a name="extensionsintro"/></a>
+## Darwin Core Extensions - just a brief intro 
 
 Darwin Core Extensions are simply that: extensions, sets of fields added to Simple Darwin Core that allow us to capture information that we would not be able to capture if we only used the terms included in Simple Darwin Core. Examples of extensions are “Extended Measurement Or Facts”, “Vernacular Names”, “Identification History”, “GGBN DNA Cloning”, among many others.
 
