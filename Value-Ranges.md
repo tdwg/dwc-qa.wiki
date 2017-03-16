@@ -1,4 +1,4 @@
-#How to capture single / range values using Darwin Core
+# How to capture single / range values using Darwin Core
 Biodiversity data often presents attributes that can have single values or ranges of values. Examples of this are dates, where we can have the day in which a collecting event began and the day when it ended; elevations and depths, where we may have ranges of values within which a collecting event took place; or periods in time to which a fossil belongs.
 
 Darwin Core has a series of terms where to capture such ranges, as listed below:
@@ -45,6 +45,6 @@ For instance, another example would be earliestEpochOrLowestSeries and latestEpo
 
 Having analyzed this as we did, the recommendation would then be:
 
-###Recommendation on usage:
+### Recommendation on usage:
 **For attributes that allow the use of ranges of values, having two fields to capture lower and upper limits of the attribute, if you only have one value, populate both fields with the same value.**
 
