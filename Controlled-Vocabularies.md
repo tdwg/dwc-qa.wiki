@@ -1,4 +1,4 @@
-###**Following is the list of Darwin Core fields that have recommendations to follow a controlled vocabulary:**
+### **Following is the list of Darwin Core fields that have recommendations to follow a controlled vocabulary:**
 
 <table>
   <tr>
@@ -189,7 +189,7 @@
   </tr>
 </table>
 
-###**Other Darwin Core fields that have inherent restrictions on values are:**
+### **Other Darwin Core fields that have inherent restrictions on values are:**
 
 <table>
   <tr>
