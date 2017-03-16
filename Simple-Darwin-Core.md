@@ -9,8 +9,8 @@ This text has been adapted from the documentation by TDWG Darwin Core Task Group
 4. [Darwin Core Extensions - just a brief intro](#extensionsintro)
 <!-- /MarkdownTOC -->
 
-
-## What is it? And why is it “simple”? <a name="whatisit"/></a>
+<a name="whatisit"/></a>
+## What is it? And why is it “simple”?
 
 Simple Darwin Core is a **subset of the terms** contained in the Darwin Core standard, those which are **of common use** across a wide variety of biodiversity applications. 
 We can think of using Simple Darwin Core as when using a plain spreadsheet, or a single database table, where we have rows and columns. Each row corresponds to a record, and each column corresponds to a particular term (or “field”). So, we can think of term names as field names. Therefore, Simple Darwin Core is simple in that it assumes (and allows) no structure beyond the concept of rows and columns. We can see an example in the figure below.
@@ -19,8 +19,8 @@ We can think of using Simple Darwin Core as when using a plain spreadsheet, or a
 
 Also, Simple Darwin Core has minimal restrictions on which fields are required: it requires none. You might argue that there should be certain required fields, that there isn't anything useful you can do without them. And that might be partially true, as a record with no fields in it wouldn't be very interesting. But then, requiring a particular field would mean that every record must have it, and that can be cumbersome, or even impossible in some cases. By having no required field restriction, Simple Darwin Core can be used to share any meaningful combination of fields - for example, to share "just names", or "just places", or observations of individuals detected in the wild at a given place and time following a method (a Darwin Core Occurrence). This flexibility promotes the reuse of the terms and sharing mechanisms for a wide variety of services.
 
-
-## But, there must be some rules to use Simple Darwin Core, right? <a name="rules"/></a>
+<a name="rules"/></a>
+## But, there must be some rules to use Simple Darwin Core, right?
 
 Well, to keep it simple, there are just a few general guiding principles on how to make the best use of Simple Darwin Core:
 
