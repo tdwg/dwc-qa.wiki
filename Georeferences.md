@@ -1,6 +1,5 @@
 <p align="center"><img src="https://github.com/tdwg/dwc-qa/blob/master/internal/georefs.jpg" height="140" width="400"></p>
-#**<p align="center">Welcome to the Georeference Question & Answer page!</p>**#
-
+# **<p align="center">Welcome to the Georeference Question & Answer page!</p>
 
 ## Table of Contents
 <!-- MarkdownTOC -->
@@ -55,4 +54,3 @@ Definition: http://rs.tdwg.org/dwc/terms/index.htm#georeferenceVerificationStatu
 Translations: http://terms.tdwg.org/wiki/dwc:georeferenceVerificationStatus
 
 Lookup table: https://github.com/tucotuco/DwCVocabs/blob/master/vocabs/georeferenceVerificationstatus.txt
-
