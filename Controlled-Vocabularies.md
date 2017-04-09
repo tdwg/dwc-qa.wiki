@@ -1,5 +1,19 @@
-### **Following is the list of Darwin Core fields that have recommendations to follow a controlled vocabulary:**
+### **Following is the list of Darwin Core terms that have recommendations to follow a controlled vocabulary.**
 
+Please note that some of the terms are associated with / linked to recommended resources (for example, ISO codes). For  other terms, there are no exhaustive, comprehensive controlled vocabularies available. However, several efforts have been done to build controlled vocabularies. 
+We, the community, have started the process of gathering those scattered sources. 
+
+So far, you can find a **_preliminary compilation of controlled vocabularies_** in this file: [ControlledVocabs Resources](https://tinyurl.com/k7uwmwx). 
+
+That file is open for everyone to comment on, and we invite you do so!
+
+If you have a controlled vocabulary for any term in Darwin Core that recommends the use of a controlled vocabulary (see table below), please consider sharing it. To do so, you can:
+
+a) post an issue in this GitHub repository.
+
+b) send your message via the [Darwin Core Hour Input Form](https://tinyurl.com/zja2muz) . Don't forget to provide your email address so that we can get in contact.
+
+### Darwin Core terms that are recommended to use controlled vocabularies:
 <table>
   <tr>
     <th align="left"><b>Class</b></th>
