@@ -5,7 +5,7 @@ We, the community, have started the process of gathering those scattered sources
 
 So far, you can find a **_preliminary compilation of controlled vocabularies_** in this file: [ControlledVocabs Resources](https://tinyurl.com/k7uwmwx). 
 
-That file is open for everyone to comment on, and we invite you do so!
+That file is open for everyone to comment on, and we invite you to do so!
 
 If you have a controlled vocabulary for any term in Darwin Core that recommends the use of a controlled vocabulary (see table below), please consider sharing it. To do so, you can:
 
