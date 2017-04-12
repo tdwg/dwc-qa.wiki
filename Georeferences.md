@@ -59,6 +59,7 @@ Manufacturer's tend not to declare an accuracy for a GPS unit, because accuracy 
 ## georeferenceVerificationStatus
 **Definition**: http://rs.tdwg.org/dwc/terms/index.htm#georeferenceVerificationStatus<br>
 **Translations**: http://terms.tdwg.org/wiki/dwc:georeferenceVerificationStatus<br>
+**Related issues**: https://github.com/tdwg/dwc-qa/issues/32<br>
 **Lookup table**: For a list of distinct values of `georeferenceVerificationStatus` and recommended standard values for them, see https://github.com/tucotuco/DwCVocabs/blob/master/kurator/georeferenceverificationstatus.txt
 
 **Question**: Do you use the georeferenceVerificationStatus field? Do you know if or how researchers have used this field?<br>
@@ -70,6 +71,7 @@ In all cases, the field `georeferencedBy` should indicate the person responsible
 ## pointRadiusSpatialFit
 **Definition**: http://rs.tdwg.org/dwc/terms/index.htm#pointRadiusSpatialFit<br>
 **Translations**: http://terms.tdwg.org/wiki/dwc:pointRadiusSpatialFit<br>
+**Related issues**: https://github.com/tdwg/dwc-qa/issues/31
 **Further explanation**: [Guide to Best Practices for Georeferencing](http://www.gbif.org/resource/80536) Chapter "Georeferencing Legacy Data" Section 6, "Determining Spatial Fit".
 
 **Question**: Does anyone record or serve pointRadiusSpatialFit? If so, can you explain how researchers might find this information useful?<br>
