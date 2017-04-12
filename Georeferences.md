@@ -13,6 +13,7 @@
 ## coordinatePrecision
 **Definition**: http://rs.tdwg.org/dwc/terms/index.htm#coordinatePrecision<br>
 **Translations**: http://terms.tdwg.org/wiki/dwc:coordinatePrecision<br>
+**Related issues**: https://github.com/tdwg/dwc-qa/issues/23
 **Further reading**: There is a nice treatment of accuracy and precision, including references to GPS capabilities, at [http://gis.stackexchange.com/questions/8650/measuring-accuracy-of-latitude-and-longitude](http://gis.stackexchange.com/questions/8650/measuring-accuracy-of-latitude-and-longitude).
 
 **Question**: Does anyone record or serve coordinatePrecision? If so, can you explain how researchers might find this information useful?<br>
