@@ -15,12 +15,12 @@
 **Translations**: http://terms.tdwg.org/wiki/dwc:coordinatePrecision<br>
 **Further reading**: There is a nice treatment of accuracy and precision, including references to GPS capabilities, at [http://gis.stackexchange.com/questions/8650/measuring-accuracy-of-latitude-and-longitude](http://gis.stackexchange.com/questions/8650/measuring-accuracy-of-latitude-and-longitude).
 
-**Question**: Does anyone record or serve coordinatePrecision? If so, can you explain how researchers might find this information useful?
+**Question**: Does anyone record or serve coordinatePrecision? If so, can you explain how researchers might find this information useful?<br>
 **Answer**: The term `coordinatePrecision` is populated fairly often, especially in contexts that use grid cells based on geographic coordinates (e.g., 1 degree grid cell).  In this context, in the absence of `coordinateUncertaintyInMeters` or `footprintWKT`, a point-radius or bounding box could be determined from the `decimalLatitude`, `decimalLongitude` and `coordinatePrecision`. The term `coordinatePrecision` could be used in records that have `coordinateUncertaintyInMeters` as well to highlight that the coordinates, as given, are of a particular precision that cannot be captured by the coordinates themselves (e.g., the coordinates 34.5, -117.25 could refer to a location with indeterminate very high precision, or roughly, to a location with a precision of a 15 minutes). If the `coordinateUncertaintyInMeters` is given and calculated faithfully, the `coordinatePrecision` adds an indicator of how much of the uncertainty is due to imprecision.
 
 Researchers would find `coordinatePrecision` particularly useful to understand how specific the coordinates are in the absence of a point-radius or other geometry.
 
-**Question**: What are acceptable values for `coordinatePrecision`? 
+**Question**: What are acceptable values for `coordinatePrecision`?<br>
 **Answer**: Following is a table showing the English language equivalent and the `coordinatePrecision` value. The `coordinatePrecision` value of any missing precisions should be possible to interpolate.
 
 | **coordinate precision** | **`coordinatePrecision`** |
@@ -45,13 +45,13 @@ Researchers would find `coordinatePrecision` particularly useful to understand h
 
 \* these three levels of precision are commonly found on commercial GPS devices in the three modes: decimal degrees, degrees decimal minutes, and degrees minutes seconds.
 
-**Question**: Does `coordinatePrecision` represent the precision of the physical instrument (e.g. GPS) used to "read" the `decimalLatitude` and `decimalLongitude`? If yes, does it represent the manufacturer declared value or the value read on the unit when the event occurred?
+**Question**: Does `coordinatePrecision` represent the precision of the physical instrument (e.g. GPS) used to "read" the `decimalLatitude` and `decimalLongitude`? If yes, does it represent the manufacturer declared value or the value read on the unit when the event occurred?<br>
 **Answer**: Strictly speaking, no. The `coordinatePrecision` is a numerical value to represent the precision of the coordinates provided in `decimalLatitude` and `decimalLongitude`, with values such as those given in the table above. It may or may not have anything to do with a GPS, and almost certainly has nothing to do with the *accuracy* of the GPS, even if a GPS was used to determine the coordinates.  Though poor coordinate precision can affect accuracy, GPS accuracy is a distinct measure. Both accuracy and precision contribute to `coordinateUncertaintyInMeters`.  The distinction between these concepts, and how they contribute to uncertainty is taught in georeferencing workshops and is not trivial. These concepts are covered in the [Georeferencing Quick Reference Guide](https://github.com/tdwg/dwc-qa/blob/master/data/documents/GeoreferencingQuickReferenceGuide.pdf), [The point-radius method for georeferencing locality descriptions and
 calculating associated uncertainty](http://manisnet.org/Wieczoreketal2004PointRadius.pdf), and the [Guide to Best Practices for Georeferencing](http://www.gbif.org/resource/80536). The [Georeferencing Calculator](http://manisnet.org/gci2.html) can be used to explore the effects of precision and accuracy on 'coordinateUncertaintyInMeters`.
 
 Manufacturer's tend not to declare an accuracy for a GPS unit, because accuracy is more dependent on environment and satellite configuration at the place and time of the `Event` than anything inherent in the device. Some GPS units do declare "accuracy" in their interfaces, but this is a theoretical accuracy based on current conditions, not a measured accuracy.
 
-**Question**: Can `coordinatePrecision` be calculated retrospectively?
+**Question**: Can `coordinatePrecision` be calculated retrospectively?<br>
 **Answer**: Strictly speaking, no. However, one can infer the minimum `coordinatePrecision` of a coordinate pair, or the `coordinatePrecision` for the coordinates in a data set, if they are consistent. For example, if the `decimalLatitude` and `decimalLongitude` values in an entire data set are given to two decimal places and all of the decimal parts are multiples of a quarter degree (.00, .25, .50, .75), one could infer that the `coordinatePrecision` for each record was to the nearest quarter of a degree, or 0.25. Note that this inference could be much weaker for a single coordinate pair. 
 
 <a name="georeferenceVerificationStatus"></a>
@@ -60,7 +60,7 @@ Manufacturer's tend not to declare an accuracy for a GPS unit, because accuracy 
 **Translations**: http://terms.tdwg.org/wiki/dwc:georeferenceVerificationStatus<br>
 **Lookup table**: https://github.com/tucotuco/DwCVocabs/blob/master/vocabs/georeferenceVerificationstatus.txt
 
-**Question**: Do you use the georeferenceVerificationStatus field? Do you know if or how researchers have used this field?
+**Question**: Do you use the georeferenceVerificationStatus field? Do you know if or how researchers have used this field?<br>
 **Answer**: The intention of the `georeferenceVerificationStatus` field is to avoid repeating work unnecessarily. Darwin Core documentation of `georeferenceVerificationStatus` recommends exactly three possible non-null values for this field ('**verified by collector**', '**verified by curator**', and '**requires verification**'). The utility of this field is best realized in the source data to distinguish between georeferences that are as good as they could ever be ('**verified by collector**'), from those that have had lesser degrees of validation. To be '**verified by collector**' means that the collector has seen the occurrence mapped and verified that no more specific georeference can be made. In the absence of the collector's verification, '**verified by curator**' indicates that all available resources (which ought to be captured in `georeferenceSources`) have been use to make the georeference as specific as it can be. Both of these verification statuses indicate to a researcher (and indeed to the data custodian) that there is little that can be done to improve on the georeference, thus avoiding unnecessary work in those cases where questions about the veracity of the georeference arise. Any other state of a record should have a `georeferenceVerificationStatus` of '**requires verification**'. 
 
 In all cases, the field `georeferencedBy` should indicate the person responsible for asserting the veracity of the georeference as given. The `georeferenceVerificationStatus` field is in common use in collections that value georeferences and the effort expended to determine them, because georeferencing well is not trivial.
@@ -77,5 +77,5 @@ Prior to publishing data sets to IPT, participating partners in VertNet use a [l
 **Translations**: http://terms.tdwg.org/wiki/dwc:pointRadiusSpatialFit<br>
 **Further explanation**: [Guide to Best Practices for Georeferencing](http://www.gbif.org/resource/80536) Chapter "Georeferencing Legacy Data" Section 6, "Determining Spatial Fit".
 
-**Question**: Does anyone record or serve pointRadiusSpatialFit? If so, can you explain how researchers might find this information useful?
+**Question**: Does anyone record or serve pointRadiusSpatialFit? If so, can you explain how researchers might find this information useful?<br>
 **Answer**: This field is rarely used. It is meant to give a measure of how well the point-radius matches the actual geometry of the locality. A researcher could use it as a filter to distinguish between localities that are well-represented by the point-radius (`pointRadiusSpatialFit` very close to 1.0) from those that are not (`pointRadiusSpatialFit` = 0, null, or much greater than 1). Unless the `pointRadiusSpatialFit` is 1, 0, or null, or the original geometry is a bounding box, the `pointRadiusSpatialFit` can be onerous to determine.
