@@ -71,7 +71,7 @@ In all cases, the field `georeferencedBy` should indicate the person responsible
 ## pointRadiusSpatialFit
 **Definition**: http://rs.tdwg.org/dwc/terms/index.htm#pointRadiusSpatialFit<br>
 **Translations**: http://terms.tdwg.org/wiki/dwc:pointRadiusSpatialFit<br>
-**Related issues**: https://github.com/tdwg/dwc-qa/issues/31
+**Related issues**: https://github.com/tdwg/dwc-qa/issues/31<br>
 **Further explanation**: [Guide to Best Practices for Georeferencing](http://www.gbif.org/resource/80536) Chapter "Georeferencing Legacy Data" Section 6, "Determining Spatial Fit".
 
 **Question**: Does anyone record or serve pointRadiusSpatialFit? If so, can you explain how researchers might find this information useful?<br>
