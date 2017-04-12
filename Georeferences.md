@@ -13,6 +13,7 @@
 ## coordinatePrecision
 Definition: http://rs.tdwg.org/dwc/terms/index.htm#coordinatePrecision<br>
 Translations: http://terms.tdwg.org/wiki/dwc:coordinatePrecision
+Further reading: There is a nice treatment of accuracy and precision, including references to GPS capabilities, at [http://gis.stackexchange.com/questions/8650/measuring-accuracy-of-latitude-and-longitude](http://gis.stackexchange.com/questions/8650/measuring-accuracy-of-latitude-and-longitude).
 
 **Question**: Does anyone record or serve coordinatePrecision? If so, can you explain how researchers might find this information useful?
 
@@ -46,7 +47,16 @@ Researchers would find `coordinatePrecision` particularly useful to understand h
 
 \* these three levels of precision are commonly found on commercial GPS devices in the three modes: decimal degrees, degrees decimal minutes, and degrees minutes seconds.
 
-There is a nice treatment of accuracy and precision, including references to GPS capabilities, at [http://gis.stackexchange.com/questions/8650/measuring-accuracy-of-latitude-and-longitude](http://gis.stackexchange.com/questions/8650/measuring-accuracy-of-latitude-and-longitude).
+**Question**: Does `coordinatePrecision` represent the precision of the physical instrument (e.g. GPS) used to "read" the `decimalLatitude` and `decimalLongitude`? If yes, does it represent the manufacturer declared value or the value read on the unit when the event occurred?
+
+**Answer**: Strictly speaking, no. The `coordinatePrecision` is a numerical value to represent the precision of the coordinates provided in `decimalLatitude` and `decimalLongitude`, with values such as those given in the table above. It may or may not have anything to do with a GPS, and almost certainly has nothing to do with the *accuracy* of the GPS, even if a GPS was used to determine the coordinates.  Though poor coordinate precision can affect accuracy, GPS accuracy is a distinct measure. Both accuracy and precision contribute to `coordinateUncertaintyInMeters`.  The distinction between these concepts, and how they contribute to uncertainty is taught in georeferencing workshops and is not trivial. These concepts are covered in the [Georeferencing Quick Reference Guide](https://github.com/tdwg/dwc-qa/blob/master/data/documents/GeoreferencingQuickReferenceGuide.pdf), [The point-radius method for georeferencing locality descriptions and
+calculating associated uncertainty](http://manisnet.org/Wieczoreketal2004PointRadius.pdf), and the [Guide to Best Practices for Georeferencing](http://www.gbif.org/resource/80536). The [Georeferencing Calculator](http://manisnet.org/gci2.html) can be used to explore the effects of precision and accuracy on 'coordinateUncertaintyInMeters`.
+
+Manufacturer's tend not to declare an accuracy for a GPS unit, because accuracy is more dependent on environment and satellite configuration at the place and time of the `Event` than anything inherent in the device. Some GPS units do declare "accuracy" in their interfaces, but this is a theoretical accuracy based on current conditions, not a measured accuracy.
+
+**Question**: Can `coordinatePrecision` be calculated retrospectively?
+
+**Answer**: Strictly speaking, no. However, one can infer the minimum `coordinatePrecision` of a coordinate pair, or the `coordinatePrecision` for the coordinates in a data set, if they are consistent. For example, if the `decimalLatitude` and `decimalLongitude` values in an entire data set are given to two decimal places and all of the decimal parts are multiples of a quarter degree (.00, .25, .50, .75), one could infer that the `coordinatePrecision` for each record was to the nearest quarter of a degree, or 0.25. Note that this inference could be much weaker for a single coordinate pair. 
 
 <a name="georeferenceVerificationStatus"></a>
 ## georeferenceVerificationStatus
