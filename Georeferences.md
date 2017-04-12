@@ -1,6 +1,6 @@
 <p align="center"><img src="https://github.com/tdwg/dwc-qa/blob/master/internal/georefs.jpg" height="140" width="400"></p>
 
-# Welcome to the Georeference Question & Answer page!
+# Welcome to the Georeferences Question & Answer page!
 
 ## Table of Contents
 <!-- MarkdownTOC -->
