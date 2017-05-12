@@ -6,7 +6,9 @@
 [Introduction to Darwin Core](https://docs.google.com/presentation/d/1CZ5Jf9qm4WCLOJpyfqLuKKP9InkT2JUqxwD2-gFumfA/edit?usp=sharing) | [Vimeo](https://vimeo.com/idigbio/review/203288520/0d6ebbd70c) | [2017-02-07](http://idigbio.adobeconnect.com/p200obyl8yp/) | [Chapter 1](#chapter1) | 
 [Even Simple is Hard](https://docs.google.com/presentation/d/1Ia1eXmUM0a3u8IpLwqj-JUDmVC_NG78NP2uYTVDm3vE/edit?usp=sharing) | [Vimeo](https://vimeo.com/209909970) | [2017-03-07](http://idigbio.adobeconnect.com/p2ewna3h59c/) | [Chapter 2](#chapter2) |
 [Thousands of Shades for “Controlled” Vocabularies](https://docs.google.com/presentation/d/1rA2Y6U3CryNKQtAJcg9CvQ7GvOgn0_IlgMBg2KT29mE/edit?usp=sharing) | [Vimeo](https://vimeo.com/album/4407185/video/212404502) | [2017-04-04](http://idigbio.adobeconnect.com/p8iboc9x62j/) | [Chapter 3](#chapter3) |
-Evolution of Darwin Core Terms and Extensions - two extant examples for community input. [Part 1. Preparations](https://docs.google.com/presentation/d/1Ye6ayA3_CviHiXERmut9_4ph73ucbYGnPn33BH_gPH0/edit?usp=sharing) [Part 2. occurrenceStatus and establishmentMeans](https://docs.google.com/presentation/d/14S5ZgdVmRA76Cz-XNQf-omI4gn4XZm-usqg6ZpmcFrA/edit?usp=sharing)  | [Vimeo](https://vimeo.com/216167534​) | [2017-05-02](http://idigbio.adobeconnect.com/p46cvi3c2bi/) | [Chapter 4](#chapter4) |
+Evolution of Darwin Core Terms and Extensions - two extant examples for community input.
+[Part 1. Preparations](https://docs.google.com/presentation/d/1Ye6ayA3_CviHiXERmut9_4ph73ucbYGnPn33BH_gPH0/edit?usp=sharing) 
+[Part 2. occurrenceStatus and establishmentMeans](https://docs.google.com/presentation/d/14S5ZgdVmRA76Cz-XNQf-omI4gn4XZm-usqg6ZpmcFrA/edit?usp=sharing)  | [Vimeo](https://vimeo.com/216167534​) | [2017-05-02](http://idigbio.adobeconnect.com/p46cvi3c2bi/) | [Chapter 4](#chapter4) |
 [Darwin Core in Practice: Introduction to the GBIF IPT] | Vimeo | 2017-06 | [Chapter 5](#chapter5) |
 [Locality and Georeferenced Data (tentative title)] | Vimeo | 2017-07 | [Chapter 6](#chapter6) |
 
