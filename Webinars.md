@@ -51,3 +51,18 @@ This webinar introduces the GBIF IPT, the most widely used tool to publish and s
 
 <a name="chapter6"></a>
 ### Chapter 6. Darwin Core Hour: Locality and Georeferenced Data (tentative title)
+
+<a name="chapter7"></a>
+### Chapter 7. Darwin Core Hour: Aggregators (tentative title)
+
+<a name="chapter8"></a>
+### Chapter 8. Darwin Core Hour: TDWG-GBIF DQIG (tentative title)
+
+<a name="chapter9"></a>
+### Chapter 9. Darwin Core Hour: Kurator (tentative title)
+
+<a name="chapter10"></a>
+### Chapter 10. Darwin Core Hour: Audubon Media, 3D data, and beyond (tentative title)
+
+<a name="chapter11"></a>
+### Chapter 11. Darwin Core Hour: DwC Hour Year-end-review (tentative title)
