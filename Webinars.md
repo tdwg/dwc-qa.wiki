@@ -9,7 +9,7 @@
 Evolution of Darwin Core Terms and Extensions - two extant examples for community input.<br/>[Part 1. Preparations](https://docs.google.com/presentation/d/1Ye6ayA3_CviHiXERmut9_4ph73ucbYGnPn33BH_gPH0/edit?usp=sharing)<br/>[Part 2. occurrenceStatus and establishmentMeans](https://docs.google.com/presentation/d/14S5ZgdVmRA76Cz-XNQf-omI4gn4XZm-usqg6ZpmcFrA/edit?usp=sharing)  | [Vimeo](https://vimeo.com/216167534) | [2017-05-02](http://idigbio.adobeconnect.com/p46cvi3c2bi/) | [Chapter 4](#chapter4) |
 [Darwin Core in Practice: Introduction to the GBIF IPT] | Vimeo | 2017-06-13 | [Chapter 5](#chapter5) |
 [Locality and Georeferenced Data (tentative title)] | Vimeo | 2017-07 | [Chapter 6](#chapter6) |
-[Aggregators (tentative title)]<br/>GBIF (2017-08-15 4 PM CEST, 10 AM EDT)<br/>iDigBio<br/>VertNet<br/>ALA<br/>Canadensys| Vimeo | 2017-08 | [Chapter 7](#chapter7) |
+[Aggregators - a Darwin Core View (tentative title)]<br/>GBIF (2017-08-15 4 PM CEST, 10 AM EDT)<br/>iDigBio<br/>VertNet<br/>ALA<br/>Canadensys| Vimeo | 2017-08 | [Chapter 7](#chapter7) |
 [TDWG-GBIF DQIG (tentative title)] | Vimeo | 2017-09-06 (Oceania) 2017-09-05 (North America) | [Chapter 8](#chapter8) |
 [Kurator (tentative title)] | Vimeo | 2017-10 | [Chapter 9](#chapter9) |
 [Audubon Media, 3D data, and beyond (tentative title)] | Vimeo | 2017-11 | [Chapter 10](#chapter10) |
