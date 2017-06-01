@@ -11,10 +11,11 @@ Evolution of Darwin Core Terms and Extensions - two extant examples for communit
 [Locality and Georeferenced Data (tentative title)] | Vimeo | 2017-07 | [Chapter 6](#chapter6) |
 [Aggregators - a Darwin Core View (tentative title)]<br/>GBIF (2017-08-15 4 PM CEST, 10 AM EDT)<br/>iDigBio<br/>VertNet<br/>ALA<br/>Canadensys| Vimeo | 2017-08 | [Chapter 7](#chapter7) |
 [TDWG-GBIF DQIG (tentative title)] | Vimeo | 2017-09-06 (Oceania) 2017-09-05 (North America) | [Chapter 8](#chapter8) |
-[Kurator (tentative title)] | Vimeo | 2017-10 | [Chapter 9](#chapter9) |
-[Audubon Media, 3D data, and beyond (tentative title)] | Vimeo | 2017-11 | [Chapter 10](#chapter10) |
-[DwC Hour Year-end-review (tentative title)] | Vimeo | 2017-12 | [Chapter 11](#chapter11) |
-[Challenges in Combining Neontological and Paleontological Data (tentative title)] | Vimeo | 2017 or 2018 | |
+[Challenges in Combining Neontological and Paleontological Data (tentative title)] | Vimeo | 2017-09 | [Chapter 9(#chapter9) |
+[Kurator (tentative title)] | Vimeo | 2017-10 | [Chapter 10](#chapter10) |
+[Audubon Media, 3D data, and beyond (tentative title)] | Vimeo | 2017-11 | [Chapter 11](#chapter11) |
+[DwC Hour Year-end-review (tentative title)] | Vimeo | 2017-12 | [Chapter 12](#chapter12) |
+
 
 ## Chapter abstracts
 <a name="chapter0"></a>
