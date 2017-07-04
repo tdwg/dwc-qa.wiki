@@ -9,7 +9,7 @@
 Evolution of Darwin Core Terms and Extensions - two extant examples for community input.<br/>[Part 1. Preparations](https://docs.google.com/presentation/d/1Ye6ayA3_CviHiXERmut9_4ph73ucbYGnPn33BH_gPH0/edit?usp=sharing)<br/>[Part 2. occurrenceStatus and establishmentMeans](https://docs.google.com/presentation/d/14S5ZgdVmRA76Cz-XNQf-omI4gn4XZm-usqg6ZpmcFrA/edit?usp=sharing)  | [Vimeo](https://vimeo.com/216167534) | [2017-05-02](http://idigbio.adobeconnect.com/p46cvi3c2bi/) | [Chapter 4](#chapter4) |
 [Darwin Core in Practice: Introduction to the GBIF IPT](https://docs.google.com/presentation/d/1F-A0UKiAarI87s6xs8qsF00h3-aIr9bq9YChnVtUo_Q) | [Vimeo](https://vimeo.com/idigbio/review/221477895/4393ffe9b2) | [2017-06-13](http://idigbio.adobeconnect.com/ps7hz22eiyu9) | [Chapter 5](#chapter5) |
 Darwin Core in Practice: IPT Live Demo (excerpt of DwC Hour #5) | [Vimeo](https://vimeo.com/221572634) | 2017-06-13 | [Chapter 5](#chapter5) |
-[Locality and Georeferenced Data (tentative title)] | Vimeo | 2017-07 | [Chapter 6](#chapter6) |
+[Where am I, exactly? Darwin Core Georeferencing Terms<br/>] | Vimeo | 2017-07-11<br/>8am PDT, 11am EDT, 12pm GMT-3 | [Chapter 6](#chapter6) |
 [Aggregators - a Darwin Core View (tentative title)]<br/>GBIF (2017-08-15 4 PM CEST, 10 AM EDT)<br/>iDigBio (2017-08-15 430 PM CEST, 1030 AM EDT, 930 AM CDT)<br/>VertNet<br/>ALA<br/>Canadensys| Vimeo | 2017-08 | [Chapter 7](#chapter7) |
 [TDWG-GBIF DQIG (tentative title)] | Vimeo | 2017-09-06 (Oceania) 2017-09-05 (North America) | [Chapter 8](#chapter8) |
 [Challenges in Combining Neontological and Paleontological Data (tentative title)] | Vimeo | 2017-09 | [Chapter 9](#chapter9) |
@@ -52,7 +52,9 @@ Presenter Quentin Groom, at the Botanic Garden Meise, is a Data Scientist with a
 This webinar introduces the GBIF IPT, the most widely used tool to publish and share biodiversity data through the GBIF network. Demonstrating how to publish a species occurrence dataset, special emphasis will be given to how to properly map fields to DwC terms while complying with vocabularies and making sure to satisfy GBIF’s required and recommended terms. It will end with a brief look at the tool’s roadmap, with some essential information all IPT administrators need to be made aware of. 
 
 <a name="chapter6"></a>
-### Chapter 6. Darwin Core Hour: Locality and Georeferenced Data (tentative title)
+### Chapter 6. Darwin Core Hour: Where am I, exactly? Darwin Core Georeferencing Terms
+Abstract: 
+In this chapter of the Darwin Core Hour series, we will look in depth at two Darwin Core georeferencing terms that can be confusing when sharing location data: [coordinateUncertaintyInMeters](http://rs.tdwg.org/dwc/terms/index.htm#coordinateUncertaintyInMeters) and [coordinatePrecision](http://rs.tdwg.org/dwc/terms/index.htm#coordinatePrecision). We will cover these specific Location terms, along with related terms needed to understand their definitions, importance, and uses.  Finally, we will use these terms to demonstrate the process by which community feedback leads to improved Darwin Core documentation.
 
 <a name="chapter7"></a>
 ### Chapter 7. Darwin Core Hour: Aggregators (tentative title)
