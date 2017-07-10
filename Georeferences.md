@@ -14,7 +14,7 @@
 **Definition**: http://rs.tdwg.org/dwc/terms/index.htm#coordinatePrecision<br>
 **Translations**: http://terms.tdwg.org/wiki/dwc:coordinatePrecision<br>
 **Related issues**: https://github.com/tdwg/dwc-qa/issues/23<br>
-**Related webinar**: https://docs.google.com/presentation/d/1EhiK60cUA2ReHVf6eSvAvmZsWWYapmev8PKelFbSsA8/edit?usp=sharing<br>
+**Related [webinar](https://github.com/tdwg/dwc-qa/wiki/Webinars)**: [Where am I, exactly? Darwin Core Georeferencing Terms](https://docs.google.com/presentation/d/1EhiK60cUA2ReHVf6eSvAvmZsWWYapmev8PKelFbSsA8/edit?usp=sharing)<br>
 **Further reading**: There is a nice treatment of accuracy and precision, including references to GPS capabilities, at [http://gis.stackexchange.com/questions/8650/measuring-accuracy-of-latitude-and-longitude](http://gis.stackexchange.com/questions/8650/measuring-accuracy-of-latitude-and-longitude).
 
 **Question**: Does anyone record or serve coordinatePrecision? If so, can you explain how researchers might find this information useful?<br>
