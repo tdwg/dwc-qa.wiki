@@ -14,7 +14,7 @@ Aggregators - a Darwin Core View<br/>GBIF: free and open access to global biodiv
 [TDWG-GBIF DQIG (tentative title)] | Vimeo | 2017-09-06 (Oceania) 2017-09-05 (North America) | [Chapter 8](#chapter8) |
 [Challenges in Combining Neontological and Paleontological Data (tentative title)] | Vimeo | 2017-09 | [Chapter 9](#chapter9) |
 [Kurator (tentative title)] | Vimeo | 2017-10 | [Chapter 10](#chapter10) |
-[Audubon Media, 3D data, and beyond (tentative title)] | Vimeo | 2017-11 | [Chapter 11](#chapter11) |
+[Audubon Core and Biodiversity Media, 3D Data, and Beyond (tentative title)] | Vimeo | 2017-11 | [Chapter 11](#chapter11) |
 [DwC Hour Year-end-review (tentative title)] | Vimeo | 2017-12 | [Chapter 12](#chapter12) |
 
 
@@ -81,7 +81,7 @@ GBIF aggregates the world's biodiversity data from observations to checklists to
 
 <a name="chapter11"></a>
 ### Chapter 11. Darwin Core Hour: Audubon Core and Biodiversity Media, 3D Data, and Beyond (tentative title)
-The eleventh installment of the Darwin Core Hour webinar series will detail the use of the Audubon Core set of vocabularies in their use in the representation and description of biodiversity multimedia resources and collections. Furthermore, this webinar will demonstrate and explore the utility of the Audubon Core in specific use cases relating to the burgeoning field of 3D data acquisition, particularly as the ease and affordability of 3D data capture is becoming mainstream. This webinar will be presented by Gary Motz (@garymotz) who serves as the Biodiversity Informatics Manager and Digitization Coordinator for the Indiana University Center for Biological Research Collections.
+The eleventh installment of the Darwin Core Hour webinar series will detail the use of the Audubon Core set of vocabularies in their use in the representation and description of biodiversity multimedia resources and collections. Furthermore, this webinar will demonstrate and explore the utility of the Audubon Core in specific use cases relating to the burgeoning field of 3D data acquisition, particularly as the ease and affordability of 3D data capture is becoming mainstream. This webinar will be presented by Gary Motz (and others TBD). Gary serves as the Biodiversity Informatics Manager and Digitization Coordinator for the Indiana University Center for Biological Research Collections.
 
 <a name="chapter12"></a>
 ### Chapter 12. Darwin Core Hour: DwC Hour Year-end-review (tentative title)
