@@ -74,10 +74,14 @@ GBIF aggregates the world's biodiversity data from observations to checklists to
 ### Chapter 8. Darwin Core Hour: TDWG-GBIF DQIG (tentative title)
 
 <a name="chapter9"></a>
-### Chapter 9. Darwin Core Hour: Kurator (tentative title)
+### Chapter 9. Darwin Core Hour: Challenges in Combining Neontological and Paleontological Data (tentative title)
 
 <a name="chapter10"></a>
-### Chapter 10. Darwin Core Hour: Audubon Media, 3D data, and beyond (tentative title)
+### Chapter 10. Darwin Core Hour: Kurator (tentative title)
 
 <a name="chapter11"></a>
-### Chapter 11. Darwin Core Hour: DwC Hour Year-end-review (tentative title)
+### Chapter 11. Darwin Core Hour: Audubon Core and Biodiversity Media, 3D Data, and Beyond (tentative title)
+The eleventh installment of the Darwin Core Hour webinar series will detail the use of the Audubon Core set of vocabularies in their use in the representation and description of biodiversity multimedia resources and collections. Furthermore, this webinar will demonstrate and explore the utility of the Audubon Core in specific use cases relating to the burgeoning field of 3D data acquisition, particularly as the ease and affordability of 3D data capture is becoming mainstream. This webinar will be presented by Gary Motz (@garymotz) who serves as the Biodiversity Informatics Manager and Digitization Coordinator for the Indiana University Center for Biological Research Collections.
+
+<a name="chapter12"></a>
+### Chapter 12. Darwin Core Hour: DwC Hour Year-end-review (tentative title)
