@@ -12,11 +12,10 @@ Darwin Core in Practice: IPT Live Demo (excerpt of DwC Hour #5) | [Vimeo](https:
 [Where am I, exactly? Darwin Core Georeferencing Terms](https://docs.google.com/presentation/d/1EhiK60cUA2ReHVf6eSvAvmZsWWYapmev8PKelFbSsA8/edit?usp=sharing) | [Vimeo](https://vimeo.com/225132217) | [2017-07-11](http://idigbio.adobeconnect.com/piczk3aht1po) | [Chapter 6](#chapter6) |
 Aggregators - a Darwin Core View<br/>GBIF: free and open access to global biodiversity data (2017-08-15 4 PM CEST, 10 AM EDT)<br/>iDigBio (2017-08-15 430 PM CEST, 1030 AM EDT, 930 AM CDT)<br/>VertNet<br/>ALA<br/>Canadensys| Vimeo | 2017-08 | [Chapter 7](#chapter7) |
 [TDWG-GBIF DQIG (tentative title)] | Vimeo | 2017-09-06 (Oceania) 2017-09-05 (North America) | [Chapter 8](#chapter8) |
-[Challenges in Combining Neontological and Paleontological Data (tentative title)] | Vimeo | 2017-09 | [Chapter 9](#chapter9) |
-[Kurator (tentative title)] | Vimeo | 2017-10 | [Chapter 10](#chapter10) |
-[Audubon Core and Biodiversity Media, 3D Data, and Beyond (tentative title)] | Vimeo | 2017-11 | [Chapter 11](#chapter11) |
-[DwC Hour Year-end-review (tentative title)] | Vimeo | 2017-12 | [Chapter 12](#chapter12) |
-
+[Kurator (tentative title)] | Vimeo | 2017-10 | [Chapter 9](#chapter9) |
+[Audubon Core and Biodiversity Media, 3D Data, and Beyond (tentative title)] | Vimeo | 2017-11 | [Chapter 10](#chapter10) |
+[DwC Hour Year-end-review (tentative title)] | Vimeo | 2017-12 | [Chapter 11](#chapter11) |
+[Challenges in Combining Neontological and Paleontological Data (tentative title)] | Vimeo | 2018 | [Chapter](#chapter) |
 
 ## Chapter abstracts
 <a name="chapter0"></a>
@@ -74,14 +73,15 @@ GBIF aggregates the world's biodiversity data from observations to checklists to
 ### Chapter 8. Darwin Core Hour: TDWG-GBIF DQIG (tentative title)
 
 <a name="chapter9"></a>
-### Chapter 9. Darwin Core Hour: Challenges in Combining Neontological and Paleontological Data (tentative title)
-
-<a name="chapter10"></a>
 ### Chapter 10. Darwin Core Hour: Kurator (tentative title)
 
-<a name="chapter11"></a>
+<a name="chapter10"></a>
 ### Chapter 11. Darwin Core Hour: Audubon Core and Biodiversity Media, 3D Data, and Beyond (tentative title)
 The eleventh installment of the Darwin Core Hour webinar series will detail the use of the Audubon Core set of vocabularies in their use in the representation and description of biodiversity multimedia resources and collections. Furthermore, this webinar will demonstrate and explore the utility of the Audubon Core in specific use cases relating to the burgeoning field of 3D data acquisition, particularly as the ease and affordability of 3D data capture is becoming mainstream. This webinar will be presented by Gary Motz (and others TBD). Gary serves as the Biodiversity Informatics Manager and Digitization Coordinator for the Indiana University Center for Biological Research Collections.
 
-<a name="chapter12"></a>
+<a name="chapter11"></a>
 ### Chapter 12. Darwin Core Hour: DwC Hour Year-end-review (tentative title)
+
+
+<a name="chapter"></a>
+### Chapter. Darwin Core Hour: Challenges in Combining Neontological and Paleontological Data (tentative title)
