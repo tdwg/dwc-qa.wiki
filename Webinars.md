@@ -11,7 +11,7 @@ Evolution of Darwin Core Terms and Extensions - two extant examples for communit
 Darwin Core in Practice: IPT Live Demo (excerpt of DwC Hour #5) | [Vimeo](https://vimeo.com/221572634) | 2017-06-13 | [Chapter 5](#chapter5) |
 [Where am I, exactly? Darwin Core Georeferencing Terms](https://docs.google.com/presentation/d/1EhiK60cUA2ReHVf6eSvAvmZsWWYapmev8PKelFbSsA8/edit?usp=sharing) | [Vimeo](https://vimeo.com/225132217) | [2017-07-11](http://idigbio.adobeconnect.com/piczk3aht1po) | [Chapter 6](#chapter6) |
 Aggregators - a Darwin Core View<br/>GBIF: free and open access to global biodiversity data (2017-08-15 4 PM CEST, 10 AM EDT)<br/>iDigBio (2017-08-15 430 PM CEST, 1030 AM EDT, 930 AM CDT)<br/>VertNet<br/>ALA<br/>Canadensys| Vimeo | 2017-08 | [Chapter 7](#chapter7) |
-[TDWG-GBIF DQIG (tentative title)] | Vimeo | 2017-09-06 (Oceania) 2017-09-05 (North America) | [Chapter 8](#chapter8) |
+[A bite from the core - testing for data quality] | Vimeo | 7 AM Wednesday Sept 6th (Tasmania), 5 PM Tuesday Sept 5th (USA EDT), 6 PM Tuesday Sept 5th (Buenos Aires), 21:00 UTC Tues Sept 5th | [Chapter 8](#chapter8) |
 [Kurator (tentative title)] | Vimeo | 2017-10 | [Chapter 9](#chapter9) |
 [Audubon Core and Biodiversity Media, 3D Data, and Beyond (tentative title)] | Vimeo | 2017-11 | [Chapter 10](#chapter10) |
 [DwC Hour Year-end-review (tentative title)] | Vimeo | 2017-12 | [Chapter 11](#chapter11) |
