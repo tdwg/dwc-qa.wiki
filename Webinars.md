@@ -70,7 +70,9 @@ GBIF aggregates the world's biodiversity data from observations to checklists to
 > iDigBio's scope is focussed on vouchered specimen data. In addition, we accept all attendant information related to the specimen including media, relevant genetic information, and trait data. iDigBio preserves the original data as sent to us by the data provider, and enhances the data via an index according to a set of data quality metrics for improved searchability for researchers and the data providers alike. Through iDigBio, any biocollection on the planet can extend the reach of their collections. We facilitate research use of biocollections data and strive to make it easy for researchers to show what's possible with the data. 
 
 <a name="chapter8"></a>
-### Chapter 8. Darwin Core Hour: TDWG-GBIF DQIG (tentative title)
+### Chapter 8. Darwin Core Hour: A bite from the core - testing for data quality
+In this upcoming episode of Darwin Core Hour (DCH), we head down under to join Arthur D. Chapman and Lee Belbin for a conversation about Darwin Core and Data Quality. We'll hear about collaborative efforts across the aggregator community (specifically GBIF, ALA, iDigBio, and VertNet) to harmonize data quality algorithms for downstream data use by researchers, developers, data providers, etc. These efforts are the result of the Biodiversity Information Standards (TDWG) Data Quality Interest Group (DQIG) work to develop a suite of common, shared tests and data format expectations for use by aggregators.
+Read more about these Test and Assertions on the DQIG Wiki https://github.com/tdwg/bdq/wiki/Task-Group-2-(Tests-and-Assertions)-of-the-'Data-Quality'-Interest-Group-seek-your-comments
 
 <a name="chapter9"></a>
 ### Chapter 10. Darwin Core Hour: Kurator (tentative title)
