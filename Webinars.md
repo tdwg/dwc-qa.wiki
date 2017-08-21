@@ -10,8 +10,8 @@ Evolution of Darwin Core Terms and Extensions - two extant examples for communit
 [Darwin Core in Practice: Introduction to the GBIF IPT](https://docs.google.com/presentation/d/1F-A0UKiAarI87s6xs8qsF00h3-aIr9bq9YChnVtUo_Q) | [Vimeo](https://vimeo.com/idigbio/review/221477895/4393ffe9b2) | [2017-06-13](http://idigbio.adobeconnect.com/ps7hz22eiyu9) | [Chapter 5](#chapter5) |
 Darwin Core in Practice: IPT Live Demo (excerpt of DwC Hour #5) | [Vimeo](https://vimeo.com/221572634) | 2017-06-13 | [Chapter 5](#chapter5) |
 [Where am I, exactly? Darwin Core Georeferencing Terms](https://docs.google.com/presentation/d/1EhiK60cUA2ReHVf6eSvAvmZsWWYapmev8PKelFbSsA8/edit?usp=sharing) | [Vimeo](https://vimeo.com/225132217) | [2017-07-11](http://idigbio.adobeconnect.com/piczk3aht1po) | [Chapter 6](#chapter6) |
-Aggregators - a Darwin Core View<br/>[GBIF & iDigBio](https://docs.google.com/presentation/d/1N4JPj5TnCKcfVVa7OqHfKjolnrMG90U6hHzAXo2i9a8/edit?usp=sharing) | [Vimeo](https://vimeo.com/229759064) | [GBIF & iDigBio 2017-08-15](http://idigbio.adobeconnect.com/pjkbe6j6yljb/?OWASP_CSRFTOKEN=1b2485174a9e340bed05188cff572c35d3aaaac82add77a3f314658e6a7bdef8) | [Chapter 7](#chapter7) |
-Aggregators - a Darwin Core View<br/>[VertNet] | [Vimeo] | [2017-08-15] | [Chapter 7](#chapter7) |
+Aggregators - a Darwin Core View<br/>[GBIF & iDigBio](https://docs.google.com/presentation/d/1N4JPj5TnCKcfVVa7OqHfKjolnrMG90U6hHzAXo2i9a8/edit?usp=sharing) | [Vimeo](https://vimeo.com/229759064) | [2017-08-15](http://idigbio.adobeconnect.com/pjkbe6j6yljb/?OWASP_CSRFTOKEN=1b2485174a9e340bed05188cff572c35d3aaaac82add77a3f314658e6a7bdef8) | [Chapter 7](#chapter7) |
+Aggregators - a Darwin Core View<br/>[VertNet] | [Vimeo] | [2017-08-29] | [Chapter 7a](#chapter7a) |
 [A bite from the core - testing for data quality] | Vimeo | 7 AM Wednesday Sept 6th (Tasmania), 5 PM Tuesday Sept 5th (USA EDT), 6 PM Tuesday Sept 5th (Buenos Aires), 21:00 UTC Tues Sept 5th | [Chapter 8](#chapter8) |
 [Kurator (tentative title)] | Vimeo | 2017-10 | [Chapter 9](#chapter9) |
 [Audubon Core and Biodiversity Media, 3D Data, and Beyond (tentative title)] | Vimeo | 2017-11 | [Chapter 10](#chapter10) |
@@ -69,6 +69,10 @@ GBIF aggregates the world's biodiversity data from observations to checklists to
 
 #### iDigBio: aggregating and enhancing vouchered global biocollections data
 > iDigBio's scope is focussed on vouchered specimen data. In addition, we accept all attendant information related to the specimen including media, relevant genetic information, and trait data. iDigBio preserves the original data as sent to us by the data provider, and enhances the data via an index according to a set of data quality metrics for improved searchability for researchers and the data providers alike. Through iDigBio, any biocollection on the planet can extend the reach of their collections. We facilitate research use of biocollections data and strive to make it easy for researchers to show what's possible with the data. 
+
+<a name="chapter7a"></a>
+### Chapter 7a. Darwin Core Hour: (More Than Vert)Net
+In this Darwin Core Hour we will follow up in the series on aggregator perspectives with a view from VertNet. Though the taxonomic scope of VertNet as a biodiversity data aggregator is focussed on Chordates, VertNet serves a broader biodiversity data mobilization role that has no taxonomic or geographic boundaries. As an Associate Participant in GBIF, VertNet is also involved in a wide variety of other community services, including the development of, promotion of, and training on biodiversity data standards and data quality. In this webinar we will explore the series of services that VertNet provides, such as migration and data quality processes, as well as its unique extracting and searching capabilities, which allow content such as trait data (e.g., body mass and length) to be sought and retrieved. We will discuss VertNet's role in the broader data mobilization framework and how that relates to other biodiversity data sharing initiatives.
 
 <a name="chapter8"></a>
 ### Chapter 8. Darwin Core Hour: A bite from the core - testing for data quality
