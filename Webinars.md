@@ -58,7 +58,7 @@ In this chapter of the Darwin Core Hour series, we will look in depth at two Dar
 
 <a name="chapter7"></a>
 ### Chapter 7. Darwin Core Hour: Aggregators - a Darwin Core View
-In this next Darwin Core Hour Series, we shift to the viewpoint of large biodiversity data aggregators including: GBIF, iDigBio, VertNet, ALA, and Canadensys. In this session, we welcome GBIF and iDigBio.
+In this next Darwin Core Hour Series, we shift to the viewpoint of large biodiversity data aggregators such as GBIF, iDigBio, VertNet, ALA, and Canadensys. In this session, we welcome GBIF and iDigBio.
 
 GBIF aggregates the world's biodiversity data from observations to checklists to biological specimen data. iDigBio aggregates specimen data, not observations or checklists. The Darwin Core Standard plays a key role in the standardization of biodiversity data and in the design and implementation of strategies to improve data quality. Many people wonder what happens to their data after they provide it to an aggregator. Find out the answers to such questions as: what does the aggregator do to assess fitness of the data?, what are the most common data issues seen?, what does the aggregator do to data to make it easier to find when searching an aggregator database?, and how does sharing data with an aggregator benefit me as a collection manager/curator/researcher/data scientist?
 
@@ -71,7 +71,7 @@ GBIF aggregates the world's biodiversity data from observations to checklists to
 > iDigBio's scope is focussed on vouchered specimen data. In addition, we accept all attendant information related to the specimen including media, relevant genetic information, and trait data. iDigBio preserves the original data as sent to us by the data provider, and enhances the data via an index according to a set of data quality metrics for improved searchability for researchers and the data providers alike. Through iDigBio, any biocollection on the planet can extend the reach of their collections. We facilitate research use of biocollections data and strive to make it easy for researchers to show what's possible with the data. 
 
 <a name="chapter7a"></a>
-### Chapter 7a. Darwin Core Hour: (More Than Vert)Net
+### Chapter 7a. Darwin Core Hour: The Aggregator's Viewpoint - (More Than Vert)Net
 In this Darwin Core Hour we will follow up in the series on aggregator perspectives with a view from VertNet. Though the taxonomic scope of VertNet as a biodiversity data aggregator is focussed on Chordates, VertNet serves a broader biodiversity data mobilization role that has no taxonomic or geographic boundaries. As an Associate Participant in GBIF, VertNet is also involved in a wide variety of other community services, including the development of, promotion of, and training on biodiversity data standards and data quality. In this webinar we will explore the series of services that VertNet provides, such as migration and data quality processes, as well as its unique extracting and searching capabilities, which allow content such as trait data (e.g., body mass and length) to be sought and retrieved. We will discuss VertNet's role in the broader data mobilization framework and how that relates to other biodiversity data sharing initiatives.
 
 <a name="chapter8"></a>
