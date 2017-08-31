@@ -11,7 +11,7 @@ If you have a controlled vocabulary for any term in Darwin Core that recommends 
 
 a) post an issue in this GitHub repository.
 
-b) send your message via the [Darwin Core Hour Input Form](https://tinyurl.com/zja2muz) . Don't forget to provide your email address so that we can get in contact.
+b) send your message via the [Darwin Core Hour Input Form](https://tinyurl.com/zja2muz). Don't forget to provide your email address so that we can get in contact.
 
 ### Darwin Core terms that are recommended to use controlled vocabularies:
 <table>
