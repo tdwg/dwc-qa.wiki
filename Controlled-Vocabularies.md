@@ -37,7 +37,7 @@ b) send your message via the [Darwin Core Hour Input Form](https://tinyurl.com/z
     <td>basisOfRecord</td>
     <td>
       <a href="http://rs.tdwg.org/dwc/terms/index.htm">
-       Dawin Core classes
+       Darwin Core classes
       </a>
      </td>
   </tr>
