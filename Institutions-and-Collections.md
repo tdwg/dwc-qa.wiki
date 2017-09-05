@@ -1,4 +1,4 @@
-# Please explain and provide examples for institutionCode, collectionCode, datasetName, insitutionID, collectionID, and datasetID
+# Please explain and provide examples for institutionCode, collectionCode, datasetName, institutionID, collectionID, and datasetID
 
 The original question posed to the DwC Hour Team
 > How is the term "collectionCode" supposed to be used? Are there any existing standards recommendations?
