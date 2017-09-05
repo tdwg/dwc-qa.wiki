@@ -12,8 +12,8 @@ Darwin Core in Practice: IPT Live Demo (excerpt of DwC Hour #5) | [Vimeo](https:
 [Where am I, exactly? Darwin Core Georeferencing Terms](https://docs.google.com/presentation/d/1EhiK60cUA2ReHVf6eSvAvmZsWWYapmev8PKelFbSsA8/edit?usp=sharing) | [Vimeo](https://vimeo.com/225132217) | [2017-07-11](http://idigbio.adobeconnect.com/piczk3aht1po) | [Chapter 6](#chapter6) |
 Aggregators - a Darwin Core View<br/>[GBIF & iDigBio](https://docs.google.com/presentation/d/1N4JPj5TnCKcfVVa7OqHfKjolnrMG90U6hHzAXo2i9a8/edit?usp=sharing) | [Vimeo](https://vimeo.com/229759064) | [2017-08-15](http://idigbio.adobeconnect.com/pjkbe6j6yljb/?OWASP_CSRFTOKEN=1b2485174a9e340bed05188cff572c35d3aaaac82add77a3f314658e6a7bdef8) | [Chapter 7](#chapter7) |
 Aggregators - a Darwin Core View<br/>[(More Than Vert)Net](https://docs.google.com/presentation/d/1rFRmtHlEeAlQqUHjapffxV7--gNB3Q7iXwIekyZe7ek/edit?usp=sharing) | [Vimeo] | [2017-08-29](http://idigbio.adobeconnect.com/p8j48suki286/) | [Chapter 7a](#chapter7a) |
-[A bite from the core - testing for data quality] | Vimeo | 7 AM Wednesday Sept 6th (Tasmania), 5 PM Tuesday Sept 5th (USA EDT), 6 PM Tuesday Sept 5th (Buenos Aires), 21:00 UTC Tues Sept 5th | [Chapter 8](#chapter8) |
-[Kurator (tentative title)] | Vimeo | 2017-10 | [Chapter 9](#chapter9) |
+A bite from the core - testing for data quality | Vimeo | 7 AM Wednesday Sept 6th (Tasmania), 5 PM Tuesday Sept 5th (USA EDT), 6 PM Tuesday Sept 5th (Buenos Aires), 21:00 UTC Tues Sept 5th | [Chapter 8](#chapter8) |
+[Kurator: Darwin Core Data Kleaner] | Vimeo | 2017-10-24, 11 AM EDT | [Chapter 9](#chapter9) |
 [Audubon Core and Biodiversity Media, 3D Data, and Beyond (tentative title)] | Vimeo | 2017-11 | [Chapter 10](#chapter10) |
 [DwC Hour Year-end-review (tentative title)] | Vimeo | 2017-12 | [Chapter 11](#chapter11) |
 [Challenges in Combining Neontological and Paleontological Data (tentative title)] | Vimeo | 2018 | [Chapter](#chapter) |
