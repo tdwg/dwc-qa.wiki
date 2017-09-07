@@ -5,8 +5,9 @@
 ## Table of Contents
 <!-- MarkdownTOC -->
 1. [coordinatePrecision](#coordinatePrecision)
-2. [georeferenceVerificationStatus](#georeferenceVerificationStatus)
-3. [pointRadiusSpatialFit](#pointRadiusSpatialFit)
+2. [geodeticDatum](#geodeticDatum)
+3. [georeferenceVerificationStatus](#georeferenceVerificationStatus)
+4. [pointRadiusSpatialFit](#pointRadiusSpatialFit)
 <!-- /MarkdownTOC -->
 
 <a name="coordinatePrecision"></a>
@@ -55,6 +56,15 @@ Manufacturer's tend not to declare an accuracy for a GPS unit, because accuracy 
 
 **Question**: Can `coordinatePrecision` be calculated retrospectively?<br>
 **Answer**: Strictly speaking, no. However, one can infer the minimum `coordinatePrecision` of a coordinate pair, or the `coordinatePrecision` for the coordinates in a data set, if they are consistent. For example, if the `decimalLatitude` and `decimalLongitude` values in an entire data set are given to two decimal places and all of the decimal parts are multiples of a quarter degree (.00, .25, .50, .75), one could infer that the `coordinatePrecision` for each record was to the nearest quarter of a degree, or 0.25. Note that this inference could be much weaker for a single coordinate pair. 
+
+<a name="geodeticDatum"></a>
+## geodeticDatum
+**Definition**: http://rs.tdwg.org/dwc/terms/index.htm#geodeticDatum<br>
+**Translations**: http://terms.tdwg.org/wiki/dwc:geodeticDatum<br>
+**Related Issues**: https://github.com/tdwg/dwc-qa/issues/59<br>
+
+**Question**: How do I find / select the correct EPSG code for my data when the [EPSG Regsitry website](https://www.epsg-registry.org/) provides a large list.<br>
+**Answer**: (in development, see [Related Issues ticket](https://github.com/tdwg/dwc-qa/issues/59))
 
 <a name="georeferenceVerificationStatus"></a>
 ## georeferenceVerificationStatus
