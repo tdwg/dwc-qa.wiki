@@ -12,8 +12,8 @@ Darwin Core in Practice: IPT Live Demo (excerpt of DwC Hour #5) | [Vimeo](https:
 [Where am I, exactly? Darwin Core Georeferencing Terms](https://docs.google.com/presentation/d/1EhiK60cUA2ReHVf6eSvAvmZsWWYapmev8PKelFbSsA8/edit?usp=sharing) | [Vimeo](https://vimeo.com/225132217) | [2017-07-11](http://idigbio.adobeconnect.com/piczk3aht1po) | [Chapter 6](#chapter6) |
 Aggregators - a Darwin Core View<br/>[GBIF & iDigBio](https://docs.google.com/presentation/d/1N4JPj5TnCKcfVVa7OqHfKjolnrMG90U6hHzAXo2i9a8/edit?usp=sharing) | [Vimeo](https://vimeo.com/229759064) | [2017-08-15](http://idigbio.adobeconnect.com/pjkbe6j6yljb/?OWASP_CSRFTOKEN=1b2485174a9e340bed05188cff572c35d3aaaac82add77a3f314658e6a7bdef8) | [Chapter 7](#chapter7) |
 Aggregators - a Darwin Core View<br/>[(More Than Vert)Net](https://docs.google.com/presentation/d/1rFRmtHlEeAlQqUHjapffxV7--gNB3Q7iXwIekyZe7ek/edit?usp=sharing) | [Vimeo] | [2017-08-29](http://idigbio.adobeconnect.com/p8j48suki286/) | [Chapter 7a](#chapter7a) |
-[A bite from the core - testing for data quality](https://docs.google.com/presentation/d/1GoCASj8BVawIhEFm-MgdAlpUWbSsCPFJr8XgiufOm_I/edit?usp=sharing) | Vimeo | 7 AM Wednesday Sept 6th (Tasmania), 5 PM Tuesday Sept 5th (USA EDT), 6 PM Tuesday Sept 5th (Buenos Aires), 21:00 UTC Tues Sept 5th | [Chapter 8](#chapter8) |
-[Kurator: Darwin Core Data Kleaner] | Vimeo | 2017-10-24, 11 AM EDT | [Chapter 9](#chapter9) |
+[A bite from the core - testing for data quality](https://docs.google.com/presentation/d/1GoCASj8BVawIhEFm-MgdAlpUWbSsCPFJr8XgiufOm_I/edit?usp=sharing) | [Vimeo](http://idigbio.adobeconnect.com/p8ltdquluyy1/) | 7 AM Wednesday Sept 6th (Tasmania), 5 PM Tuesday Sept 5th (USA EDT), 6 PM Tuesday Sept 5th (Buenos Aires), 21:00 UTC Tues Sept 5th | [Chapter 8](#chapter8) |
+[Kurator Web: for Cleaner Biodiversity Data] | Vimeo | 2017-10-24, 11 AM EDT | [Chapter 9](#chapter9) |
 [Audubon Core and Biodiversity Media, 3D Data, and Beyond (tentative title)] | Vimeo | 2017-11 | [Chapter 10](#chapter10) |
 [DwC Hour Year-end-review (tentative title)] | Vimeo | 2017-12 | [Chapter 11](#chapter11) |
 [Challenges in Combining Neontological and Paleontological Data (tentative title)] | Vimeo | 2018 | [Chapter](#chapter) |
@@ -88,7 +88,8 @@ Generic code is now being developed for each of the 110 or so data quality tests
 Several of the large data aggregators, including GBIF, the Atlas of Living Australia and iDigBio have agreed to implement the core set of tests and assertions and are in the process of implementing them now.  
 
 <a name="chapter9"></a>
-### Chapter 10. Darwin Core Hour: Kurator (tentative title)
+### Chapter 10. Darwin Core Hour: Kurator Web - for Cleaner Biodiversity Data
+When we think about biodiversity data and its use, we often immediately wonder about the data quality and how to improve it. The Kurator project is one of the initiatives addressing this issue, and aims at building data quality control and enhancement tools that can be readily used by people with different technical skill levels. One such tool is the Kurator Web application. This tool allows users to execute web-based data quality improvement workflows on biodiversity data, especially on data shared using Darwin Core terms, without the need for programming expertise. In this webinar we will demonstrate the use of Kurator Web to run pre-existing data quality workflows, some of which include: aligning datasets with Darwin Core terms, comparing unique values in datasets with controlled vocabularies, and providing suggestions for improvements for existing data. Finally, we will provide some context on how these tools can integrate with broader workflows and some perspective on the future of biodiversity data quality.
 
 <a name="chapter10"></a>
 ### Chapter 11. Darwin Core Hour: Audubon Core and Biodiversity Media, 3D Data, and Beyond (tentative title)
