@@ -5,7 +5,7 @@ Darwin Core has a series of terms where to capture such ranges, as listed below:
 
 [startDayOfYear](http://rs.tdwg.org/dwc/terms/index.htm#startDayOfYear) | [endDayOfYear](http://rs.tdwg.org/dwc/terms/index.htm#endDayOfYear)
 
-[minimumElevationInMeters](http://rs.tdwg.org/dwc/terms/index.htm#minimumElevationInMeters)│[maximumElevationInMeters] (http://rs.tdwg.org/dwc/terms/index.htm#maximumElevationInMeters)
+[minimumElevationInMeters](http://rs.tdwg.org/dwc/terms/index.htm#minimumElevationInMeters)│[maximumElevationInMeters](http://rs.tdwg.org/dwc/terms/index.htm#maximumElevationInMeters)
 
 [minimumDepthInMeters](http://rs.tdwg.org/dwc/terms/index.htm#minimumDepthInMeters) │[maximumDepthInMeters](http://rs.tdwg.org/dwc/terms/index.htm#maximumDepthInMeters)
 
