@@ -37,9 +37,9 @@ In this first webinar in the Darwin Core Hour series, the basics of how Darwin C
 
 <a name="chapter2"></a>
 ### Chapter 2. Darwin Core Hour: Even Simple is Hard
-[Presentation](https://docs.google.com/presentation/d/1rA2Y6U3CryNKQtAJcg9CvQ7GvOgn0_IlgMBg2KT29mE/edit?usp=sharing)<br>
-Vimeo Webinar Video:(https://vimeo.com/album/4407185/video/212404502)<br>
-AdobeConnect Webinar Recording:(http://idigbio.adobeconnect.com/p8iboc9x62j/)<br>
+[Presentation](https://docs.google.com/presentation/d/1Ia1eXmUM0a3u8IpLwqj-JUDmVC_NG78NP2uYTVDm3vE/edit?usp=sharing)<br>
+[Vimeo Webinar Video](https://vimeo.com/209909970)<br>
+[AdobeConnect Webinar Recording](http://idigbio.adobeconnect.com/p2ewna3h59c/)<br>
 
 In this 2nd chapter of the Darwin Core Hour series, we will glance at the list of Darwin Core terms that are recommended to be populated with values from controlled vocabularies. From that list we’ll look at some basic terms (e.g., dcterms:type, dwc:basisOfRecord, etc.) for which there are clearly recommended controlled vocabularies. We will explore how they are used in practice and how usage differs from the recommendations. We’ll discuss what the consequences might be of not following controlled vocabularies, and the converse - what the consequences might be of doing so. We’ll look at some of the secrets of how aggregators deal with the problem and the lessons we can learn from them. Finally, we will review questions that have been submitted related to this particular subject and open the webinar for further discussion.
 
