@@ -131,7 +131,7 @@ Several of the large data aggregators, including GBIF, the Atlas of Living Austr
 
 <a name="chapter9"></a>
 ### Chapter 9. Darwin Core Hour: Kurator Web - for Cleaner Biodiversity Data
-[Presentation]<br>
+[Presentation](https://docs.google.com/presentation/d/1dWpZonXi1zKQIFPDr3z-gTug3a7GwCOVY-eFo-wzVKg/edit?usp=sharing)<br>
 [Vimeo Webinar Video]<br>
 [AdobeConnect Webinar Recording]<br>
 
