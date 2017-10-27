@@ -115,7 +115,7 @@ In this Darwin Core Hour we will follow up in the series on aggregator perspecti
 <a name="chapter8"></a>
 ### Chapter 8. Darwin Core Hour: A bite from the core - testing for data quality
 [Presentation](https://docs.google.com/presentation/d/1GoCASj8BVawIhEFm-MgdAlpUWbSsCPFJr8XgiufOm_I/edit?usp=sharing)<br>
-[Vimeo Webinar Video]<br>
+[Vimeo Webinar Video](https://vimeo.com/239698443)<br>
 [AdobeConnect Webinar Recording](http://idigbio.adobeconnect.com/p8ltdquluyy1/)<br>
 
 In this upcoming episode of Darwin Core Hour (DCH), we head down under to join Arthur D. Chapman and Lee Belbin for a conversation about Darwin Core and Data Quality. We'll hear about collaborative efforts across the aggregator community (specifically GBIF, ALA, iDigBio, and VertNet) to harmonize data quality algorithms for downstream data use by researchers, developers, data providers, etc. These efforts are the result of the Biodiversity Information Standards (TDWG) Data Quality Interest Group (DQIG) work to develop a suite of common, shared tests and data format expectations for use by aggregators.
@@ -132,8 +132,8 @@ Several of the large data aggregators, including GBIF, the Atlas of Living Austr
 <a name="chapter9"></a>
 ### Chapter 9. Darwin Core Hour: Kurator Web - for Cleaner Biodiversity Data
 [Presentation](https://docs.google.com/presentation/d/1dWpZonXi1zKQIFPDr3z-gTug3a7GwCOVY-eFo-wzVKg/edit?usp=sharing)<br>
-[Vimeo Webinar Video]<br>
-[AdobeConnect Webinar Recording]<br>
+[Vimeo Webinar Video](https://vimeo.com/239711651)<br>
+[AdobeConnect Webinar Recording](http://idigbio.adobeconnect.com/p1zkmx6is2c6/)<br>
 
 When we think about biodiversity data and its use, we often immediately wonder about the data quality and how to improve it. The Kurator project is one of the initiatives addressing this issue, and aims at building data quality control and enhancement tools that can be readily used by people with different technical skill levels. One such tool is the Kurator Web application. This tool allows users to execute web-based data quality improvement workflows on biodiversity data, especially on data shared using Darwin Core terms, without the need for programming expertise. In this webinar we will demonstrate the use of Kurator Web to run pre-existing data quality workflows, some of which include: aligning datasets with Darwin Core terms, comparing unique values in datasets with controlled vocabularies, and providing suggestions for improvements for existing data. Finally, we will provide some context on how these tools can integrate with broader workflows and some perspective on the future of biodiversity data quality.
 
