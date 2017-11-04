@@ -5,9 +5,10 @@
 ## Table of Contents
 <!-- MarkdownTOC -->
 1. [coordinatePrecision](#coordinatePrecision)
-2. [geodeticDatum](#geodeticDatum)
-3. [georeferenceVerificationStatus](#georeferenceVerificationStatus)
-4. [pointRadiusSpatialFit](#pointRadiusSpatialFit)
+2. [footprintWKT](#footprintwkt)
+3. [geodeticDatum](#geodeticDatum)
+4. [georeferenceVerificationStatus](#georeferenceVerificationStatus)
+5. [pointRadiusSpatialFit](#pointRadiusSpatialFit)
 <!-- /MarkdownTOC -->
 
 <a name="coordinatePrecision"></a>
@@ -56,6 +57,34 @@ Manufacturer's tend not to declare an accuracy for a GPS unit, because accuracy 
 
 **Question**: Can `coordinatePrecision` be calculated retrospectively?<br>
 **Answer**: Strictly speaking, no. However, one can infer the minimum `coordinatePrecision` of a coordinate pair, or the `coordinatePrecision` for the coordinates in a data set, if they are consistent. For example, if the `decimalLatitude` and `decimalLongitude` values in an entire data set are given to two decimal places and all of the decimal parts are multiples of a quarter degree (.00, .25, .50, .75), one could infer that the `coordinatePrecision` for each record was to the nearest quarter of a degree, or 0.25. Note that this inference could be much weaker for a single coordinate pair. 
+
+<a name="footprintwkt"></a>
+## footprintWKT
+**Definition**: http://rs.tdwg.org/dwc/terms/index.htm#footprintWKT<br>
+**Translations**: https://terms.tdwg.org/wiki/dwc:footprintWKT<br>
+**Related issues**: https://github.com/tdwg/dwc-qa/issues/112<br>
+**Related webinar:<br>
+**Further reading**: "[Guide to Best Practices for Georeferencing](https://www.gbif.org/document/80536/biogeomancer-guide-to-best-practices-in-georeferencing)", Chapman and Wieczorek, eds. 2006. 
+**Well-known Text**: [Wikipedia](https://en.wikipedia.org/wiki/Well-known_text)
+**Well-known Text**: [OGC/ISO specification](http://docs.opengeospatial.org/is/12-063r5/12-063r5.html)
+
+**Question**: The ALA has a potential data provider who has a high quality weed survey and treatment dataset that contains fairly precise polygon data and we would like to include it. Does Darwin Core allow for polygon-based occurrence data currently?<br>
+**Answer**: The term `footprintWKT` is meant specifically to hold geographic shape information that is more complex than the simple point-radius representation of a coordinate pair (`decimalLatitude`, `decimalLongitude`, `geodeticDatum`) with `coordinateUncertaintyInMeters`. The `footprintWKT` field can be used to capture explicit corners of a bounding box, for example, or complex polygons with many vertices. The recommended format for the geometric information is Well-known Text (WKT), which is a joint international standard (ISO 19162) of the Open Spatial Consortium (OGC) and the International Standards Organization (ISO).
+
+### Example of a linear path
+A path with three points, starting at longitude 30, latitude 10 and ending at longitude 40, latitude 20 would be expressed as multiple line segments with a LINESTRING as follows:
+```
+LINESTRING (30 10, 35 15, 40 20)
+```
+### Example of a bounding box
+A one-degree bounding box with opposite corners at (longitude=10, latitude=20) and (longitude=11, latitude=21) would be a polygon expressed as follows:
+```POLYGON ((10 20, 11 20, 11 21, 10 21, 10 20))
+```
+### Example of a shape with many vertices
+```POLYGON ((-98.368768 40.067848, -98.368982 40.066765, -98.37057 40.067339, -98.371901 40.067996, -98.373295 40.068128, -98.374519 40.067701, -98.37527 40.067799, -98.376128 40.068341, -98.37645 40.067832, -98.377651 40.067389, -98.378059 40.067947, -98.379561 40.067733, -98.3816 40.067126, -98.382651 40.066272, -98.383574 40.067356, -98.382115 40.068128, -98.37969 40.068981, -98.377201 40.069195, -98.375463 40.068949, -98.374948 40.068604, -98.374733 40.068456, -98.372909 40.068916, -98.371343 40.068752, -98.370098 40.068242, -98.368768 40.067848))
+```
+
+The Darwin Core term `footprintSRS` is meant to capture the spatial reference information associated with the `footprintWKT`, and without it, the `footprintWKT` is ambiguous.
 
 <a name="geodeticDatum"></a>
 ## geodeticDatum
