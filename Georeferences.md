@@ -16,7 +16,7 @@
 **Definition**: http://rs.tdwg.org/dwc/terms/index.htm#coordinatePrecision<br>
 **Translations**: http://terms.tdwg.org/wiki/dwc:coordinatePrecision<br>
 **Related issues**: https://github.com/tdwg/dwc-qa/issues/23<br>
-**Related [webinar](https://github.com/tdwg/dwc-qa/wiki/Webinars)**: [Where am I, exactly? Darwin Core Georeferencing Terms](https://docs.google.com/presentation/d/1EhiK60cUA2ReHVf6eSvAvmZsWWYapmev8PKelFbSsA8/edit?usp=sharing)<br>
+**Related webinar**: [Where am I, exactly? Darwin Core Georeferencing Terms](https://github.com/tdwg/dwc-qa/wiki/Webinars#chapter6)<br>
 **Further reading**: There is a nice treatment of accuracy and precision, including references to GPS capabilities, at [http://gis.stackexchange.com/questions/8650/measuring-accuracy-of-latitude-and-longitude](http://gis.stackexchange.com/questions/8650/measuring-accuracy-of-latitude-and-longitude).
 
 **Question**: Does anyone record or serve coordinatePrecision? If so, can you explain how researchers might find this information useful?<br>
@@ -63,7 +63,6 @@ Manufacturer's tend not to declare an accuracy for a GPS unit, because accuracy 
 **Definition**: http://rs.tdwg.org/dwc/terms/index.htm#footprintWKT<br>
 **Translations**: https://terms.tdwg.org/wiki/dwc:footprintWKT<br>
 **Related issues**: https://github.com/tdwg/dwc-qa/issues/112<br>
-**Related webinar:<br>
 **Further reading**: "[Guide to Best Practices for Georeferencing](https://www.gbif.org/document/80536/biogeomancer-guide-to-best-practices-in-georeferencing)", Chapman and Wieczorek, eds. 2006.<br>
 **Well-known Text**: [Wikipedia](https://en.wikipedia.org/wiki/Well-known_text)<br>
 **Well-known Text**: [OGC/ISO specification](http://docs.opengeospatial.org/is/12-063r5/12-063r5.html)<br>
@@ -96,7 +95,6 @@ The OBIS recommendation is to provide the midpoint and radius in addition to `fo
 **Definition**: http://rs.tdwg.org/dwc/terms/index.htm#geodeticDatum<br>
 **Translations**: http://terms.tdwg.org/wiki/dwc:geodeticDatum<br>
 **Related Issues**: https://github.com/tdwg/dwc-qa/issues/59<br>
-
 **Question**: How do I find / select the correct EPSG code for my data when the [EPSG Regsitry website](https://www.epsg-registry.org/) provides a large list.<br>
 **Answer**: (in development, see [Related Issues ticket](https://github.com/tdwg/dwc-qa/issues/59))
 
