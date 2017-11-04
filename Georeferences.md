@@ -67,6 +67,7 @@ Manufacturer's tend not to declare an accuracy for a GPS unit, because accuracy 
 **Further reading**: "[Guide to Best Practices for Georeferencing](https://www.gbif.org/document/80536/biogeomancer-guide-to-best-practices-in-georeferencing)", Chapman and Wieczorek, eds. 2006. 
 **Well-known Text**: [Wikipedia](https://en.wikipedia.org/wiki/Well-known_text)
 **Well-known Text**: [OGC/ISO specification](http://docs.opengeospatial.org/is/12-063r5/12-063r5.html)
+**OBIS Geocoding tool**: With option to encode in WKT [Tutorial video](https://www.youtube.com/watch?time_continue=84&v=XB4rUYhb_ok)
 
 **Question**: The ALA has a potential data provider who has a high quality weed survey and treatment dataset that contains fairly precise polygon data and we would like to include it. Does Darwin Core allow for polygon-based occurrence data currently?<br>
 **Answer**: The term `footprintWKT` is meant specifically to hold geographic shape information that is more complex than the simple point-radius representation of a coordinate pair (`decimalLatitude`, `decimalLongitude`, `geodeticDatum`) with `coordinateUncertaintyInMeters`. The `footprintWKT` field can be used to capture explicit corners of a bounding box, for example, or complex polygons with many vertices. The recommended format for the geometric information is Well-known Text (WKT), which is a joint international standard (ISO 19162) of the Open Spatial Consortium (OGC) and the International Standards Organization (ISO).
@@ -85,6 +86,10 @@ A one-degree bounding box with opposite corners at (longitude=10, latitude=20) a
 ```
 
 The Darwin Core term `footprintSRS` is meant to capture the spatial reference information associated with the `footprintWKT`, and without it, the `footprintWKT` is ambiguous.
+
+The Ocean Biogeographic Information System (OBIS) uses `footprintWKT` for polygons (e.g., habitats) and line strings (e.g., trawls). OBIS has a geocoding tool (http://iobis.github.io/map/), which has an option to generate WKT. See short video tutorial at https://www.youtube.com/watch?time_continue=84&v=XB4rUYhb_ok.
+
+The OBIS recommendation is to provide the midpoint and radius in addition to `footprintWKT` for polygons and line strings. For recommendations on what to do when the midpoint is outside the polygon, see https://blog.mapbox.com/a-new-algorithm-for-finding-a-visual-center-of-a-polygon-7c77e6492fbc. Another option is to show these polygons as points on a map (see https://i.stack.imgur.com/cTLuj.jpg).
 
 <a name="geodeticDatum"></a>
 ## geodeticDatum
