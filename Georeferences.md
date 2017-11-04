@@ -64,9 +64,9 @@ Manufacturer's tend not to declare an accuracy for a GPS unit, because accuracy 
 **Translations**: https://terms.tdwg.org/wiki/dwc:footprintWKT<br>
 **Related issues**: https://github.com/tdwg/dwc-qa/issues/112<br>
 **Related webinar:<br>
-**Further reading**: "[Guide to Best Practices for Georeferencing](https://www.gbif.org/document/80536/biogeomancer-guide-to-best-practices-in-georeferencing)", Chapman and Wieczorek, eds. 2006. 
-**Well-known Text**: [Wikipedia](https://en.wikipedia.org/wiki/Well-known_text)
-**Well-known Text**: [OGC/ISO specification](http://docs.opengeospatial.org/is/12-063r5/12-063r5.html)
+**Further reading**: "[Guide to Best Practices for Georeferencing](https://www.gbif.org/document/80536/biogeomancer-guide-to-best-practices-in-georeferencing)", Chapman and Wieczorek, eds. 2006.<br>
+**Well-known Text**: [Wikipedia](https://en.wikipedia.org/wiki/Well-known_text)<br>
+**Well-known Text**: [OGC/ISO specification](http://docs.opengeospatial.org/is/12-063r5/12-063r5.html)<br>
 **OBIS Geocoding tool**: With option to encode in WKT [Tutorial video](https://www.youtube.com/watch?time_continue=84&v=XB4rUYhb_ok)
 
 **Question**: The ALA has a potential data provider who has a high quality weed survey and treatment dataset that contains fairly precise polygon data and we would like to include it. Does Darwin Core allow for polygon-based occurrence data currently?<br>
