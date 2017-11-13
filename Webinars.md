@@ -14,7 +14,7 @@ Aggregators - a Darwin Core View<br/>[GBIF & iDigBio](https://docs.google.com/pr
 Aggregators - a Darwin Core View<br/>[(More Than Vert)Net](https://docs.google.com/presentation/d/1rFRmtHlEeAlQqUHjapffxV7--gNB3Q7iXwIekyZe7ek/edit?usp=sharing) | [Vimeo](https://vimeo.com/234428277) | [2017-08-29](http://idigbio.adobeconnect.com/p8j48suki286/) | [Chapter 7b](#chapter7b) |
 [A bite from the core - testing for data quality](https://docs.google.com/presentation/d/1GoCASj8BVawIhEFm-MgdAlpUWbSsCPFJr8XgiufOm_I/edit?usp=sharing) | [Vimeo](https://vimeo.com/239698443) | [2017-09-05](http://idigbio.adobeconnect.com/p8ltdquluyy1/) | [Chapter 8](#chapter8) |
 [Kurator Web: for Cleaner Biodiversity Data](https://docs.google.com/presentation/d/1dWpZonXi1zKQIFPDr3z-gTug3a7GwCOVY-eFo-wzVKg/edit?usp=sharing) | [Vimeo](https://vimeo.com/239711651) | [2017-10-24](http://idigbio.adobeconnect.com/p1zkmx6is2c6/) | [Chapter 9](#chapter9) |
-[Audubon Core and 3D Biodiversity Data: Metadata, Practice, and Unification of Efforts ] | Vimeo | 2017-11 | [Chapter 10](#chapter10) |
+[Audubon Core and 3D Biodiversity Data: Metadata, Practice, and Unification of Efforts ] | Vimeo | 2017-11-21 | [Chapter 10](#chapter10) |
 [DwC Hour Year-end-review (tentative title)] | Vimeo | 2017-12 | [Chapter 11](#chapter11) |
 [Challenges in Combining Neontological and Paleontological Data (tentative title)] | Vimeo | 2018 | [Chapter](#chapter) |
 
