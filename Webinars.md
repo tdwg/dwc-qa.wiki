@@ -17,6 +17,7 @@ Aggregators - a Darwin Core View<br/>[(More Than Vert)Net](https://docs.google.c
 [Audubon Core and 3D Biodiversity Data: Metadata, Practice, and Unification of Efforts ] | Vimeo | 2017-11-21 | [Chapter 10](#chapter10) |
 [DwC Hour Year-end-review (tentative title)] | Vimeo | 2017-12 | [Chapter 11](#chapter11) |
 [Challenges in Combining Neontological and Paleontological Data (tentative title)] | Vimeo | 2018 | [Chapter](#chapter) |
+[Making DNA and tissue collections available by using the GGBN extensions with IPT] | Vimeo | 2018 | [Chapter](#chapter) |
 
 ## Chapter abstracts
 <a name="chapter0"></a>
@@ -157,3 +158,10 @@ Presentation: <br>
 Vimeo Video: <br>
 AdobeConnect Recording: <br>
 
+<a name="chapter"></a>
+### Chapter. Darwin Core Hour: Making DNA and tissue collections available by using the GGBN extensions with IPT
+Presentation: <br>
+Vimeo Video: <br>
+AdobeConnect Recording: <br>
+
+In this Darwin Core hour we will give a brief overview about the Global Genome Biodiversity Network (GGBN) and the GGBN Data Standard. This standard covers facts about DNA and tissue samples and complements Darwin Core and ABCD. It can be used with both and is not a stand-alone solution. GGBN is dedicated to DNA and tissue collections and makes use of the GBIF infrastructure to reference to the underlying specimens. We will demonstrate how to use the GGBN extensions with IPT in detail and how it finally looks like in the GGBN Data Portal. Today more than 400.000 DNA and tissue samples and 200.000 voucher specimens are available through the GGBN portal.
