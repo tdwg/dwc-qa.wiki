@@ -15,7 +15,7 @@ Aggregators - a Darwin Core View<br/>[(More Than Vert)Net](https://docs.google.c
 [A bite from the core - testing for data quality](https://docs.google.com/presentation/d/1GoCASj8BVawIhEFm-MgdAlpUWbSsCPFJr8XgiufOm_I/edit?usp=sharing) | [Vimeo](https://vimeo.com/239698443) | [2017-09-05](http://idigbio.adobeconnect.com/p8ltdquluyy1/) | [Chapter 8](#chapter8) |
 [Kurator Web: for Cleaner Biodiversity Data](https://docs.google.com/presentation/d/1dWpZonXi1zKQIFPDr3z-gTug3a7GwCOVY-eFo-wzVKg/edit?usp=sharing) | [Vimeo](https://vimeo.com/239711651) | [2017-10-24](http://idigbio.adobeconnect.com/p1zkmx6is2c6/) | [Chapter 9](#chapter9) |
 Audubon Core and 3D Biodiversity Data: Metadata, Practice, and Unification of Efforts | [Vimeo](https://vimeo.com/244677506) | [2017-11-21](http://idigbio.adobeconnect.com/pqw2om865mvv/) | [Chapter 10](#chapter10) |
-[DwC Hour Year-end-review (tentative title)] | Vimeo | 2017-12 | [Chapter 11](#chapter11) |
+DwC Hour Brainstorming – Inviting the Community to Plan for Next Year | Vimeo | 2017-12-04 | [Chapter 11](#chapter11) |
 [Challenges in Combining Neontological and Paleontological Data (tentative title)] | Vimeo | 2018 | [Chapter](#chapter) |
 [Making DNA and tissue collections available by using the GGBN extensions with IPT] | Vimeo | 2018 | [Chapter](#chapter) |
 
@@ -141,16 +141,18 @@ When we think about biodiversity data and its use, we often immediately wonder a
 <a name="chapter10"></a>
 ### Chapter 10. Darwin Core Hour: Audubon Core and Biodiversity Media, 3D Data, and Beyond (tentative title)
 [Presentation]<br>
-[Vimeo Webinar Video]<br>
-[AdobeConnect Webinar Recording]<br>
+[Vimeo Webinar Video](https://vimeo.com/244677506)<br>
+[AdobeConnect Webinar Recording](http://idigbio.adobeconnect.com/pqw2om865mvv/)<br>
 
 A growing mode of digitization of natural history collection objects is 3D digitization, which includes three main acquisition techniques:  surface scanning (structured light or laser scanners), volumetric scanning (microCT or MRI), and photogrammetry (structure from motion). There is now burgeoning interest in and tremendous need for describing 3D data files with standard vocabularies in the interest of promoting broad accessibility and long-term digital preservation. Audubon Core is an existing vocabulary and extension to DarwinCore that is used to describe digital media files representing natural history objects. It is not an entirely new vocabulary with many terms borrowed from Dublin Core, Darwin Core and more. It also intended to describe different kinds of digital data representing different creation methods and file formats. We overview several different 3D data collection modalities specifying the details needed for understanding how 3D data was generated and processed. We investigate the utility of Audubon Core for describing these 3D modalities. Questions we ask are which existing terms can be used for describing new 3D modalities, whether new terms are needed, whether certain 3D modalities need specific terms not applicable to other modalities, what 3D data formats should be emphasized for preservation and access, and how to pursue formally acquiring new terms either through creation of new vocabularies or extending existing ones.
 
 <a name="chapter11"></a>
-### Chapter 11. Darwin Core Hour: DwC Hour Year-end-review (tentative title)
+### Chapter 11. Darwin Core Hour: Brainstorming – Inviting the Community to Plan for Next Year
 [Presentation]<br>
 [Vimeo Webinar Video]<br>
 [AdobeConnect Webinar Recording]<br>
+
+Hi there! Our last Darwin Core Hour of the year is coming! We would like to take this opportunity to invite you all to an open conversation. During this webinar we will briefly go through the experience of putting together a Darwin Core Hour, i.e., how it works: from the inside. We will assess the topics covered and the ones yet to come, and we will put together a plan for next year. We would love to have you participate, bring your input and ideas for making this initiative grow and address the interests and concerns of the community.
 
 <a name="chapter"></a>
 ### Chapter. Darwin Core Hour: Challenges in Combining Neontological and Paleontological Data (tentative title)
