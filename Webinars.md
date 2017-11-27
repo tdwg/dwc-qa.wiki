@@ -139,8 +139,8 @@ Several of the large data aggregators, including GBIF, the Atlas of Living Austr
 When we think about biodiversity data and its use, we often immediately wonder about the data quality and how to improve it. The Kurator project is one of the initiatives addressing this issue, and aims at building data quality control and enhancement tools that can be readily used by people with different technical skill levels. One such tool is the Kurator Web application. This tool allows users to execute web-based data quality improvement workflows on biodiversity data, especially on data shared using Darwin Core terms, without the need for programming expertise. In this webinar we will demonstrate the use of Kurator Web to run pre-existing data quality workflows, some of which include: aligning datasets with Darwin Core terms, comparing unique values in datasets with controlled vocabularies, and providing suggestions for improvements for existing data. Finally, we will provide some context on how these tools can integrate with broader workflows and some perspective on the future of biodiversity data quality.
 
 <a name="chapter10"></a>
-### Chapter 10. Darwin Core Hour: Audubon Core and Biodiversity Media, 3D Data, and Beyond (tentative title)
-[Presentation]<br>
+### Chapter 10. Darwin Core Hour: Audubon Core and 3D Biodiversity Data: Metadata, Practice, and Unification of Efforts
+[Presentation](https://docs.google.com/presentation/d/1h8gCaHlteVIckumg3_C3AOEajyiR_F7eLEVVO_IsEK4/edit?usp=sharing)<br>
 [Vimeo Webinar Video](https://vimeo.com/244677506)<br>
 [AdobeConnect Webinar Recording](http://idigbio.adobeconnect.com/pqw2om865mvv/)<br>
 
