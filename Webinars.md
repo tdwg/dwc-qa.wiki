@@ -13,8 +13,8 @@ Darwin Core in Practice: IPT Live Demo (excerpt of DwC Hour #5) | [Vimeo](https:
 Aggregators - a Darwin Core View<br/>[GBIF & iDigBio](https://docs.google.com/presentation/d/1N4JPj5TnCKcfVVa7OqHfKjolnrMG90U6hHzAXo2i9a8/edit?usp=sharing) | [Vimeo](https://vimeo.com/229759064) | [2017-08-15](http://idigbio.adobeconnect.com/pjkbe6j6yljb/?OWASP_CSRFTOKEN=1b2485174a9e340bed05188cff572c35d3aaaac82add77a3f314658e6a7bdef8) | [Chapter 7a](#chapter7a) |
 Aggregators - a Darwin Core View<br/>[(More Than Vert)Net](https://docs.google.com/presentation/d/1rFRmtHlEeAlQqUHjapffxV7--gNB3Q7iXwIekyZe7ek/edit?usp=sharing) | [Vimeo](https://vimeo.com/234428277) | [2017-08-29](http://idigbio.adobeconnect.com/p8j48suki286/) | [Chapter 7b](#chapter7b) |
 [A bite from the core - testing for data quality](https://docs.google.com/presentation/d/1GoCASj8BVawIhEFm-MgdAlpUWbSsCPFJr8XgiufOm_I/edit?usp=sharing) | [Vimeo](https://vimeo.com/239698443) | [2017-09-05](http://idigbio.adobeconnect.com/p8ltdquluyy1/) | [Chapter 8](#chapter8) |
-[Standards in Action: Darwin Core Hour]() | [Vimeo] | [2017-10-05](http://idigbio.adobeconnect.com/pnfbmfmo2uvh/) | [TDWG 2017](#tdwg2017a) |
-[Darwin Core Extensions]() | [Vimeo] | [2017-10-05](http://idigbio.adobeconnect.com/pnfbmfmo2uvh/) | [TDWG 2017](#tdwg2017b) |
+Standards in Action: Darwin Core Hour | Vimeo | [2017-10-05](http://idigbio.adobeconnect.com/pnfbmfmo2uvh/) | [TDWG 2017](#tdwg2017a) |
+Darwin Core Extensions | Vimeo | [2017-10-05](http://idigbio.adobeconnect.com/pnfbmfmo2uvh/) | [TDWG 2017](#tdwg2017b) |
 [Kurator Web: for Cleaner Biodiversity Data](https://docs.google.com/presentation/d/1dWpZonXi1zKQIFPDr3z-gTug3a7GwCOVY-eFo-wzVKg/edit?usp=sharing) | [Vimeo](https://vimeo.com/239711651) | [2017-10-24](http://idigbio.adobeconnect.com/p1zkmx6is2c6/) | [Chapter 9](#chapter9) |
 [Audubon Core and 3D Biodiversity Data: Metadata, Practice, and Unification of Efforts](https://docs.google.com/presentation/d/1Lf60demv-Rn7RaPXvVINliimAkeZvhS19CEZnw81pSo/edit?usp=sharing) | [Vimeo](https://vimeo.com/244677506) | [2017-11-21](http://idigbio.adobeconnect.com/pqw2om865mvv/) | [Chapter 10](#chapter10) |
 DwC Hour Brainstorming – Inviting the Community to Plan for Next Year | Vimeo | 2017-12-04 | [Chapter 11](#chapter11) |
@@ -134,8 +134,8 @@ Several of the large data aggregators, including GBIF, the Atlas of Living Austr
 
 <a name="tdwg2017a"></a>
 ### TDWG2017. Standards in Action: Darwin Core Hour
-[Presentation]()<br>
-[Vimeo Webinar Video]()<br>
+Presentation<br>
+Vimeo Webinar Video<br>
 [AdobeConnect Webinar Recording](http://idigbio.adobeconnect.com/pnfbmfmo2uvh/)<br>
 [Pensoft Conference Abstract](https://biss.pensoft.net/article/20280/)<br>
 
@@ -143,8 +143,8 @@ Darwin Core Wieczorek et al. 2012 has become broadly used for biodiversity data 
 
 <a name="tdwg2017b"></a>
 ### TDWG2017. Darwin Core Hour Extensions
-[Presentation]()<br>
-[Vimeo Webinar Video]()<br>
+Presentation<br>
+Vimeo Webinar Video<br>
 [AdobeConnect Webinar Recording (time offset 15:50)](http://idigbio.adobeconnect.com/pnfbmfmo2uvh/)<br>
 
 Special edition of the Darwin Core Hour given at TDWG 2017 as part of a larger presentation on the Darwin Core Hour in general [Standards in Action: Dawrin Core Hour](#tdwg2017a). This mini-hour (15 minutes in length) explains what Darwin Core extensions are, and how they work in biodiversity data publishing.
