@@ -13,6 +13,8 @@ Darwin Core in Practice: IPT Live Demo (excerpt of DwC Hour #5) | [Vimeo](https:
 Aggregators - a Darwin Core View<br/>[GBIF & iDigBio](https://docs.google.com/presentation/d/1N4JPj5TnCKcfVVa7OqHfKjolnrMG90U6hHzAXo2i9a8/edit?usp=sharing) | [Vimeo](https://vimeo.com/229759064) | [2017-08-15](http://idigbio.adobeconnect.com/pjkbe6j6yljb/?OWASP_CSRFTOKEN=1b2485174a9e340bed05188cff572c35d3aaaac82add77a3f314658e6a7bdef8) | [Chapter 7a](#chapter7a) |
 Aggregators - a Darwin Core View<br/>[(More Than Vert)Net](https://docs.google.com/presentation/d/1rFRmtHlEeAlQqUHjapffxV7--gNB3Q7iXwIekyZe7ek/edit?usp=sharing) | [Vimeo](https://vimeo.com/234428277) | [2017-08-29](http://idigbio.adobeconnect.com/p8j48suki286/) | [Chapter 7b](#chapter7b) |
 [A bite from the core - testing for data quality](https://docs.google.com/presentation/d/1GoCASj8BVawIhEFm-MgdAlpUWbSsCPFJr8XgiufOm_I/edit?usp=sharing) | [Vimeo](https://vimeo.com/239698443) | [2017-09-05](http://idigbio.adobeconnect.com/p8ltdquluyy1/) | [Chapter 8](#chapter8) |
+[Standards in Action: Darwin Core Hour]() | [Vimeo] | [2017-10-05](http://idigbio.adobeconnect.com/pnfbmfmo2uvh/) | [TDWG 2017](#tdwg2017a) |
+[Darwin Core Extensions]() | [Vimeo] | [2017-10-05](http://idigbio.adobeconnect.com/pnfbmfmo2uvh/) | [TDWG 2017](#tdwg2017b) |
 [Kurator Web: for Cleaner Biodiversity Data](https://docs.google.com/presentation/d/1dWpZonXi1zKQIFPDr3z-gTug3a7GwCOVY-eFo-wzVKg/edit?usp=sharing) | [Vimeo](https://vimeo.com/239711651) | [2017-10-24](http://idigbio.adobeconnect.com/p1zkmx6is2c6/) | [Chapter 9](#chapter9) |
 [Audubon Core and 3D Biodiversity Data: Metadata, Practice, and Unification of Efforts](https://docs.google.com/presentation/d/1Lf60demv-Rn7RaPXvVINliimAkeZvhS19CEZnw81pSo/edit?usp=sharing) | [Vimeo](https://vimeo.com/244677506) | [2017-11-21](http://idigbio.adobeconnect.com/pqw2om865mvv/) | [Chapter 10](#chapter10) |
 DwC Hour Brainstorming – Inviting the Community to Plan for Next Year | Vimeo | 2017-12-04 | [Chapter 11](#chapter11) |
@@ -129,6 +131,23 @@ Task Group 2 of the TDWG Data Quality Interest Group has been working over the p
 Generic code is now being developed for each of the 110 or so data quality tests along with test data sets for ensuring consistent implementations. Institutions can take the core set of tests (or a subset of them) and use the generic code and test data set to implement a consistent in-house data quality ‘test and assertion’ regime. Different Database Management Systems use different software and structures and thus local implementations may initially produce different results. By running the tests against the reference test data set, users will be able to determine if their implementation produces the consistent result that it was meant to and modify the implementation accordingly.
 
 Several of the large data aggregators, including GBIF, the Atlas of Living Australia and iDigBio have agreed to implement the core set of tests and assertions and are in the process of implementing them now.  
+
+<a name="tdwg2017a"></a>
+### TDWG2017. Standards in Action: Darwin Core Hour
+[Presentation]()<br>
+[Vimeo Webinar Video]()<br>
+[AdobeConnect Webinar Recording](http://idigbio.adobeconnect.com/pnfbmfmo2uvh/)<br>
+[Pensoft Conference Abstract](https://biss.pensoft.net/article/20280/)<br>
+
+Darwin Core Wieczorek et al. 2012 has become broadly used for biodiversity data sharing since its ratification as a standard in 2009. Despite its popularity, or perhaps because of it, questions about Darwin Core, its definitions, and its applications continue to arise. However, no easy mechanism previously existed for the users of the standard to ask their questions and to have them answered and documented in a strategic and timely way. In order to close this gap, a double-initiative was developed: the Darwin Core Hour (DHC) Darwin Core Hour Team 2017a and the Darwin Core Questions & Answers Site Darwin Core Hour Team 2017b. The Darwin Core Hour Zermoglio et al. 2017 is a webinar series in which particular topics concerning the Darwin Core standard and its use are presented by more experienced and vested community members for the benefit of and discussion amongst the community as a whole. All webinars are recorded for broader accessibility. The Darwin Core Questions & Answers Site is a GitHub repository where questions from the community are submitted as issues, then discussed and answered in the repository as a means of building up documentation. These two instances are tightly linked and feed each other Fig. 1.Questions from the community, some arising during the webinars, turn into issues and are then answered and shaped into documentation, while some questions give birth to new webinar topics for further discussion. So far, this double-initiative model has proved useful in bringing together communities from different geographic locales, levels of expertise, and degrees of involvement in open dialogue for the collaborative evolution of the standard. At the time of this presentation, the group has produced nine webinar sessions and provided a corpus of documentation on several topics. We will discuss its current status, origins and potential of the double-initiative model, community feedback, and future directions, in addition to inviting the TDWG community to join efforts to keep the Darwin Core standard "in action".
+
+<a name="tdwg2017b"></a>
+### TDWG2017. Darwin Core Hour Extensions
+[Presentation]()<br>
+[Vimeo Webinar Video]()<br>
+[AdobeConnect Webinar Recording (time offset 15:50)](http://idigbio.adobeconnect.com/pnfbmfmo2uvh/)<br>
+
+Special edition of the Darwin Core Hour given at TDWG 2017 as part of a larger presentation on the Darwin Core Hour in general [Standards in Action: Dawrin Core Hour](#tdwg2017a). This mini-hour (15 minutes in length) explains what Darwin Core extensions are, and how they work in biodiversity data publishing.
 
 <a name="chapter9"></a>
 ### Chapter 9. Darwin Core Hour: Kurator Web - for Cleaner Biodiversity Data
