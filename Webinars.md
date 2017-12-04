@@ -144,7 +144,7 @@ Darwin Core Wieczorek et al. 2012 has become broadly used for biodiversity data 
 <a name="tdwg2017b"></a>
 ### TDWG2017. Darwin Core Hour Extensions
 [Presentation](https://docs.google.com/presentation/d/17_7V7bk_BlhUxjb9ZbXkAq8pW0v9nykkIvkxQLvyh3U/edit?usp=sharing)<br>
-Vimeo Webinar Video<br>
+[Vimeo Webinar](https://vimeo.com/245787301) Video<br>
 [AdobeConnect Webinar Recording (time offset 15:50)](http://idigbio.adobeconnect.com/pnfbmfmo2uvh/)<br>
 
 Special edition of the Darwin Core Hour given at TDWG 2017 as part of a larger presentation on the Darwin Core Hour in general [Standards in Action: Dawrin Core Hour](#tdwg2017a). This mini-hour (15 minutes in length) explains what Darwin Core extensions are, and how they work in biodiversity data publishing.
