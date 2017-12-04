@@ -17,7 +17,7 @@ Aggregators - a Darwin Core View<br/>[(More Than Vert)Net](https://docs.google.c
 [Darwin Core Extensions](https://docs.google.com/presentation/d/17_7V7bk_BlhUxjb9ZbXkAq8pW0v9nykkIvkxQLvyh3U/edit?usp=sharing) | Vimeo | [2017-10-05](http://idigbio.adobeconnect.com/pnfbmfmo2uvh/) | [TDWG 2017](#tdwg2017b) |
 [Kurator Web: for Cleaner Biodiversity Data](https://docs.google.com/presentation/d/1dWpZonXi1zKQIFPDr3z-gTug3a7GwCOVY-eFo-wzVKg/edit?usp=sharing) | [Vimeo](https://vimeo.com/239711651) | [2017-10-24](http://idigbio.adobeconnect.com/p1zkmx6is2c6/) | [Chapter 9](#chapter9) |
 [Audubon Core and 3D Biodiversity Data: Metadata, Practice, and Unification of Efforts](https://docs.google.com/presentation/d/1Lf60demv-Rn7RaPXvVINliimAkeZvhS19CEZnw81pSo/edit?usp=sharing) | [Vimeo](https://vimeo.com/244677506) | [2017-11-21](http://idigbio.adobeconnect.com/pqw2om865mvv/) | [Chapter 10](#chapter10) |
-DwC Hour Brainstorming – Inviting the Community to Plan for Next Year | Vimeo | 2017-12-04 | [Chapter 11](#chapter11) |
+DwC Hour Brainstorming – Inviting the Community to Plan for Next Year | Vimeo | [2017-12-04](http://idigbio.adobeconnect.com/pu48ho08pl43/) | [Chapter 11](#chapter11) |
 [Challenges in Combining Neontological and Paleontological Data (tentative title)] | Vimeo | 2018 | [Chapter](#chapter) |
 [Making DNA and tissue collections available by using the GGBN extensions with IPT] | Vimeo | 2018 | [Chapter](#chapter) |
 
