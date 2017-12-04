@@ -135,7 +135,7 @@ Several of the large data aggregators, including GBIF, the Atlas of Living Austr
 <a name="tdwg2017a"></a>
 ### TDWG2017. Standards in Action: Darwin Core Hour
 [Presentation](https://docs.google.com/presentation/d/10IdIN9CBUa1aUqRr6VNRuFRXjj_GmNPjihPNBI4XT0o/edit?usp=sharing)<br>
-Vimeo Webinar Video<br>
+[Vimeo Webinar Video](https://vimeo.com/245787301)<br>
 [AdobeConnect Webinar Recording](http://idigbio.adobeconnect.com/pnfbmfmo2uvh/)<br>
 [Pensoft BISS Conference Abstract](https://biss.pensoft.net/article/20280/)<br>
 
