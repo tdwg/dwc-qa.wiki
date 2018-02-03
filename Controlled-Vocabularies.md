@@ -1,17 +1,17 @@
-### **Following is the list of Darwin Core terms that have recommendations to follow a controlled vocabulary.**
+## Table of Contents
+<!-- MarkdownTOC -->
+1. [List of Darwin Core terms that recommend the use of controlled vocabularies](#ListDwCtermsRecommendCV)
+2. [Available Controlled Vocabularies](#AvailableCVs)
+3. [Consequences of not using Controlled Vocabularies](#MessCVsInAggregators)
+<!-- /MarkdownTOC -->
+
+<a name="ListDwCtermsRecommendCV"></a>
+## List of Darwin Core terms that recommend the use of controlled vocabularies
+
+**Following is the list of Darwin Core terms that have recommendations to follow a controlled vocabulary.**
 
 Please note that some of the terms are associated with / linked to recommended resources (for example, ISO codes). For  other terms, there are no exhaustive, comprehensive controlled vocabularies available. However, several efforts have been done to build controlled vocabularies. 
-We, the community, have started the process of gathering those scattered sources. 
-
-So far, you can find a **_preliminary compilation of controlled vocabularies_** in this file: [ControlledVocabs Resources](https://tinyurl.com/k7uwmwx). 
-
-That file is open for everyone to comment on, and we invite you to do so!
-
-If you have a controlled vocabulary for any term in Darwin Core that recommends the use of a controlled vocabulary (see table below), please consider sharing it. To do so, you can:
-
-a) post an issue in this GitHub repository.
-
-b) send your message via the [Darwin Core Hour Input Form](https://tinyurl.com/zja2muz). Don't forget to provide your email address so that we can get in contact.
+We, the community, have started the process of gathering those scattered sources (see below).
 
 ### Darwin Core terms that are recommended to use controlled vocabularies:
 <table>
@@ -329,3 +329,21 @@ b) send your message via the [Darwin Core Hour Input Form](https://tinyurl.com/z
      </td>
   </tr>
 </table>
+
+<a name="AvailableCVs"></a>
+## Available Controlled Vocabularies
+So far, you can find a **_preliminary compilation of controlled vocabularies_** in this file: [ControlledVocabs Resources](https://tinyurl.com/k7uwmwx). 
+
+That file is open for everyone to comment on, and we invite you to do so!
+
+If you have a controlled vocabulary for any term in Darwin Core that recommends the use of a controlled vocabulary (see table below), please consider sharing it. To do so, you can:
+
+a) post an issue in this GitHub repository.
+
+b) send your message via the [Darwin Core Hour Input Form](https://tinyurl.com/zja2muz). Don't forget to provide your email address so that we can get in contact.
+
+<a name="MessCVsInAggregators"></a>
+## Consequences of not using Controlled Vocabularies
+The lack of adherence to controlled vocabularies cause the data to be highly heterogeneous, and therefore very difficult to find and use.
+We have compiled the actual values found in fields that recommend the use of controlled vocabularies from GBIF, VertNet and iDigBio, as a way to expose how messy data are and how difficult it is to deal with these data.
+You can take a look at those values [HERE](https://github.com/tdwg/dwc-qa/tree/master/data).
