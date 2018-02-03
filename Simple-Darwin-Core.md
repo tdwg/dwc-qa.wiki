@@ -74,3 +74,5 @@ The answer is actually "No", for two reasons:
 **b.** Although there are many extensions available, extensions are built upon necessity and it could happen that none of the existing ones covers your needs. In this case, you are of course welcome to propose and test a new extension to address a particular problem (this is indeed done all the time).
 
 If you want to take a glance at available extensions, you may visit the GBIF site http://tools.gbif.org/dwca-validator/extensions.do, where you can find a list with brief descriptions of what each extension addresses along with links to the details of each extension.
+
+For a short video explaining the basics of Extensions, you can check our [Extensions in Brief Webinar](https://github.com/tdwg/dwc-qa/wiki/Webinars#tdwg2017b).
