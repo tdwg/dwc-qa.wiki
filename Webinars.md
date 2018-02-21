@@ -19,7 +19,7 @@ _Presentation at TDWG_<br/>Darwin Core Extensions|[Slides](https://docs.google.c
 [Audubon Core and 3D Biodiversity Data: Metadata, Practice, and Unification of Efforts](https://www.idigbio.org/content/darwin-core-hour-audubon-core-and-3d-biodiversity-data) |[Slides](https://docs.google.com/presentation/d/1Lf60demv-Rn7RaPXvVINliimAkeZvhS19CEZnw81pSo/edit?usp=sharing)| [Vimeo](https://vimeo.com/244677506) | [2017-11-21](http://idigbio.adobeconnect.com/pqw2om865mvv/) | [Chapter 10](#chapter10) |
 [DwC Hour Brainstorming – Inviting the Community to Plan for Next Year](https://www.idigbio.org/content/darwin-core-hour-brainstorming-%E2%80%93-inviting-community-plan-next-year) |Slides |[Vimeo](https://vimeo.com/245929146) | [2017-12-04](http://idigbio.adobeconnect.com/pu48ho08pl43/) | [Chapter 11](#chapter11) |
 [Challenges in Combining Neontological and Paleontological Data (tentative title)] |Slides| Vimeo | 2018 | [Chapter](#chapter) |
-[Making DNA and tissue collections available by using the GGBN extensions with IPT](https://www.idigbio.org/content/darwin-core-hour-making-dna-and-tissue-collections-available-using-ggbn-extensions-ipt)|Slides| Vimeo | 2018-02-21 | [Chapter](#chapter) |
+[Making DNA and tissue collections available by using the GGBN extensions with IPT](https://www.idigbio.org/content/darwin-core-hour-making-dna-and-tissue-collections-available-using-ggbn-extensions-ipt)|Slides| Vimeo | [2018-02-21](http://idigbio.adobeconnect.com/pfvb99zx6nle/) | [Chapter](#chapter) |
 
 ## Chapter abstracts
 <a name="chapter0"></a>
