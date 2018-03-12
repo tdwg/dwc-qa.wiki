@@ -20,6 +20,7 @@ _Presentation at TDWG_<br/>Darwin Core Extensions|[Slides](https://docs.google.c
 [DwC Hour Brainstorming – Inviting the Community to Plan for Next Year](https://www.idigbio.org/content/darwin-core-hour-brainstorming-%E2%80%93-inviting-community-plan-next-year) |Slides |[Vimeo](https://vimeo.com/245929146) | [2017-12-04](http://idigbio.adobeconnect.com/pu48ho08pl43/) | [Chapter 11](#chapter11) |
 [Challenges in Combining Neontological and Paleontological Data (tentative title)] |Slides| Vimeo | 2018 | [Chapter](#chapter) |
 [Making DNA and tissue collections available by using the GGBN extensions with IPT](https://www.idigbio.org/content/darwin-core-hour-making-dna-and-tissue-collections-available-using-ggbn-extensions-ipt)|Slides| Vimeo | [2018-02-21](http://idigbio.adobeconnect.com/pfvb99zx6nle/) | [Chapter](#chapter) |
+[The Problem of Time: Dealing with Paleontological and Zooarchaeological Specimens in Darwin Core](https://www.idigbio.org/content/darwin-core-hour-problem-time-dealing-paleontological-and-zooarchaeological-specimens-darwin)|Slides| Vimeo | 2018-04-24 | [Chapter](#chapter) |
 
 ## Chapter abstracts
 <a name="chapter0"></a>
