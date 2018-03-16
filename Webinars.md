@@ -18,9 +18,9 @@ _Presentation at TDWG_<br/>Darwin Core Extensions|[Slides](https://docs.google.c
 [Kurator Web: for Cleaner Biodiversity Data](https://www.idigbio.org/content/darwin-core-hour-kurator-web-cleaner-biodiversity-data) |[Slides](https://docs.google.com/presentation/d/1dWpZonXi1zKQIFPDr3z-gTug3a7GwCOVY-eFo-wzVKg/edit?usp=sharing) |[Vimeo](https://vimeo.com/239711651) | [2017-10-24](http://idigbio.adobeconnect.com/p1zkmx6is2c6/) | [Chapter 9](#chapter9) |
 [Audubon Core and 3D Biodiversity Data: Metadata, Practice, and Unification of Efforts](https://www.idigbio.org/content/darwin-core-hour-audubon-core-and-3d-biodiversity-data) |[Slides](https://docs.google.com/presentation/d/1Lf60demv-Rn7RaPXvVINliimAkeZvhS19CEZnw81pSo/edit?usp=sharing)| [Vimeo](https://vimeo.com/244677506) | [2017-11-21](http://idigbio.adobeconnect.com/pqw2om865mvv/) | [Chapter 10](#chapter10) |
 [DwC Hour Brainstorming – Inviting the Community to Plan for Next Year](https://www.idigbio.org/content/darwin-core-hour-brainstorming-%E2%80%93-inviting-community-plan-next-year) |Slides |[Vimeo](https://vimeo.com/245929146) | [2017-12-04](http://idigbio.adobeconnect.com/pu48ho08pl43/) | [Chapter 11](#chapter11) |
-[Challenges in Combining Neontological and Paleontological Data (tentative title)] |Slides| Vimeo | 2018 | [Chapter](#chapter) |
 [Making DNA and tissue collections available by using the GGBN extensions with IPT](https://www.idigbio.org/content/darwin-core-hour-making-dna-and-tissue-collections-available-using-ggbn-extensions-ipt)|Slides| [Vimeo](https://vimeo.com/260435567) | [2018-02-21](http://idigbio.adobeconnect.com/pfvb99zx6nle/) | [Chapter 12](#chapter12) |
 [The Problem of Time: Dealing with Paleontological and Zooarchaeological Specimens in Darwin Core](https://www.idigbio.org/content/darwin-core-hour-problem-time-dealing-paleontological-and-zooarchaeological-specimens-darwin)|Slides| Vimeo | 2018-04-24 | [Chapter 13](#chapter13) |
+[Challenges in Combining Neontological and Paleontological Data (tentative title)] |Slides| Vimeo | 2018 | [Chapter](#chapter) |
 
 ## Chapter abstracts
 <a name="chapter0"></a>
@@ -174,22 +174,16 @@ A growing mode of digitization of natural history collection objects is 3D digit
 
 Hi there! Our last Darwin Core Hour of the year is coming! We would like to take this opportunity to invite you all to an open conversation. During this webinar we will briefly go through the experience of putting together a Darwin Core Hour, i.e., how it works: from the inside. We will assess the topics covered and the ones yet to come, and we will put together a plan for next year. We would love to have you participate, bring your input and ideas for making this initiative grow and address the interests and concerns of the community.
 
-<a name="chapter"></a>
-### Chapter. Darwin Core Hour: Challenges in Combining Neontological and Paleontological Data (tentative title)
+<a name="chapter12"></a>
+### Chapter 12. Darwin Core Hour: Making DNA and tissue collections available by using the GGBN extensions with IPT
 Presentation<br>
 [Vimeo Webinar Video](https://vimeo.com/260435567)<br>
 [AdobeConnect Recording](http://idigbio.adobeconnect.com/pfvb99zx6nle/)<br>
 
-<a name="chapter12"></a>
-### Chapter. Darwin Core Hour: Making DNA and tissue collections available by using the GGBN extensions with IPT
-Presentation: <br>
-Vimeo Video: <br>
-AdobeConnect Recording: <br>
-
 In this Darwin Core hour we will give a brief overview about the Global Genome Biodiversity Network (GGBN) and the GGBN Data Standard. This standard covers facts about DNA and tissue samples and complements Darwin Core and ABCD. It can be used with both and is not a stand-alone solution. GGBN is dedicated to DNA and tissue collections and makes use of the GBIF infrastructure to reference to the underlying specimens. We will demonstrate how to use the GGBN extensions with IPT in detail and how it finally looks like in the GGBN Data Portal. Today more than 400.000 DNA and tissue samples and 200.000 voucher specimens are available through the GGBN portal. Specify has now included an automated export for the GGBN extensions in its latest release. But many others partners also have started to implement the standard into their systems (e.g. Arctos) and more than 1.7 million new sample records will be made available in 2018.
 
 <a name="chapter13"></a>
-### Chapter. The Problem of Time: Dealing with Paleontological and Zooarchaeological Specimens in Darwin Core
+### Chapter 13. The Problem of Time: Dealing with Paleontological and Zooarchaeological Specimens in Darwin Core
 Presentation: <br>
 Vimeo Video: <br>
 AdobeConnect Recording: <br>
@@ -197,3 +191,9 @@ AdobeConnect Recording: <br>
 The temporality of specimens is a quintessential piece of information that undeniably adds research value.  Part of what makes specimens so invaluable is the fact that they represent life in a certain form at a particular place and time.  However, there are some complications when it comes to reporting and comparing collection dates and the ages or chronology of ‘modern’ specimens to those from paleontological or zooarchaeological relevant time frames.  This Darwin Core Hour aims to take a deeper look at some of these complexities, to begin community discussions of how these important data should be portrayed in Darwin Core, and to provide a starting point for these discussions by introducing the Chronometric extension for Darwin Core that is currently under development.
 
 However, there are some complications when it comes to reporting the collecting dates versus the ages or chronology of ‘modern’, paleontological, and zooarchaeological specimens, as well as making meaningful comparisons across represented time frames (e.g., modern, archaeological, paleontological).
+
+<a name="chapter"></a>
+### Chapter TBD. Darwin Core Hour: Challenges in Combining Neontological and Paleontological Data (tentative title)
+Presentation: <br>
+Vimeo Video: <br>
+AdobeConnect Recording: <br>
