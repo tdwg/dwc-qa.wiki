@@ -185,8 +185,8 @@ In this Darwin Core hour we will give a brief overview about the Global Genome B
 <a name="chapter13"></a>
 ### Chapter 13. The Problem of Time: Dealing with Paleontological and Zooarchaeological Specimens in Darwin Core
 Presentation: <br>
-Vimeo Video: <br>
-AdobeConnect Recording: <br>
+[Vimeo Video](https://vimeo.com/267290743)<br>
+[AdobeConnect Recording](http://idigbio.adobeconnect.com/pskdy7p1yo8m/)<br>
 
 The temporality of specimens is a quintessential piece of information that undeniably adds research value.  Part of what makes specimens so invaluable is the fact that they represent life in a certain form at a particular place and time.  However, there are some complications when it comes to reporting and comparing collection dates and the ages or chronology of ‘modern’ specimens to those from paleontological or zooarchaeological relevant time frames.  This Darwin Core Hour aims to take a deeper look at some of these complexities, to begin community discussions of how these important data should be portrayed in Darwin Core, and to provide a starting point for these discussions by introducing the Chronometric extension for Darwin Core that is currently under development.
 
