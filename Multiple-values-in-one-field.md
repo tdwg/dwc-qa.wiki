@@ -107,4 +107,4 @@ So, **best practice would be to:**
 
 **3.** Be thoughtful and consistent.
 
-**4.** Please participate with your questions and comments about this mess! :) 
+**4.** Please participate with your questions and comments. :) 
