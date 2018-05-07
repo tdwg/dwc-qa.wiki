@@ -1,10 +1,10 @@
 # How to deal with multiple values in one Darwin Core field
 
-Many times we have multiple values that could go into one same field, under the same Darwin Core term. 
+At times we have multiple values for a Darwin Core term in a single record. 
 
 Some *examples* of this would be:
 
-- More than one state-province or county (e.g., “Queensland/New South Wales”, state-provinces in Australia; “Pondera;Toole”, counties in Montana, USA).
+- More than one stateProvince or county (e.g., “Queensland/New South Wales”, stateProvinces in Australia; “Pondera;Toole”, counties in Montana, USA).
 - More than one sex value (e.g., when the occurrence refers to more than one individual, or a lot, we can have things like “1 female, 2 males”). Update: Based on community discussions (http://lists.tdwg.org/pipermail/tdwg-content/2015-February/003450.html), multiple values for sex are not recommended.
 - More than one life stage (e.g., when the occurrence refers to more than one individual, or a lot, we can have things like “adult and juvenile”). Update: Based on community discussions (http://lists.tdwg.org/pipermail/tdwg-content/2015-February/003450.html), multiple values for sex are not recommended.
 - More than one measurement (e.g., “total length = 140cm, snout-vent length = 125cm”).
@@ -41,7 +41,7 @@ Commonly, in the published datasets we would find the following:
 	dwc:locality: Along the Interstate 15
 
 ## What are the downsides of how data is currently published?
-Note that if we use way described above for recording the county, that is, if it is populated with multiple values, there can be ambiguity when one looks at the dataset. For instance, by looking only at the county field, some user could wonder whether “Pondera, Toole” means that the location was in one or another of the counties listed, or if it could be that it was in both (and therefore necessarily along their shared border). Sometimes this ambiguity is resolved by capturing further information in the [locality](http://rs.tdwg.org/dwc/terms/index.htm#locality), [verbatimLocality](http://rs.tdwg.org/dwc/terms/index.htm#verbatimLocality), or [locationRemarks](http://rs.tdwg.org/dwc/terms/index.htm#locationRemarks) fields. However, if one looks at the county value alone, this ambiguity is not resolvable.
+Note that if we use the way described above to record the county, that is, if it is populated with multiple values, there can be ambiguity when one looks at the dataset. For instance, by looking only at the county field, some user could wonder whether “Pondera, Toole” means that the location was in one or another of the counties listed, or if it could be that it was in both (and therefore necessarily along their shared border). Sometimes this ambiguity is resolved by capturing further information in the [locality](http://rs.tdwg.org/dwc/terms/index.htm#locality), [verbatimLocality](http://rs.tdwg.org/dwc/terms/index.htm#verbatimLocality), or [locationRemarks](http://rs.tdwg.org/dwc/terms/index.htm#locationRemarks) fields. However, if one looks at the county value alone, this ambiguity is not resolvable. Furthermore, strictly speaking, the value in the county field is not a county, and therefore the semantic of the term are being abused.
 Then, is there a way to make it not ambiguous?
 
 ## What does Darwin Core standard have to say about it?
@@ -84,17 +84,13 @@ Examples: [dwc:higherGeography](http://rs.tdwg.org/dwc/terms/index.htm#higherGeo
 
 Example: [dwc:sex](http://rs.tdwg.org/dwc/terms/index.htm#sex) (e.g., “8 males, 4 females”).
 
-**c.** Separate value with “ ; ”. This, actually, is not recommended by the standard, but cases can be found in the examples provided by Darwin Core, associated to some term definitions.
-
-Example: [dwc:samplingEffort](http://rs.tdwg.org/dwc/terms/index.htm#samplingEffort) (e.g., “10 observer-hours; 10 km by foot; 30 km by car”).
-
-**d.** No separation. This, actually, is not recommended by the standard, but cases can be found in the examples provided by Darwin Core, associated to some term definitions. Update: Based on community discussions (http://lists.tdwg.org/pipermail/tdwg-content/2015-February/003450.html), multiple values for lifeStage are not recommended and the example has been removed.
+**c.** No separation. This, actually, is not recommended by the standard, but cases can be found in the examples provided by Darwin Core, associated to some term definitions. Update: Based on community discussions (http://lists.tdwg.org/pipermail/tdwg-content/2015-February/003450.html), multiple values for lifeStage are not recommended and the example has been removed.
 
 Example: [dwc:lifeStage](http://rs.tdwg.org/dwc/terms/index.htm#lifeStage) (e.g., “2 adults 4 juveniles).
 
-**e.** Use JSON format. This is explicitly recommended as best practice in Darwin Core for some fields.
+**d.** Use JSON format. This is explicitly recommended as best practice in Darwin Core for the [dwc:dynamicProperties](http://rs.tdwg.org/dwc/terms/index.htm#dynamicProperties) field.
 
-Example: [dwc:dynamicProperties](http://rs.tdwg.org/dwc/terms/index.htm#dynamicProperties) (e.g., "{"heightInMeters":1.5}", "{"tragusLengthInMeters":0.014, "weightInGrams":120}").
+Example: { "tragusLengthInMeters":0.014, "weightInGrams":120 }
 
 
 ## CONCLUSIONS:
@@ -105,9 +101,9 @@ Well… the answer is, in general, term-specific.
 
 So, **best practice would be to:**
 
-**1.** Follow, first, the strict definitions of the Darwin Core terms.
+**1.** Follow, first, the strict definitions of the Darwin Core terms. Do not put multiple values in terms that have singular meanings. Do not mismatch values with the semantics of the terms.
 
-**2.** Follow the best practices recommended by the standard.
+**2.** Follow the best practices recommended by the standard. Use ' | 'as separator for values in a list. Use JSON for dynamicProperties.
 
 **3.** Be thoughtful and consistent.
 
