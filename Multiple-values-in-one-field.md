@@ -5,8 +5,8 @@ Many times we have multiple values that could go into one same field, under the 
 Some *examples* of this would be:
 
 - More than one state-province or county (e.g., “Queensland/New South Wales”, state-provinces in Australia; “Pondera;Toole”, counties in Montana, USA).
-- More than one sex value (e.g., when the occurrence refers to more than one individual, or a lot, we can have things like “1 female, 2 males”).
-- More than one life stage (e.g., when the occurrence refers to more than one individual, or a lot, we can have things like “adult and juvenile”).
+- More than one sex value (e.g., when the occurrence refers to more than one individual, or a lot, we can have things like “1 female, 2 males”). Update: Based on community discussions (http://lists.tdwg.org/pipermail/tdwg-content/2015-February/003450.html), multiple values for sex are not recommended.
+- More than one life stage (e.g., when the occurrence refers to more than one individual, or a lot, we can have things like “adult and juvenile”). Update: Based on community discussions (http://lists.tdwg.org/pipermail/tdwg-content/2015-February/003450.html), multiple values for sex are not recommended.
 - More than one measurement (e.g., “total length = 140cm, snout-vent length = 125cm”).
 
 In cases such as those, we face a problem when deciding how to use the Darwin Core terms, or fields: 
@@ -80,7 +80,7 @@ Here is a list of some separators Darwin Core recommends or suggests to use for 
 
 Examples: [dwc:higherGeography](http://rs.tdwg.org/dwc/terms/index.htm#higherGeography), [dwc:typeStatus](http://rs.tdwg.org/dwc/terms/index.htm#typeStatus), [dwc:identifiedBy](http://rs.tdwg.org/dwc/terms/index.htm#identifiedBy), [dwc:recordedBy](http://rs.tdwg.org/dwc/terms/index.htm#recordedBy), [dwc:preparations](http://rs.tdwg.org/dwc/terms/index.htm#preparations), etc.
 
-**b.** Separate values with “ , ”. This, actually, is not recommended by the standard, but cases can be found in the examples provided by Darwin Core, associated to some term definitions.
+**b.** Separate values with “ , ”. This, actually, is not recommended by the standard, but cases can be found in the examples provided by Darwin Core, associated to some term definitions. Update: Based on community discussions (http://lists.tdwg.org/pipermail/tdwg-content/2015-February/003450.html), multiple values for sex are not recommended and the example has been removed.
 
 Example: [dwc:sex](http://rs.tdwg.org/dwc/terms/index.htm#sex) (e.g., “8 males, 4 females”).
 
@@ -88,7 +88,7 @@ Example: [dwc:sex](http://rs.tdwg.org/dwc/terms/index.htm#sex) (e.g., “8 males
 
 Example: [dwc:samplingEffort](http://rs.tdwg.org/dwc/terms/index.htm#samplingEffort) (e.g., “10 observer-hours; 10 km by foot; 30 km by car”).
 
-**d.** No separation. This, actually, is not recommended by the standard, but cases can be found in the examples provided by Darwin Core, associated to some term definitions.
+**d.** No separation. This, actually, is not recommended by the standard, but cases can be found in the examples provided by Darwin Core, associated to some term definitions. Update: Based on community discussions (http://lists.tdwg.org/pipermail/tdwg-content/2015-February/003450.html), multiple values for lifeStage are not recommended and the example has been removed.
 
 Example: [dwc:lifeStage](http://rs.tdwg.org/dwc/terms/index.htm#lifeStage) (e.g., “2 adults 4 juveniles).
 
