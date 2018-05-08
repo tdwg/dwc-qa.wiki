@@ -19,7 +19,7 @@ _Presentation at TDWG_<br/>Darwin Core Extensions|[Slides](https://docs.google.c
 [Audubon Core and 3D Biodiversity Data: Metadata, Practice, and Unification of Efforts](https://www.idigbio.org/content/darwin-core-hour-audubon-core-and-3d-biodiversity-data) |[Slides](https://docs.google.com/presentation/d/1Lf60demv-Rn7RaPXvVINliimAkeZvhS19CEZnw81pSo/edit?usp=sharing)| [Vimeo](https://vimeo.com/244677506) | [2017-11-21](http://idigbio.adobeconnect.com/pqw2om865mvv/) | [Chapter 10](#chapter10) |
 [DwC Hour Brainstorming – Inviting the Community to Plan for Next Year](https://www.idigbio.org/content/darwin-core-hour-brainstorming-%E2%80%93-inviting-community-plan-next-year) |Slides |[Vimeo](https://vimeo.com/245929146) | [2017-12-04](http://idigbio.adobeconnect.com/pu48ho08pl43/) | [Chapter 11](#chapter11) |
 [Making DNA and tissue collections available by using the GGBN extensions with IPT](https://www.idigbio.org/content/darwin-core-hour-making-dna-and-tissue-collections-available-using-ggbn-extensions-ipt)|[Slides](https://library.ggbn.org/share/s/3ItBzP0_TgCNw3gawFmWNQ) via GGBN [Slides](https://drive.google.com/open?id=1TCnWK2CQu-9c9yigZp6JGkCm3hSI7tow) via dwchour| [Vimeo](https://vimeo.com/260435567) [YouTube](https://youtu.be/0WhK5HpXEY0)| [2018-02-21](http://idigbio.adobeconnect.com/pfvb99zx6nle/) | [Chapter 12](#chapter12) |
-[The Problem of Time: Dealing with Paleontological and Zooarchaeological Specimens in Darwin Core](https://www.idigbio.org/content/darwin-core-hour-problem-time-dealing-paleontological-and-zooarchaeological-specimens-darwin)|Slides| [Vimeo](https://vimeo.com/267290743) | [2018-04-24](http://idigbio.adobeconnect.com/pskdy7p1yo8m/) | [Chapter 13](#chapter13) |
+[The Problem of Time: Dealing with Paleontological and Zooarchaeological Specimens in Darwin Core](https://www.idigbio.org/content/darwin-core-hour-problem-time-dealing-paleontological-and-zooarchaeological-specimens-darwin)|[Slides](https://docs.google.com/presentation/d/1R6qGKrCSgjyFWLA5HUQ8rD1dcwqLLk0u5Ac-pmHXZZY/edit?usp=sharing)| [Vimeo](https://vimeo.com/267290743) | [2018-04-24](http://idigbio.adobeconnect.com/pskdy7p1yo8m/) | [Chapter 13](#chapter13) |
 [Challenges in Combining Neontological and Paleontological Data (tentative title)] |Slides| Vimeo | 2018 | [Chapter](#chapter) |
 
 ## Chapter abstracts
@@ -184,7 +184,7 @@ In this Darwin Core hour we will give a brief overview about the Global Genome B
 
 <a name="chapter13"></a>
 ### Chapter 13. The Problem of Time: Dealing with Paleontological and Zooarchaeological Specimens in Darwin Core
-Presentation: <br>
+Presentation: [Slides](https://docs.google.com/presentation/d/1R6qGKrCSgjyFWLA5HUQ8rD1dcwqLLk0u5Ac-pmHXZZY/edit?usp=sharing)<br>
 [Vimeo Video](https://vimeo.com/267290743)<br>
 [AdobeConnect Recording](http://idigbio.adobeconnect.com/pskdy7p1yo8m/)<br>
 
