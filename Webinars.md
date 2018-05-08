@@ -176,7 +176,7 @@ Hi there! Our last Darwin Core Hour of the year is coming! We would like to take
 
 <a name="chapter12"></a>
 ### Chapter 12. Darwin Core Hour: Making DNA and tissue collections available by using the GGBN extensions with IPT
-Presentation<br>
+[Presentation](https://library.ggbn.org/share/s/3ItBzP0_TgCNw3gawFmWNQ)<br>
 [Vimeo Webinar Video](https://vimeo.com/260435567)<br>
 [AdobeConnect Recording](http://idigbio.adobeconnect.com/pfvb99zx6nle/)<br>
 
@@ -184,7 +184,7 @@ In this Darwin Core hour we will give a brief overview about the Global Genome B
 
 <a name="chapter13"></a>
 ### Chapter 13. The Problem of Time: Dealing with Paleontological and Zooarchaeological Specimens in Darwin Core
-Presentation: [Slides](https://docs.google.com/presentation/d/1R6qGKrCSgjyFWLA5HUQ8rD1dcwqLLk0u5Ac-pmHXZZY/edit?usp=sharing)<br>
+[Presentation](https://docs.google.com/presentation/d/1R6qGKrCSgjyFWLA5HUQ8rD1dcwqLLk0u5Ac-pmHXZZY/edit?usp=sharing)<br>
 [Vimeo Video](https://vimeo.com/267290743)<br>
 [AdobeConnect Recording](http://idigbio.adobeconnect.com/pskdy7p1yo8m/)<br>
 
