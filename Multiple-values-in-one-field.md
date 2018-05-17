@@ -55,7 +55,7 @@ Then, if we are to be strict to the intention of the county field, that is, to c
 
 Ok, understood, but… Then... what do we do with the county information?
 
-In this case, if we were to follow strictly the Darwin Core standard, we should probably capture the county information in the locality field, appended to whatever else was already there. 
+In this case, if we were to follow strictly the Darwin Core standard, we should probably capture the county information in the locality field, appended to whatever else was already there, and to be explicit about whether the multiplicity is due to uncertainty ("Pondera or Toole") or due to being on the border between two (e.g., "Pondera/Toole county line").
 
 In our example case, a **best practice** would then be to populate the fields as follows:
 
@@ -67,9 +67,7 @@ In our example case, a **best practice** would then be to populate the fields as
 
 	dwc:municipality:                                               ----> this field would be left empty
 
-	dwc:locality: Ponder-Toole county, Along the Interstate 15
-
-This example for the county field, however, and the solution proposed, does not hold for every term.
+	dwc:locality: Pondera/Toole county line, Along the Interstate 15
 
 ### Other examples:
 Let’s take a look at what Darwin Core standard has to say in some other examples, then. 
@@ -92,19 +90,16 @@ Example: [dwc:lifeStage](http://rs.tdwg.org/dwc/terms/index.htm#lifeStage) (e.g.
 
 Example: { "tragusLengthInMeters":0.014, "weightInGrams":120 }
 
-
 ## CONCLUSIONS:
 
 And so…? What do we do…??
 
-Well… the answer is, in general, term-specific. 
-
-So, **best practice would be to:**
+**Best practice would be to:**
 
 **1.** Follow, first, the strict definitions of the Darwin Core terms. Do not put multiple values in terms that have singular meanings. Do not mismatch values with the semantics of the terms.
 
 **2.** Follow the best practices recommended by the standard. Use ' | 'as separator for values in a list. Use JSON for dynamicProperties.
 
-**3.** Be thoughtful and consistent.
+**3.** Be consistent.
 
 **4.** Please participate with your questions and comments. :) 
