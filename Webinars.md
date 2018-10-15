@@ -20,6 +20,7 @@ _Presentation at TDWG_<br/>Darwin Core Extensions|[Slides](https://docs.google.c
 [DwC Hour Brainstorming – Inviting the Community to Plan for Next Year](https://www.idigbio.org/content/darwin-core-hour-brainstorming-%E2%80%93-inviting-community-plan-next-year) |Slides |[Vimeo](https://vimeo.com/245929146) | [2017-12-04](http://idigbio.adobeconnect.com/pu48ho08pl43/) | [Chapter 11](#chapter11) |
 [Making DNA and tissue collections available by using the GGBN extensions with IPT](https://www.idigbio.org/content/darwin-core-hour-making-dna-and-tissue-collections-available-using-ggbn-extensions-ipt)|[Slides](https://library.ggbn.org/share/s/3ItBzP0_TgCNw3gawFmWNQ) via GGBN [Slides](https://drive.google.com/open?id=1TCnWK2CQu-9c9yigZp6JGkCm3hSI7tow) via dwchour| [Vimeo](https://vimeo.com/260435567) [YouTube](https://youtu.be/0WhK5HpXEY0)| [2018-02-21](http://idigbio.adobeconnect.com/pfvb99zx6nle/) | [Chapter 12](#chapter12) |
 [The Problem of Time: Dealing with Paleontological and Zooarchaeological Specimens in Darwin Core](https://www.idigbio.org/content/darwin-core-hour-problem-time-dealing-paleontological-and-zooarchaeological-specimens-darwin)|[Slides](https://docs.google.com/presentation/d/1R6qGKrCSgjyFWLA5HUQ8rD1dcwqLLk0u5Ac-pmHXZZY/edit?usp=sharing)| [Vimeo](https://vimeo.com/267290743) | [2018-04-24](http://idigbio.adobeconnect.com/pskdy7p1yo8m/) | [Chapter 13](#chapter13) |
+[An Attribution Darwin Core Extension - What Would That Look Like?Core](https://www.idigbio.org/content/darwin-core-hour-attribution-darwin-core-extension-what-would-look)|Slides| Vimeo | 2018-10-29 | [Chapter 14](#chapter14) |
 [Challenges in Combining Neontological and Paleontological Data (tentative title)] |Slides| Vimeo | 2018 | [Chapter](#chapter) |
 
 ## Chapter abstracts
@@ -191,6 +192,15 @@ In this Darwin Core hour we will give a brief overview about the Global Genome B
 The temporality of specimens is a quintessential piece of information that undeniably adds research value.  Part of what makes specimens so invaluable is the fact that they represent life in a certain form at a particular place and time.  However, there are some complications when it comes to reporting and comparing collection dates and the ages or chronology of ‘modern’ specimens to those from paleontological or zooarchaeological relevant time frames.  This Darwin Core Hour aims to take a deeper look at some of these complexities, to begin community discussions of how these important data should be portrayed in Darwin Core, and to provide a starting point for these discussions by introducing the Chronometric extension for Darwin Core that is currently under development.
 
 However, there are some complications when it comes to reporting the collecting dates versus the ages or chronology of ‘modern’, paleontological, and zooarchaeological specimens, as well as making meaningful comparisons across represented time frames (e.g., modern, archaeological, paleontological).
+
+<a name="chapter14"></a>
+### Chapter 14. Darwin Core Hour: An Attribution Darwin Core Extension - What Would That Look Like? <br>
+Vimeo Video
+AdobeConnect Recording
+
+Research collections are an important tool for understanding the Earth, its systems, and human interaction. Despite the importance of collections, many are not maintained or curated as thoroughly as we desire. Part of the reason for this is the lack of professional reward for collection, curation, or maintenance. To address this gap in attribution metadata, the Research Data Alliance (RDA) and the Biodiversity Information Standards (TDWG) organization co-endorsed a Working Group to create recommendations for the representation of attribution metadata. After 18 months, this Working Group recommended the use of PROV entities and properties to link people (Agent), the curatorial actions they perform (Activity), and the digital or physical objects they are curating (Entity). Assigning a Role to an Agent is optional. These recommendations are discussed in the context of the RDA, TDWG, and existing standards.
+
+Future work includes (1) adapting these recommendations to the specific needs of TDWG and the natural history collections community, which could include development of a Darwin Core extension, (2) recommendations on how to best record agents, activities, and entities in collections management platforms such that these data can be shared, and (3) recommendations and possible solutions to help accelerate the process of reconciling agents and their activities in legacy data.
 
 <a name="chapter"></a>
 ### Chapter TBD. Darwin Core Hour: Challenges in Combining Neontological and Paleontological Data (tentative title)
