@@ -22,6 +22,7 @@ _Presentation at TDWG_<br/>Darwin Core Extensions|[Slides](https://docs.google.c
 [The Problem of Time: Dealing with Paleontological and Zooarchaeological Specimens in Darwin Core](https://www.idigbio.org/content/darwin-core-hour-problem-time-dealing-paleontological-and-zooarchaeological-specimens-darwin)|[Slides](https://docs.google.com/presentation/d/1OBcXXuETlzQ_FnHgo2Oc34ADAuAYvcRei_KBQ-V6mds)| [Vimeo](https://vimeo.com/267290743) | [2018-04-24](http://idigbio.adobeconnect.com/pskdy7p1yo8m/) | [Chapter 13](#chapter13) |
 [An Attribution Darwin Core Extension - What Would That Look Like?](https://www.idigbio.org/content/darwin-core-hour-attribution-darwin-core-extension-what-would-look)|[Slides](https://docs.google.com/presentation/d/1QbmwYK5-e7vY7DGXdUj4flq4uLmOq_HN0qkX6SQdl2Y)| [Vimeo](https://vimeo.com/297795654)| [2018-10-29](http://idigbio.adobeconnect.com/p1gosp8nw94q/) | [Chapter 14](#chapter14) |
 [Challenges in Combining Neontological and Paleontological Data (tentative title)] |Slides| Vimeo | 2018 | [Chapter](#chapter) |
+BioCASe Provider Software and ABCD: A Universal Approach for Biodiversity Collection Data |Slides| Zoom | 2019 | [Chapter 15](#chapter15) |
 
 ## Chapter abstracts
 <a name="chapter0"></a>
@@ -208,3 +209,15 @@ Future work includes (1) adapting these recommendations to the specific needs of
 Presentation: <br>
 Vimeo Video: <br>
 AdobeConnect Recording: <br>
+
+<a name="chapter15"></a>
+### Chapter 15. Darwin Core Hour: BioCASe Provider Software and ABCD: A Universal Approach for Biodiversity Collection Data
+Presentation<br>
+Zoom Webinar Video<br>
+
+In this 15th chapter in the Darwin Core Hour series we will learn about the ABCD data standard and BioCASe biodiversity data-sharing protocol. DarwinCore is a well-established standard for storing occurrence data and its transfer in biodiversity networks. In the incarnation of DarwinCore Archives it accounts for the majority of data fed into the Global Biodiversity Information Facility and comparable networks, most of the data providers using GBIF’s Integrated Publishing Toolkit. However, DarwinCore and DarwinCore Archives impose certain limitations to the data to be published, regarding both structure and complexity.
+
+The Access to Biological Collections Data standard (ABCD) and its implementation in the BioCASe Provider Software originate from the natural history collections community and have a more comprehensive approach: They are designed for the richness of specimen data and can facilitate both general elements as well as collection specific data items. It is used by currently about 100 institutions worldwide for feeding collections data into aggregators and biodiversity networks such as GBIF. Several special interest networks such as OpenUp!, the natural history aggregator for Europeana, the European Digital Library, and the Global Genome Biodiversity Network rely on BioCASe and ABCD.
+
+This webinar aims to give an overview of the BioCASe Provider Software as an alternative to GBIF’s IPT for publishing data to biodiversity networks. We will explain some of the underlying ideas (such as ABCD) and have a short look at the software and its configuration. The webinar is targeted at data managers, but can also be followed without IT knowledge.
+
