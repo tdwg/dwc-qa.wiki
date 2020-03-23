@@ -23,6 +23,7 @@ _Presentation at TDWG_<br/>Darwin Core Extensions|[Slides](https://docs.google.c
 [An Attribution Darwin Core Extension - What Would That Look Like?](https://www.idigbio.org/content/darwin-core-hour-attribution-darwin-core-extension-what-would-look)|[Slides](https://docs.google.com/presentation/d/1QbmwYK5-e7vY7DGXdUj4flq4uLmOq_HN0qkX6SQdl2Y)| [Vimeo](https://vimeo.com/297795654)| [2018-10-29](http://idigbio.adobeconnect.com/p1gosp8nw94q/) | [Chapter 14](#chapter14) |
 [Challenges in Combining Neontological and Paleontological Data (tentative title)] |Slides| Vimeo | 2018 | [Chapter](#chapter) |
 [BioCASe Provider Software and ABCD: A Universal Approach for Biodiversity Collection Data](https://www.idigbio.org/content/darwin-core-hour-biocase-provider-software-and-abcd-universal-approach-biodiversity) | [Slides](https://drive.google.com/open?id=1Y8hw444HWKc4sftm-5Q6s-3blrzlRUVy)| [Zoom](https://fsu.zoom.us/rec/share/outtaL3fxGFJQc_9s338a6gPRormX6a8gHId_PFeyErwEQadb3R_WD3wNJIWVe_W) | 2020-03-11 | [Chapter 15](#chapter15) |
+[BioCASe Provider Software - the Hands-on Session](https://www.idigbio.org/content/darwin-core-hour-biocase-provider-software-hands-session) | Slides| Zoom | 2020-04-16 | [Chapter 16](#chapter16) |
 
 ## Chapter abstracts
 <a name="chapter0"></a>
@@ -220,4 +221,11 @@ In this 15th chapter in the Darwin Core Hour series we will learn about the ABCD
 The Access to Biological Collections Data standard (ABCD) and its implementation in the BioCASe Provider Software originate from the natural history collections community and have a more comprehensive approach: They are designed for the richness of specimen data and can facilitate both general elements as well as collection specific data items. It is used by currently about 100 institutions worldwide for feeding collections data into aggregators and biodiversity networks such as GBIF. Several special interest networks such as OpenUp!, the natural history aggregator for Europeana, the European Digital Library, and the Global Genome Biodiversity Network rely on BioCASe and ABCD.
 
 This webinar aims to give an overview of the BioCASe Provider Software as an alternative to GBIF’s IPT for publishing data to biodiversity networks. We will explain some of the underlying ideas (such as ABCD) and have a short look at the software and its configuration. The webinar is targeted at data managers, but can also be followed without IT knowledge.
+
+<a name="chapter16"></a>
+### Chapter 16. Darwin Core Hour: BioCASe Provider Software - the Hands-on Session
+Presentation<br>
+Zoom Webinar Video<br>
+
+[DarwinCore Hour Webinar 15](https://www.idigbio.org/content/darwin-core-hour-biocase-provider-software-and-abcd-universal-approach-biodiversity) provided an introduction to the BioCASe Provider Software and the Access to Biological Collections Data standard (ABCD). This follow-up seminar will show this tool in action: After installing BioCASe as a Docker container we will connect it to a small sample database, create the mapping for ABCD and show how a BioCASe installation can be tested, debugged, and _used to query datasets_. The webinar is intended for a non-technical audience, only for the first part (installing the software from a Docker image) some knowledge about the Docker virtualization platform is advantageous.
 
