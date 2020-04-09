@@ -213,7 +213,7 @@ AdobeConnect Recording: <br>
 
 <a name="chapter15"></a>
 ### Chapter 15. Darwin Core Hour: BioCASe Provider Software and ABCD: A Universal Approach for Biodiversity Collection Data
-Presentation<br>
+[Presentation](https://drive.google.com/open?id=1Y8hw444HWKc4sftm-5Q6s-3blrzlRUVy)<br>
 [Zoom Webinar Video](https://fsu.zoom.us/rec/share/outtaL3fxGFJQc_9s338a6gPRormX6a8gHId_PFeyErwEQadb3R_WD3wNJIWVe_W)<br>
 
 In this 15th chapter in the Darwin Core Hour series we will learn about the ABCD data standard and BioCASe biodiversity data-sharing protocol. DarwinCore is a well-established standard for storing occurrence data and its transfer in biodiversity networks. In the incarnation of DarwinCore Archives it accounts for the majority of data fed into the Global Biodiversity Information Facility and comparable networks, most of the data providers using GBIF’s Integrated Publishing Toolkit. However, DarwinCore and DarwinCore Archives impose certain limitations to the data to be published, regarding both structure and complexity.
