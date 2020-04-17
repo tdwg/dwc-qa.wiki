@@ -215,6 +215,7 @@ AdobeConnect Recording: <br>
 ### Chapter 15. Darwin Core Hour: BioCASe Provider Software and ABCD: A Universal Approach for Biodiversity Collection Data
 [Presentation](https://drive.google.com/open?id=1Y8hw444HWKc4sftm-5Q6s-3blrzlRUVy)<br>
 [Zoom Webinar Video](https://fsu.zoom.us/rec/share/outtaL3fxGFJQc_9s338a6gPRormX6a8gHId_PFeyErwEQadb3R_WD3wNJIWVe_W)<br>
+[Vimeo](https://vimeo.com/408975188)<br>
 
 In this 15th chapter in the Darwin Core Hour series we will learn about the ABCD data standard and BioCASe biodiversity data-sharing protocol. DarwinCore is a well-established standard for storing occurrence data and its transfer in biodiversity networks. In the incarnation of DarwinCore Archives it accounts for the majority of data fed into the Global Biodiversity Information Facility and comparable networks, most of the data providers using GBIF’s Integrated Publishing Toolkit. However, DarwinCore and DarwinCore Archives impose certain limitations to the data to be published, regarding both structure and complexity.
 
@@ -226,6 +227,7 @@ This webinar aims to give an overview of the BioCASe Provider Software as an alt
 ### Chapter 16. Darwin Core Hour: BioCASe Provider Software - the Hands-on Session
 Presentation<br>
 Zoom Webinar Video<br>
+[Vimeo](https://vimeo.com/408980818)<br>
 
 [DarwinCore Hour Webinar 15](https://www.idigbio.org/content/darwin-core-hour-biocase-provider-software-and-abcd-universal-approach-biodiversity) provided an introduction to the BioCASe Provider Software and the Access to Biological Collections Data standard (ABCD). This follow-up seminar will show this tool in action: After installing BioCASe as a Docker container we will connect it to a small sample database, create the mapping for ABCD and show how a BioCASe installation can be tested, debugged, and _used to query datasets_. The webinar is intended for a non-technical audience, only for the first part (installing the software from a Docker image) some knowledge about the Docker virtualization platform is advantageous.
 
