@@ -24,6 +24,7 @@ _Presentation at TDWG_<br/>Darwin Core Extensions|[Slides](https://docs.google.c
 [Challenges in Combining Neontological and Paleontological Data (tentative title)] |Slides| Vimeo | 2018 | [Chapter](#chapter) |
 [BioCASe Provider Software and ABCD: A Universal Approach for Biodiversity Collection Data](https://www.idigbio.org/content/darwin-core-hour-biocase-provider-software-and-abcd-universal-approach-biodiversity) | [Slides](https://drive.google.com/open?id=1Y8hw444HWKc4sftm-5Q6s-3blrzlRUVy)| [Zoom](https://fsu.zoom.us/rec/share/outtaL3fxGFJQc_9s338a6gPRormX6a8gHId_PFeyErwEQadb3R_WD3wNJIWVe_W)  [Vimeo](https://vimeo.com/408975188) | 2020-03-11 | [Chapter 15](#chapter15) |
 [BioCASe Provider Software - the Hands-on Session](https://www.idigbio.org/content/darwin-core-hour-biocase-provider-software-hands-session) | Slides| [Vimeo](https://vimeo.com/408980818)| 2020-04-16 | [Chapter 16](#chapter16) |
+[Imagining a Global Gazetteer of Georeferences](https://www.idigbio.org/content/darwin-core-hour-2-bbqs-imagining-global-gazetteer-georeferences) | Slides| Vimeo | 2020-05-04 | [Chapter 17](#chapter17) |
 
 ## Chapter abstracts
 <a name="chapter0"></a>
@@ -231,3 +232,11 @@ Zoom Webinar Video<br>
 
 [DarwinCore Hour Webinar 15](https://www.idigbio.org/content/darwin-core-hour-biocase-provider-software-and-abcd-universal-approach-biodiversity) provided an introduction to the BioCASe Provider Software and the Access to Biological Collections Data standard (ABCD). This follow-up seminar will show this tool in action: After installing BioCASe as a Docker container we will connect it to a small sample database, create the mapping for ABCD and show how a BioCASe installation can be tested, debugged, and _used to query datasets_. The webinar is intended for a non-technical audience, only for the first part (installing the software from a Docker image) some knowledge about the Docker virtualization platform is advantageous.
 
+<a name="chapter17"></a>
+### Chapter 17. Imagining a Global Gazetteer of Georeferences
+Presentation<br>
+Zoom Webinar Video<br>
+Vimeo<br>
+
+We want our georeferencing to be just right: complete, as accurate as possible, and usable for research. However, it takes a great effort and resources to do so, right? Although the majority of the records shared online are not georeferenced, we have invested a huge, collective effort already; there ARE a lot of georeferenced locations already published. In GBIF, for example, there are >54M unique location strings that are georeferenced, affecting >530M occurrence records. We know that many collection/observation sites tend to be repeated across institutions and even taxa. Could we take advantage of all the effort already invested by the community? Could we use those georeferences to complete records that do not have them?
+The answer is: (probably) yes, and it would be awesome! In this Darwin Core Hour and BBQs we will present and discuss the idea of building a global gazetteer of georeferenced localities for everyone to use.
