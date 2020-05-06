@@ -237,6 +237,7 @@ Zoom Webinar Video<br>
 [Presentation](https://docs.google.com/presentation/d/18CRRxIvg0NPd0YxghR2Uo7DKNSunrxHZjLk-1QVlOxg/edit?usp=sharing)<br>
 Zoom Webinar Video<br>
 [Vimeo](https://vimeo.com/415294174)<br>
+[Summary](https://drive.google.com/file/d/1KgKC6wCqZmPJcILENXNeorN5JTizpdO_/view?usp=sharing) of the discussion in the chat during the webinar <br>
 
 We want our georeferencing to be just right: complete, as accurate as possible, and usable for research. However, it takes a great effort and resources to do so, right? Although the majority of the records shared online are not georeferenced, we have invested a huge, collective effort already; there ARE a lot of georeferenced locations already published. In GBIF, for example, there are >54M unique location strings that are georeferenced, affecting >530M occurrence records. We know that many collection/observation sites tend to be repeated across institutions and even taxa. Could we take advantage of all the effort already invested by the community? Could we use those georeferences to complete records that do not have them?
 The answer is: (probably) yes, and it would be awesome! In this Darwin Core Hour and BBQs we will present and discuss the idea of building a global gazetteer of georeferenced localities for everyone to use.
