@@ -234,7 +234,7 @@ Zoom Webinar Video<br>
 
 <a name="chapter17"></a>
 ### Chapter 17. Imagining a Global Gazetteer of Georeferences
-Presentation<br>
+[Presentation](https://docs.google.com/presentation/d/18CRRxIvg0NPd0YxghR2Uo7DKNSunrxHZjLk-1QVlOxg/edit?usp=sharing)<br>
 Zoom Webinar Video<br>
 [Vimeo](https://vimeo.com/415294174)<br>
 
