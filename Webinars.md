@@ -24,7 +24,7 @@ _Presentation at TDWG_<br/>Darwin Core Extensions|[Slides](https://docs.google.c
 [Challenges in Combining Neontological and Paleontological Data (tentative title)] |Slides| Vimeo | 2018 | [Chapter](#chapter) |
 [BioCASe Provider Software and ABCD: A Universal Approach for Biodiversity Collection Data](https://www.idigbio.org/content/darwin-core-hour-biocase-provider-software-and-abcd-universal-approach-biodiversity) | [Slides](https://drive.google.com/open?id=1Y8hw444HWKc4sftm-5Q6s-3blrzlRUVy)| [Zoom](https://fsu.zoom.us/rec/share/outtaL3fxGFJQc_9s338a6gPRormX6a8gHId_PFeyErwEQadb3R_WD3wNJIWVe_W)  [Vimeo](https://vimeo.com/408975188) | 2020-03-11 | [Chapter 15](#chapter15) |
 [BioCASe Provider Software - the Hands-on Session](https://www.idigbio.org/content/darwin-core-hour-biocase-provider-software-hands-session) | Slides| [Vimeo](https://vimeo.com/408980818)| 2020-04-16 | [Chapter 16](#chapter16) |
-[Imagining a Global Gazetteer of Georeferences](https://www.idigbio.org/content/darwin-core-hour-2-bbqs-imagining-global-gazetteer-georeferences) | Slides| [Vimeo](https://vimeo.com/415294174) | 2020-05-04 | [Chapter 17](#chapter17) |
+[Imagining a Global Gazetteer of Georeferences](https://www.idigbio.org/content/darwin-core-hour-2-bbqs-imagining-global-gazetteer-georeferences) | [Slides](https://docs.google.com/presentation/d/18CRRxIvg0NPd0YxghR2Uo7DKNSunrxHZjLk-1QVlOxg)| [Vimeo](https://vimeo.com/415294174) | 2020-05-04 | [Chapter 17](#chapter17) |
 
 ## Chapter abstracts
 <a name="chapter0"></a>
