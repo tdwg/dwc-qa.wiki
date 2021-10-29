@@ -24,6 +24,7 @@ _Presentation at TDWG_<br/>Darwin Core Extensions|[Slides](https://docs.google.c
 [BioCASe Provider Software and ABCD: A Universal Approach for Biodiversity Collection Data](https://www.idigbio.org/content/darwin-core-hour-biocase-provider-software-and-abcd-universal-approach-biodiversity) | [Slides](https://drive.google.com/open?id=1Y8hw444HWKc4sftm-5Q6s-3blrzlRUVy)| [Zoom](https://fsu.zoom.us/rec/share/outtaL3fxGFJQc_9s338a6gPRormX6a8gHId_PFeyErwEQadb3R_WD3wNJIWVe_W)  [Vimeo](https://vimeo.com/408975188) | 2020-03-11 | [Chapter 15](#chapter15) |
 [BioCASe Provider Software - the Hands-on Session](https://www.idigbio.org/content/darwin-core-hour-biocase-provider-software-hands-session) | Slides| [Vimeo](https://vimeo.com/408980818)| 2020-04-16 | [Chapter 16](#chapter16) |
 [Imagining a Global Gazetteer of Georeferences](https://www.idigbio.org/content/darwin-core-hour-2-bbqs-imagining-global-gazetteer-georeferences) | [Slides](https://docs.google.com/presentation/d/18CRRxIvg0NPd0YxghR2Uo7DKNSunrxHZjLk-1QVlOxg)| [Vimeo](https://vimeo.com/415294174) | 2020-05-04 | [Chapter 17](#chapter17) |
+[Darwin Core: A (Public) Review]() | [Slides](https://docs.google.com/presentation/d/1WCDBPcHgqDeKATArL0BBJlSS2SCJzYoVlw4T-C0Hz3g/edit#slide=id.ge1bc9afdbb_0_198)| [YouTube](https://www.youtube.com/watch?v=ikxOflXJTSQ) | 2021-06-22 | [Chapter 18](#chapter18) |
 [Challenges in Combining Neontological and Paleontological Data (tentative title)] |Slides| Vimeo | 2018 | [Chapter](#chapter) |
 
 ## Chapter abstracts
@@ -241,3 +242,13 @@ Zoom Webinar Video<br>
 
 We want our georeferencing to be just right: complete, as accurate as possible, and usable for research. However, it takes a great effort and resources to do so, right? Although the majority of the records shared online are not georeferenced, we have invested a huge, collective effort already; there ARE a lot of georeferenced locations already published. In GBIF, for example, there are >54M unique location strings that are georeferenced, affecting >530M occurrence records. We know that many collection/observation sites tend to be repeated across institutions and even taxa. Could we take advantage of all the effort already invested by the community? Could we use those georeferences to complete records that do not have them?
 The answer is: (probably) yes, and it would be awesome! In this Darwin Core Hour and BBQs we will present and discuss the idea of building a global gazetteer of georeferenced localities for everyone to use.
+
+<a name="chapter18"></a>
+### Chapter 18. Darwin Core: A (Public) Review
+[Presentation](https://docs.google.com/presentation/d/1WCDBPcHgqDeKATArL0BBJlSS2SCJzYoVlw4T-C0Hz3g/edit#slide=id.ge1bc9afdbb_0_198)<br>
+[Speaker Notes](https://docs.google.com/document/d/1u02fKP6gZCIUVg8158T1jsq9HAVPLIj--2F4u8_ww0o/edit#heading=h.cguhodn8t96m)<br>
+[YouTube 1st session](https://www.youtube.com/watch?v=ikxOflXJTSQ)<br>
+[YouTube 2nd session](https://www.youtube.com/watch?v=0Ex6TX38pi8)<br>
+[Summary](https://docs.google.com/document/d/1Krlerd_AWOUFtWfwQkoLYSMN7GmDzepGRx1_hWZLLfM/edit) of the discussion in the chat during the webinar<br>
+
+An all-important step in TDWG's standard maintenance process is the public review. Periodically, the community is asked to assess proposals for enhancements to a standard that have arisen from community driven needs and effort to resolve them. In this webinar we will focus on the most recent and uncharacteristically large public review of 40 proposals, highlighting selected examples from among them to show how the change process works in practice, summarizing the overall results of the review and the current disposition of the proposals involved. After a presentation, the webinar will be open for questions and discussion about the process and the proposals. This webinar is a co-production of the Darwin Core Hour and TDWG Outreach & Communication sub-committee. This webinar as offered twice (1a, 1b) to accommodate our global audience.
